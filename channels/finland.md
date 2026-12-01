@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/tera-pedia/images/1/10/Yle_TV1_logo_color.svg/revision/latest?cb=20230616071510"/> | &nbsp; | stable |
+| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/tera-pedia/images/1/10/Yle_TV1_logo_color.svg/revision/latest?cb=20230616071510"/> | &nbsp; | not-working |
 | 2 | Yle TV2 | [>](https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/friendshipismagicfanon/images/5/5c/YLE_TV2_logo.png/revision/latest/thumbnail/width/360/height/450?cb=20230717184535"/> | &nbsp; | unstable |
 | 3 | MTV3 | [>](https://live-fi.tvkaista.net/mtv3/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MTV3_logo_2019.svg/1200px-MTV3_logo_2019.svg.png"/> | &nbsp; | stable |
 | 4 | Nelonen | [>](https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Nelonen_color_RGB.png"/> | &nbsp; | stable |

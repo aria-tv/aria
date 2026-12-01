@@ -47,7 +47,7 @@
 | 43 | Classic TV | [>](https://clshls.wns.live/hls/stream.m3u8) | Classic TV | &nbsp; | stable |
 | 44 | Datis TV | [>](https://dathls.wns.live/hls/stream.m3u8) | Datis TV | &nbsp; | unstable |
 | 45 | eplanet TV | [>](https://eplhls.wns.live/hls/stream.m3u8) | eplanet TV | &nbsp; | stable |
-| 46 | FX One Farsi | [>](https://fxtvhls.wns.live/hls/stream.m3u8) | FX One Farsi | &nbsp; | stable |
+| 46 | FX One Farsi | [>](https://fxtvhls.wns.live/hls/stream.m3u8) | FX One Farsi | &nbsp; | not-working |
 | 47 | FX Two Farsi | [>](https://toonixhls.wns.live/hls/stream.m3u8) | FX Two Farsi | &nbsp; | unstable |
 | 48 | Grand Cinema | [>](https://gcinemahls.wns.live/hls/stream.m3u8) | Grand Cinema | &nbsp; | stable |
 | 49 | Home+ | [>](https://homeplushls.wns.live/hls/stream.m3u8) | Home+ | &nbsp; | not-working |
@@ -56,7 +56,7 @@
 | 52 | 4Music | [>](https://itthls.wns.live/hls/stream.m3u8) | 4Music | &nbsp; | unstable |
 | 53 | Maawj tv | [>](https://maawjhls.wns.live/hls/stream.m3u8) | Maawj tv | &nbsp; | unstable |
 | 54 | Persiana Travel | [>](https://mardomhls.wns.live/hls/stream.m3u8) | Persiana Travel | &nbsp; | unstable |
-| 55 | Tapesh 2 | [>](https://maxtvhls.wns.live/hls/stream.m3u8) | Tapesh 2 | &nbsp; | not-working |
+| 55 | Tapesh 2 | [>](https://maxtvhls.wns.live/hls/stream.m3u8) | Tapesh 2 | &nbsp; | unstable |
 | 56 | Meta Film | [>](https://metafilmhls.wns.live/hls/stream.m3u8) | Meta Film | &nbsp; | unstable |
 | 57 | MTC | [>](https://mtchls.wns.live/hls/stream.m3u8) | MTC | &nbsp; | stable |
 | 58 | Net TV | [>](https://nethls.wns.live/hls/stream.m3u8) | Net TV | &nbsp; | stable |
