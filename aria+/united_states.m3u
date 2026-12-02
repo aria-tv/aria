@@ -25,7 +25,7 @@ https://bbb.exoadash.com/TVD2810/index.mpd
 https://bbb.exoadash.com/TVD2812/index.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/AFN_News.jpg/revision/latest?cb=20230825111528" group-title="United States 🇺🇸" tvg-status="unstable",AFN News
 https://bbb.exoadash.com/TVD2809/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f7/AFN_Prime_Atlantic.jpg/revision/latest?cb=20230731122255" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Alantic
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f7/AFN_Prime_Atlantic.jpg/revision/latest?cb=20230731122255" group-title="United States 🇺🇸" tvg-status="not-working",AFN Prime Alantic
 https://bbb.exoadash.com/TVD2808/index.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/AFN_Prime_Pacific.jpg/revision/latest?cb=20230106115820" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Pacific
 https://bbb.exoadash.com/TVD2814/index.mpd
