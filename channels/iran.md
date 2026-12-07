@@ -43,7 +43,7 @@
 | 39 | Arvan | [>](https://arvhls.wns.live/hls/stream.m3u8) | Arvan | &nbsp; | stable |
 | 40 | Arko TV | [>](https://arkhls.wns.live/hls/stream.m3u8) | Arko TV | &nbsp; | stable |
 | 41 | Avang TV | [>](https://avanghls.wns.live/hls/stream.m3u8) | Avang TV | &nbsp; | stable |
-| 42 | Cafe Trade TV | [>](https://cafetradehls.wns.live/hls/stream.m3u8) | Cafe Trade TV | &nbsp; | stable |
+| 42 | Cafe Trade TV | [>](https://cafetradehls.wns.live/hls/stream.m3u8) | Cafe Trade TV | &nbsp; | not-working |
 | 43 | Classic TV | [>](https://clshls.wns.live/hls/stream.m3u8) | Classic TV | &nbsp; | stable |
 | 44 | Datis TV | [>](https://dathls.wns.live/hls/stream.m3u8) | Datis TV | &nbsp; | unstable |
 | 45 | eplanet TV | [>](https://eplhls.wns.live/hls/stream.m3u8) | eplanet TV | &nbsp; | stable |
