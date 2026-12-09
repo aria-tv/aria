@@ -7,5 +7,5 @@ https://biptv.s.gy/channel8sg
 https://biptv.s.gy/channelusg
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/suria-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Suria
 https://biptv.s.gy/suriasg
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vasantham-sg.png" group-title="Singapore 🇸🇬" tvg-status="unstable",Vasantham
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/vasantham-sg.png" group-title="Singapore 🇸🇬" tvg-status="not-working",Vasantham
 https://biptv.s.gy/vasanthamsg
