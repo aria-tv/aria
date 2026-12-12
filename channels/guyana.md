@@ -3,7 +3,7 @@
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | NCN | [>](http://live.dreamtv.gy/live/c2eds/NCN/HLS/NCN.m3u8) | NCN | &nbsp; | stable |
-| 2 | Guyana Learning Channel | [>](http://live.dreamtv.gy/live/c2eds/GuyanaLearning/HLS/GuyanaLearning.m3u8) | Guyana Learning Channel | &nbsp; | stable |
+| 2 | Guyana Learning Channel | [>](http://live.dreamtv.gy/live/c2eds/GuyanaLearning/HLS/GuyanaLearning.m3u8) | Guyana Learning Channel | &nbsp; | not-working |
 | 3 | TVD 13 | [>](https://sincerecloud.stream/loadbalancer/secure/bVA9EtcKMn-6YPw2gR7YdA/1734988540/hPtgrdyt.m3u8) | TVD 13 | &nbsp; | stable |
 | 4 | Den Haag TV | [>](http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8) | Den Haag TV | &nbsp; | not-working |
 | 5 | TeleSur English | [>](https://cdnenmain.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8) | TeleSur English | &nbsp; | not-working |
