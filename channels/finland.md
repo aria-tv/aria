@@ -2,13 +2,13 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/tera-pedia/images/1/10/Yle_TV1_logo_color.svg/revision/latest?cb=20230616071510"/> | &nbsp; | not-working |
-| 2 | Yle TV2 | [>](https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/friendshipismagicfanon/images/5/5c/YLE_TV2_logo.png/revision/latest/thumbnail/width/360/height/450?cb=20230717184535"/> | &nbsp; | not-working |
-| 3 | MTV3 | [>](https://live-fi.tvkaista.net/mtv3/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MTV3_logo_2019.svg/1200px-MTV3_logo_2019.svg.png"/> | &nbsp; | not-working |
-| 4 | Nelonen | [>](https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Nelonen_color_RGB.png"/> | &nbsp; | not-working |
-| 5 | Yle Teema & Fam | [>](https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/1200px-Yle_Teema_%26_Fem.svg.png"/> | &nbsp; | not-working |
-| 6 | MTV Sub | [>](https://live-fi.tvkaista.net/sub/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/MTV_Sub_Logo_2022.svg/1200px-MTV_Sub_Logo_2022.svg.png"/> | &nbsp; | not-working |
-| 7 | TV5 | [>](https://live-fi.tvkaista.net/tv5/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/7/72/Kanal_5_TV5_2024.svg/revision/latest?cb=20240115083428"/> | &nbsp; | not-working |
+| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/tera-pedia/images/1/10/Yle_TV1_logo_color.svg/revision/latest?cb=20230616071510"/> | &nbsp; | unstable |
+| 2 | Yle TV2 | [>](https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/friendshipismagicfanon/images/5/5c/YLE_TV2_logo.png/revision/latest/thumbnail/width/360/height/450?cb=20230717184535"/> | &nbsp; | unstable |
+| 3 | MTV3 | [>](https://live-fi.tvkaista.net/mtv3/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MTV3_logo_2019.svg/1200px-MTV3_logo_2019.svg.png"/> | &nbsp; | unstable |
+| 4 | Nelonen | [>](https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Nelonen_color_RGB.png"/> | &nbsp; | unstable |
+| 5 | Yle Teema & Fam | [>](https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/1200px-Yle_Teema_%26_Fem.svg.png"/> | &nbsp; | unstable |
+| 6 | MTV Sub | [>](https://live-fi.tvkaista.net/sub/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/MTV_Sub_Logo_2022.svg/1200px-MTV_Sub_Logo_2022.svg.png"/> | &nbsp; | unstable |
+| 7 | TV5 | [>](https://live-fi.tvkaista.net/tv5/live.m3u8?hd=true) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/7/72/Kanal_5_TV5_2024.svg/revision/latest?cb=20240115083428"/> | &nbsp; | unstable |
 | 8 | Liv | [>](https://live-fi.tvkaista.net/liv/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/0/06/Liv_color_RGB.png"/> | &nbsp; | unstable |
 | 9 | Jim | [>](https://live-fi.tvkaista.net/jim/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Jim_color_RGB.png/960px-Jim_color_RGB.png"/> | &nbsp; | unstable |
 | 10 | Kutonen | [>](https://live-fi.tvkaista.net/kutonen/live.m3u8?hd=true) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/1200px-6%27eren_%26_Kutonen_Logo_2024.svg.png"/> | &nbsp; | stable |
