@@ -47,3 +47,7 @@ http://213.97.163.175:4022/udp/239.10.20.102:1234
 http://83.33.180.73:9700/stream/newtivify/24htvhd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tdp-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",Teledeporte (TDP)
 http://83.33.180.73:9700/stream/newtivify/teledeportehd/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Spain 🇪🇸" tvg-status="unstable",VinTV
+http://vipxtv.net/ts/tky8080tky/xiptv8899/403315.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png" group-title="Spain 🇪🇸" tvg-status="unstable",SciFi
+http://vipxtv.net/ts/tky8080tky/xiptv8899/403336.ts
