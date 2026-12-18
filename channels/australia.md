@@ -35,8 +35,8 @@
 | 31 | Lifestyle | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/lifestyle-au.png"/> | &nbsp; | not-working |
 | 32 | Showcase | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/showcase-au.png"/> | &nbsp; | not-working |
 | 33 | Fox8 | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263669&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox8-au.png"/> | &nbsp; | not-working |
-| 34 | Fox Sports 501 | [>](https://avro.to:443/play/meV7AsM0-WeLaHcukRw5lZaQGCPTneA1MO4hLbwgIpupJQ7-tXNlfIYbKYvQ4r19/m3u8) | <img height="20" src="https://i.imgur.com/59gCbVd.png"/> | FoxCricket.au | not-working |
-| 35 | Fox Sports 502 | [>](https://avro.to:443/play/meV7AsM0-WeLaHcukRw5lZaQGCPTneA1MO4hLbwgIptOf_019ISG6XUOkn6wrLJi/m3u8) | <img height="20" src="https://i.imgur.com/idKGREY.png"/> | FoxLeague.au | not-working |
+| 34 | Fox Sports 501 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts) | <img height="20" src="https://i.imgur.com/59gCbVd.png"/> | FoxCricket.au | unstable |
+| 35 | Fox Sports 502 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts) | <img height="20" src="https://i.imgur.com/idKGREY.png"/> | FoxLeague.au | unstable |
 | 36 | Fox Sports 503 | [>](https://a1xs.vip/700003) | <img height="20" src="https://i.imgur.com/5PUsSnn.png"/> | FoxSports503.au | not-working |
 | 37 | Fox Sports 504 | [>](https://a1xs.vip/700004) | <img height="20" src="https://i.imgur.com/aEoU7gf.png"/> | FoxFooty.au | not-working |
 | 38 | Fox Sports 505 | [>](https://a1xs.vip/700005) | <img height="20" src="https://i.imgur.com/angJkah.png"/> | FoxSports505.au | not-working |
