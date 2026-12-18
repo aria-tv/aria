@@ -51,3 +51,13 @@ http://83.33.180.73:9700/stream/newtivify/teledeportehd/master.m3u8
 http://vipxtv.net/ts/tky8080tky/xiptv8899/403315.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png" group-title="Spain 🇪🇸" tvg-status="unstable",SciFi
 http://vipxtv.net/ts/tky8080tky/xiptv8899/403336.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-1-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",DAZN 1
+https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1339.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-2-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",DAZN 2
+https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1341.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-3-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",DAZN 3
+https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1343.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",M+ Vamos
+https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1326.ts
+#EXTINF:-1 tvg-id="unstable" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/GOL.es.png" group-title="Spain 🇪🇸" tvg-status="",Replay
+https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1329.ts
