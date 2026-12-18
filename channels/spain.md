@@ -28,3 +28,8 @@
 | 24 | Teledeporte (TDP) | [>](http://83.33.180.73:9700/stream/newtivify/teledeportehd/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tdp-es.png"/> | &nbsp; | not-working |
 | 25 | VinTV | [>](http://vipxtv.net/ts/tky8080tky/xiptv8899/403315.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"/> | &nbsp; | unstable |
 | 26 | SciFi | [>](http://vipxtv.net/ts/tky8080tky/xiptv8899/403336.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png"/> | &nbsp; | unstable |
+| 27 | DAZN 1 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1339.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-1-es.png"/> | &nbsp; | unstable |
+| 28 | DAZN 2 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1341.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-2-es.png"/> | &nbsp; | unstable |
+| 29 | DAZN 3 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1343.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-3-es.png"/> | &nbsp; | unstable |
+| 30 | M+ Vamos | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1326.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png"/> | &nbsp; | unstable |
+| 31 | Replay | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1329.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Spain/GOL.es.png"/>&nbsp; | unstable |
