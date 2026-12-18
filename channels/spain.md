@@ -26,3 +26,5 @@
 | 22 | SX3 | [>](http://213.97.163.175:4022/udp/239.10.20.102:1234) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/sx3-es.png"/> | &nbsp; | unstable |
 | 23 | 24h | [>](http://83.33.180.73:9700/stream/newtivify/24htvhd/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/24h-es.png"/> | &nbsp; | not-working |
 | 24 | Teledeporte (TDP) | [>](http://83.33.180.73:9700/stream/newtivify/teledeportehd/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tdp-es.png"/> | &nbsp; | not-working |
+| 25 | VinTV | [>](http://vipxtv.net/ts/tky8080tky/xiptv8899/403315.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"/> | &nbsp; | unstable |
+| 26 | SciFi | [>](http://vipxtv.net/ts/tky8080tky/xiptv8899/403336.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png"/> | &nbsp; | unstable |
