@@ -31,9 +31,9 @@ https://video-auth2.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificca
 https://video-auth4.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8
 #EXTINF:-1 tvg-id="Globo.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/globo-pt.png" group-title="Portugal 🇵🇹" tvg-status="not-working",Globo
 https://tv.jassuncao.work/stream/channelid/620926503?profile=pass
-#EXTINF:-1 tvg-id="Panda.Kids.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/panda-kids-pt.png" group-title="Portugal 🇵🇹" tvg-status="not-working",Panda Kids
-https://tv.jassuncao.work/stream/channelid/1580152897?profile=pass
-#EXTINF:-1 tvg-id="Canal.Panda.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/canal-panda-pt.png" group-title="Portugal 🇵🇹" tvg-status="not-working",Canal Panda
-https://tv.jassuncao.work/stream/channelid/1025224952?profile=pass
+#EXTINF:-1 tvg-id="Panda.Kids.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/panda-kids-pt.png" group-title="Portugal 🇵🇹" tvg-status="unstable",Panda Kids
+http://192.168.1.128:55555/Panda%20KIDS
+#EXTINF:-1 tvg-id="Canal.Panda.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/canal-panda-pt.png" group-title="Portugal 🇵🇹" tvg-status="unstable",Canal Panda
+http://192.168.1.128:55555/Canal%20Panda%20HD
 #EXTINF:-1 tvg-id="Biggs.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/biggs-pt.png" group-title="Portugal 🇵🇹" tvg-status="not-working",Biggs
 https://tv.jassuncao.work/stream/channelid/1212496408?profile=pass
