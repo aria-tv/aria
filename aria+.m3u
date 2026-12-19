@@ -3284,19 +3284,19 @@ http://83.33.180.73:9700/stream/newtivify/24htvhd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tdp-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",Teledeporte (TDP)
 http://83.33.180.73:9700/stream/newtivify/teledeportehd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Spain 🇪🇸" tvg-status="not-working",VinTV
-http://vipxtv.net/ts/tky8080tky/xiptv8899/403315.ts
+http://vipxtv.net/live/tky8080tky/xiptv8899/403315.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png" group-title="Spain 🇪🇸" tvg-status="not-working",SciFi
-http://vipxtv.net/ts/tky8080tky/xiptv8899/403336.ts
+http://vipxtv.net/live/tky8080tky/xiptv8899/403336.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-1-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",DAZN 1
-https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1339.ts
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1339.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-2-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",DAZN 2
-https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1341.ts
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1341.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-3-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",DAZN 3
-https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1343.ts
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1343.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",M+ Vamos
-https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1326.ts
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1326.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/GOL.es.png" group-title="Spain 🇪🇸" tvg-status="not-working",Replay
-https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/1329.ts
+https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1329.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/SVT1_logo_2016.svg" group-title="Sweden 🇸🇪" tvg-status="stable",SVT 1
 http://217.209.209.118:9998/stream/channelid/1425282134?ticket=712C2E473E735B3082E077F5D9D40479B8814F71&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/SVT2_logo_2016.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Sweden 🇸🇪" tvg-status="unstable",SVT 2
