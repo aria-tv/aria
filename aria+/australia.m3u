@@ -65,9 +65,9 @@ http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox8-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox8
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263669&extension=ts
-#EXTINF:-1 tvg-id="FoxCricket.au" tvg-logo="https://i.imgur.com/59gCbVd.png" group-title="Australia 🇦🇺" tvg-status="unstable",Fox Sports 501
+#EXTINF:-1 tvg-id="FoxCricket.au" tvg-logo="https://i.imgur.com/59gCbVd.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 501
 https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts
-#EXTINF:-1 tvg-id="FoxLeague.au" tvg-logo="https://i.imgur.com/idKGREY.png" group-title="Australia 🇦🇺" tvg-status="unstable",Fox Sports 502
+#EXTINF:-1 tvg-id="FoxLeague.au" tvg-logo="https://i.imgur.com/idKGREY.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 502
 https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts
 #EXTINF:-1 tvg-id="FoxSports503.au" tvg-logo="https://i.imgur.com/5PUsSnn.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 503
 https://a1xs.vip/700003

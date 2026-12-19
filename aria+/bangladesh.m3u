@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="unstable",News Venguard
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="not-working",News Venguard
 https://playontv.online/vengardlive/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="unstable",News8
 https://playontv.online/news8live/index.m3u8
@@ -7,5 +7,5 @@ https://playontv.online/news8live/index.m3u8
 https://playontv.online/raatdinbangla/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="unstable",BTV
 https://playontv.online/btvlive/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="unstable",News Venguard
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bangladesh" tvg-status="not-working",News Venguard
 https://playontv.online/riddhinetworklive/index.m3u8
