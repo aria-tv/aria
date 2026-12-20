@@ -1,4 +1,4 @@
-# Hong Kong 🇭🇰
+# Hong Kong
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
