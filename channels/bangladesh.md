@@ -2,8 +2,8 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | News Venguard | [>](https://playontv.online/vengardlive/index.m3u8) | News Venguard | &nbsp; | not-working |
-| 2 | News8 | [>](https://playontv.online/news8live/index.m3u8) | News8 | &nbsp; | not-working |
+| 1 | News Venguard | [>](https://playontv.online/vengardlive/index.m3u8) | News Venguard | &nbsp; | unstable |
+| 2 | News8 | [>](https://playontv.online/news8live/index.m3u8) | News8 | &nbsp; | unstable |
 | 3 | Raat Din | [>](https://playontv.online/raatdinbangla/index.m3u8) | Raat Din | &nbsp; | not-working |
-| 4 | BTV | [>](https://playontv.online/btvlive/index.m3u8) | BTV | &nbsp; | not-working |
-| 5 | News Venguard | [>](https://playontv.online/riddhinetworklive/index.m3u8) | News Venguard | &nbsp; | not-working |
+| 4 | BTV | [>](https://playontv.online/btvlive/index.m3u8) | BTV | &nbsp; | unstable |
+| 5 | News Venguard | [>](https://playontv.online/riddhinetworklive/index.m3u8) | News Venguard | &nbsp; | unstable |
