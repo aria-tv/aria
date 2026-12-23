@@ -42,11 +42,11 @@
 | 38 | Arax | [>](https://araxhls.wns.live/hls/stream.m3u8) | Arax | &nbsp; | stable |
 | 39 | Arvan | [>](https://arvhls.wns.live/hls/stream.m3u8) | Arvan | &nbsp; | stable |
 | 40 | Arko TV | [>](https://arkhls.wns.live/hls/stream.m3u8) | Arko TV | &nbsp; | stable |
-| 41 | Avang TV | [>](https://avanghls.wns.live/hls/stream.m3u8) | Avang TV | &nbsp; | stable |
+| 41 | Avang TV | [>](https://avanghls.wns.live/hls/stream.m3u8) | Avang TV | &nbsp; | not-working |
 | 42 | Cafe Trade TV | [>](https://cafetradehls.wns.live/hls/stream.m3u8) | Cafe Trade TV | &nbsp; | not-working |
 | 43 | Classic TV | [>](https://clshls.wns.live/hls/stream.m3u8) | Classic TV | &nbsp; | stable |
 | 44 | Datis TV | [>](https://dathls.wns.live/hls/stream.m3u8) | Datis TV | &nbsp; | unstable |
-| 45 | eplanet TV | [>](https://eplhls.wns.live/hls/stream.m3u8) | eplanet TV | &nbsp; | stable |
+| 45 | eplanet TV | [>](https://eplhls.wns.live/hls/stream.m3u8) | eplanet TV | &nbsp; | not-working |
 | 46 | FX One Farsi | [>](https://fxtvhls.wns.live/hls/stream.m3u8) | FX One Farsi | &nbsp; | not-working |
 | 47 | FX Two Farsi | [>](https://toonixhls.wns.live/hls/stream.m3u8) | FX Two Farsi | &nbsp; | unstable |
 | 48 | Grand Cinema | [>](https://gcinemahls.wns.live/hls/stream.m3u8) | Grand Cinema | &nbsp; | stable |
@@ -63,7 +63,7 @@
 | 59 | Pro Sport International | [>](https://proshls.wns.live/hls/stream.m3u8) | Pro Sport International | &nbsp; | not-working |
 | 60 | 4Sports | [>](https://orangehls.wns.live/hls/stream.m3u8) | 4Sports | &nbsp; | stable |
 | 61 | PMC Royale | [>](https://pmcrohls.wns.live/hls/stream.m3u8) | PMC Royale | &nbsp; | unstable |
-| 62 | Radio Javan | [>](https://rjtvhls.wns.live/hls/stream.m3u8) | Radio Javan | &nbsp; | unstable |
+| 62 | Radio Javan | [>](https://rjtvhls.wns.live/hls/stream.m3u8) | Radio Javan | &nbsp; | not-working |
 | 63 | SL One | [>](https://slonehls.wns.live/hls/stream.m3u8) | SL One | &nbsp; | stable |
 | 64 | SL Two | [>](https://sltwohls.wns.live/hls/stream.m3u8) | SL Two | &nbsp; | unstable |
 | 65 | Manoto HD | [>](https://m3u.iranvids.com/manoto/output.m3u8) | Manoto HD | &nbsp; | unstable |
