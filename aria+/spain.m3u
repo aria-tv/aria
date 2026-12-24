@@ -57,7 +57,7 @@ https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1339.ts
 https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1341.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-3-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",DAZN 3
 https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1343.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",M+ Vamos
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png" group-title="Spain 🇪🇸" tvg-status="not-working",M+ Vamos
 https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1326.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/GOL.es.png" group-title="Spain 🇪🇸" tvg-status="not-working",Replay
 https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1329.ts

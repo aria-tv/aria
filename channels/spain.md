@@ -31,5 +31,5 @@
 | 27 | DAZN 1 | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1339.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-1-es.png"/> | &nbsp; | unstable |
 | 28 | DAZN 2 | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1341.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-2-es.png"/> | &nbsp; | unstable |
 | 29 | DAZN 3 | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1343.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-3-es.png"/> | &nbsp; | unstable |
-| 30 | M+ Vamos | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1326.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png"/> | &nbsp; | unstable |
+| 30 | M+ Vamos | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1326.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/vamos-por-movistar-plus-es.png"/> | &nbsp; | not-working |
 | 31 | Replay | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1329.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Spain/GOL.es.png"/> | &nbsp; | not-working |
