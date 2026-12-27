@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/26/Colors_2024.svg/revision/latest?cb=20250808055615" group-title="India 🇮🇳" tvg-status="not-working",Colors (SD Feed)
-http://103.172.29.30:9991/stream/channelid/698850802?profile=raihan/kcn
+http://103.168.8.174:9999/stream/channelid/146461447?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Zee_TV_2025.svg/1280px-Zee_TV_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="India 🇮🇳" tvg-status="not-working",Zee TV (HD Feed)
 http://103.172.29.30:9991/stream/channelid/65857522?profile=raihan/kcn
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/SETindialogo_new.png" group-title="India 🇮🇳" tvg-status="stable",Sony Entertainment Television (SET)
@@ -9,8 +9,8 @@ http://38.96.178.205/SONYHD/index.m3u8
 http://103.172.29.30:9991/stream/channelid/1367268710?profile=webtv-vp8-vorbis-webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/4f1a268a8486f5b2a71ad044d9750a67.png" group-title="India 🇮🇳" tvg-status="not-working",Colors Cineplex Bollywood
 http://103.253.18.58:8000/play/a00n
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/StarPlus_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",StarPlus (HD Feed)
-http://103.253.18.58:8000/play/a00n
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/StarPlus_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",StarPlus (SD Feed)
+http://103.168.8.174:9999/stream/channelid/603770350?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a7/Star_Bharat_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Star Bharat
 http://103.253.18.58:8000/play/a00u
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/DIHDlogo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Disney International HD
@@ -42,9 +42,9 @@ http://103.253.18.58:8000/play/a07b
 #EXTINF:-1 tvg-id="" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/b022a333da9863994f6df346c8183c7f.png" group-title="India 🇮🇳" tvg-status="not-working",Sony WAH
 http://103.253.18.58:8000/play/a07o
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bf/DangalTVLogo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Dangal
-http://103.172.29.30:9991/stream/channelid/1589611318?profile=mobarok/fllusonic
+http://103.168.8.174:9999/stream/channelid/199130999?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/japXVQja8gZVLR3B0p7dPjugGa9Dt-eIAlcCtJGFnQfRcoaGQnTsDF4qFdwrtoe2OBxZ54dzA48=s900-c-k-c0x00ffffff-no-rj" group-title="India 🇮🇳" tvg-status="not-working",Dangal 2
-http://103.172.29.30:9991/stream/channelid/759959628?profile=mobarok/fllusonic
+http://103.168.8.174:9999/stream/channelid/201607278?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/I/71OyTZkMYqL.png" group-title="India 🇮🇳" tvg-status="not-working",DD National
 http://103.172.29.30:9991/stream/channelid/928216456?profile=mobarok/fllusonic
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/68/Goldmines.jpg/250px-Goldmines.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="India 🇮🇳" tvg-status="not-working",Goldmines
@@ -60,7 +60,7 @@ http://103.172.29.30:9991/stream/channelid/1848362957?profile=mobarok/fllusonic
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Star Jalsha
 http://103.172.29.30:9991/stream/channelid/1796880303?profile=mobarok/fllusonic
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/7f/Colors_Bangla_logo.svg/1280px-Colors_Bangla_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="India 🇮🇳" tvg-status="not-working",Colors Bangla
-http://103.172.29.30:9991/stream/channelid/1759751142?profile=mobarok/fllusonic
+http://103.168.8.174:9999/stream/channelid/1974399697?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Colors_Bangla_Cinema.png" group-title="India 🇮🇳" tvg-status="not-working",Colors Bangla Cinema
 http://103.172.29.30:9991/stream/channelid/14180834?profile=mobarok/fllusonic
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/a/ab/Jalsha_Movies_prelaunch_logo_2011.png/revision/latest/scale-to-width-down/772?cb=20210611104109" group-title="India 🇮🇳" tvg-status="not-working",Jalsha Movies
@@ -100,7 +100,7 @@ http://163.61.226.31:9981/stream/channelid/336339944?ticket=B0FA535C2161A9C578D6
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/SONY_SAB_SD_Logo_2022.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Sony SAB (HD Feed)
 https://cloudplay-sonyliv.pages.dev/sabhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/SONY_YAY_2022_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Sony Yay
-https://cloudplay-sonyliv.pages.dev/yay.m3u8
+http://103.168.8.174:9999/stream/channelid/567573233?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqJSyBsAsFmRgn3QYido4BPPzIic9fhxIyPlsfHTqqbA&s=10" group-title="India 🇮🇳" tvg-status="not-working",Sony Marathi
 https://cloudplay-sonyliv.pages.dev/marathi.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/64/Sony_Aath_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="India 🇮🇳" tvg-status="not-working",Sony Aath
