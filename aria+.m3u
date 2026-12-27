@@ -375,8 +375,8 @@ http://83.85.109.250:9981/stream/channelid/1344431183?profile=pass
 http://192.145.57.85:9981/stream/channelid/1372631070?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/la-une-be.png" group-title="Belgium 🇧🇪" tvg-status="stable",La Une
 https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/la-trois-be.png" group-title="Belgium 🇧🇪" tvg-status="not-working",La Trois
-http://94.140.179.76:9981/stream/channelid/1504907165?profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/la-trois-be.png" group-title="Belgium 🇧🇪" tvg-status="stable",RTBF Auvio Kids/La Trois
+http://204.152.198.164:520/stream/test/rtbflatroislive26/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vtm-be.png" group-title="Belgium 🇧🇪" tvg-status="unstable",VTM
 https://dpp-live-events.medialaancdn.be/events/hls/aes/webstream1.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vtm2-be.png" group-title="Belgium 🇧🇪" tvg-status="not-working",VTM 2
@@ -387,6 +387,8 @@ http://94.140.179.76:9981/stream/channelid/1055186061?profile=pass
 http://94.140.179.76:9981/stream/channelid/1264893039?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/RTL-TVI_logo_2023.svg/1200px-RTL-TVI_logo_2023.svg.png" group-title="Belgium 🇧🇪" tvg-status="unstable",RTL TVI
 https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/la-trois-be.png" group-title="Belgium 🇧🇪" tvg-status="stable",Tipik
+http://204.152.198.164:520/stream/test/rtbftipiklive5/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bosnia And Herzegovina 🇧🇦" tvg-status="stable",BHT 1 HD
 https://mob.webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bosnia And Herzegovina 🇧🇦" tvg-status="not-working",Arena 1X2 HD
