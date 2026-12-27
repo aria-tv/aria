@@ -12,4 +12,4 @@
 | 8 | Play4 | [>](http://94.140.179.76:9981/stream/channelid/1055186061?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/play4-be.png"/> | &nbsp; | not-working |
 | 9 | Play5 | [>](http://94.140.179.76:9981/stream/channelid/1264893039?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/play5-be.png"/> | &nbsp; | not-working |
 | 10 | RTL TVI | [>](https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/RTL-TVI_logo_2023.svg/1200px-RTL-TVI_logo_2023.svg.png"/> | &nbsp; | unstable |
-| 11 | Tipik | [>](http://204.152.198.164:520/stream/test/rtbftipiklive5/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/la-trois-be.png"/> | &nbsp; | stable |
+| 11 | Tipik | [>](http://204.152.198.164:520/stream/test/rtbftipiklive5/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/tipik-be.png"/> | &nbsp; | stable |
