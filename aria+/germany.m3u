@@ -1,49 +1,49 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="SkyOne(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-one-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky One
+#EXTINF:-1 tvg-id="SkyOne(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-one-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky One
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=411520&extension=ts&play_token=x3lEEwVINs
-#EXTINF:-1 tvg-id="SkyShowcase(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-showcase-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Showcase
+#EXTINF:-1 tvg-id="SkyShowcase(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-showcase-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Showcase
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236429&extension=ts&play_token=cBUTe3wUcu
-#EXTINF:-1 tvg-id="SkyAtlantic(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-atlantic-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Atlanti
+#EXTINF:-1 tvg-id="SkyAtlantic(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-atlantic-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Atlanti
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=411510&extension=ts&play_token=8o77P8f9A2
-#EXTINF:-1 tvg-id="SkyKrimi(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-krimi-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Krimi
+#EXTINF:-1 tvg-id="SkyKrimi(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-krimi-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Krimi
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=411492&extension=ts&play_token=57I7wmNRv8
-#EXTINF:-1 tvg-id="SkySciFi(German).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sci-fi-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sci-Fi
+#EXTINF:-1 tvg-id="SkySciFi(German).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sci-fi-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sci-Fi
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=411488&extension=ts&play_token=rz3si9A6Wi
-#EXTINF:-1 tvg-id="SkyCrime(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-crime-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Crime
+#EXTINF:-1 tvg-id="SkyCrime(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-crime-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Crime
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=533813&extension=ts&play_token=1S9uQBJFIK
-#EXTINF:-1 tvg-id="SkyDocumentaries(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-documentaries-it.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Documentaries
+#EXTINF:-1 tvg-id="SkyDocumentaries(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-documentaries-it.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Documentaries
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=718585&extension=ts&play_token=SVTT9aMalW
-#EXTINF:-1 tvg-id="SkyNature(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-nature-it.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Nature
+#EXTINF:-1 tvg-id="SkyNature(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-nature-it.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Nature
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=718584&extension=ts&play_token=7cTeqb5e7S
-#EXTINF:-1 tvg-id="SkyCinemaPremiere(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-premiere-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Cinema Premiere
+#EXTINF:-1 tvg-id="SkyCinemaPremiere(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-premiere-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Cinema Premiere
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236499&extension=ts&play_token=8XUzoJgW7V
-#EXTINF:-1 tvg-id="SkyCinemaHighlights(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-highlights-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Cinema Highlight
+#EXTINF:-1 tvg-id="SkyCinemaHighlights(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-highlights-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Cinema Highlight
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236555&extension=ts&play_token=MxATXyE248
-#EXTINF:-1 tvg-id="SkyCinemaAction(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-action-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Cinema Action
+#EXTINF:-1 tvg-id="SkyCinemaAction(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-action-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Cinema Action
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236569&extension=ts&play_token=DfYcGf9yA8
-#EXTINF:-1 tvg-id="SkyCinemaFamily(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-family-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Cinema Family
+#EXTINF:-1 tvg-id="SkyCinemaFamily(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-family-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Cinema Family
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236527&extension=ts&play_token=Yoy5cn9oJf
-#EXTINF:-1 tvg-id="SkyCinemaClassics(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-classics-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Cinema Classics
+#EXTINF:-1 tvg-id="SkyCinemaClassics(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-cinema-classics-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Cinema Classics
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1236541&extension=ts&play_token=6kbItRuSOf
-#EXTINF:-1 tvg-id="SkySportNews(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-news-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport News
+#EXTINF:-1 tvg-id="SkySportNews(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-news-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport News
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235955&extension=ts
-#EXTINF:-1 tvg-id="SkySportTopEvent(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-top-event-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Top Event
+#EXTINF:-1 tvg-id="SkySportTopEvent(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-top-event-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Top Event
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235941&extension=ts
-#EXTINF:-1 tvg-id="SkySportPremierLeague(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-premier-league-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Premier League
+#EXTINF:-1 tvg-id="SkySportPremierLeague(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-premier-league-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Premier League
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235927&extension=ts
-#EXTINF:-1 tvg-id="SkySportBundesliga(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-bundesliga-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Bundesliga
+#EXTINF:-1 tvg-id="SkySportBundesliga(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-bundesliga-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Bundesliga
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=971682&extension=ts
-#EXTINF:-1 tvg-id="SkySportMix(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-mix-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Mix
+#EXTINF:-1 tvg-id="SkySportMix(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-mix-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Mix
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235913&extension=ts
-#EXTINF:-1 tvg-id="SkySportF1(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-f1-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport F1
+#EXTINF:-1 tvg-id="SkySportF1(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-f1-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport F1
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235899&extension=ts
-#EXTINF:-1 tvg-id="SkySportGolf(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-golf-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Golf
+#EXTINF:-1 tvg-id="SkySportGolf(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-golf-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Golf
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235885&extension=ts
-#EXTINF:-1 tvg-id="SkySportTennis(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-tennis-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",Sky Sport Tennis
+#EXTINF:-1 tvg-id="SkySportTennis(src05).de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sky-sport/sky-sport-tennis-de.png" group-title="Germany 🇩🇪" tvg-status="unstable",Sky Sport Tennis
 http://alpha-2ott.me:80/play/live.php?mac=00:1A:79:81:D3:F3&stream=1235871&extension=ts
-#EXTINF:-1 tvg-id="sportdigitalFussball(src05).de" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/m6qkm51712223494.png" group-title="Germany 🇩🇪" tvg-status="unstable",sportdigital Fussball
+#EXTINF:-1 tvg-id="sportdigitalFussball(src05).de" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/m6qkm51712223494.png" group-title="Germany 🇩🇪" tvg-status="not-working",sportdigital Fussball
 http://line.liondnscloud.ru:80/play/live.php?mac=00:1A:79:AE:4F:6E&stream=699725&extension=ts&play_token=HrxV7ZifSm
-#EXTINF:-1 tvg-id="SportDigital1plus(src05).de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sportdigital1%2B_Alternative_Logo_2025.svg/500px-Sportdigital1%2B_Alternative_Logo_2025.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",sportdigital 1+
+#EXTINF:-1 tvg-id="SportDigital1plus(src05).de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sportdigital1%2B_Alternative_Logo_2025.svg/500px-Sportdigital1%2B_Alternative_Logo_2025.svg.png" group-title="Germany 🇩🇪" tvg-status="unstable",sportdigital 1+
 http://line.liondnscloud.ru:80/play/live.php?mac=00:1A:79:AE:4F:6E&stream=699726&extension=ts&play_token=P77Cwqm0Xr
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Das_Erste-Logo_klein.svg/1200px-Das_Erste-Logo_klein.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",Das Erste
 http://178.27.12.3:9981/stream/channelid/1291630320?profile=pass
