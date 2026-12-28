@@ -10,7 +10,7 @@
 | 6 | Rai 4K | [>](http://91.146.94.234:10001/play/a131) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-4k-it.png"/> | &nbsp; | not-working |
 | 7 | Rai News 24 | [>](https://ilglobotv-live.akamaized.net/channels/RAINews24/Live.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-news-24-it.png"/> | &nbsp; | not-working |
 | 8 | Rai Sport | [>](http://79.127.207.193/RaiSport/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-sport-it.png"/> | &nbsp; | not-working |
-| 9 | Rai Storia | [>](ttp://team-tv.co:81/raistoria/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-storia-it.png"/> | &nbsp; | stable |
+| 9 | Rai Storia | [>](http://team-tv.co:81/raistoria/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-storia-it.png"/> | &nbsp; | stable |
 | 10 | V/BE (Coming January 2027) | [>](http://79.127.207.193/RaiGulp/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-gulp-it.png"/> | &nbsp; | not-working |
 | 11 | Rai YoYo | [>](http://91.146.94.234:10001/play/a039) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-yoyo-it.png"/> | &nbsp; | not-working |
 | 12 | Rai Scuola | [>](http://79.127.207.193/RaiScuola/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/rai-scuola-it.png"/> | &nbsp; | not-working |
