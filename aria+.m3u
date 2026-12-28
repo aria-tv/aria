@@ -554,11 +554,11 @@ http://77.76.8.12:82/nicktoons/mpegts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png" group-title="Bulgaria 🇧🇬" tvg-status="not-working",Cartoonito
 http://77.76.8.12:82/cartoonito/mpegts
 #EXTINF:-1 tvg-id="Adult.Swim.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/adult-swim-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Adult Swim
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44290.ts
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/11598.m3u8
 #EXTINF:-1 tvg-id="AMI.TV.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/AMItv.svg/1200px-AMItv.svg.png" group-title="Canada 🇨🇦" tvg-status="unstable",AMI
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts
 #EXTINF:-1 tvg-id="APTN.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/aptn-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",APTN
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29327.ts
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8
 #EXTINF:-1 tvg-id="APTN.Languages.ca" tvg-logo="https://creeliteracy.org/wp-content/uploads/2024/09/Screenshot-2024-09-09-at-3.16.52%E2%80%AFPM.png" group-title="Canada 🇨🇦" tvg-status="not-working",APTN Languages
 http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts
 #EXTINF:-1 tvg-id="BBC.Earth.HD.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/bbc-earth-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC Earth
@@ -607,14 +607,14 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907404&e
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176815&extension=ts&play_token=VufgMMxKxo
 #EXTINF:-1 tvg-id="ctv.drama.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-drama-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Drama Channel
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176817&extension=ts&play_token=btoamh21JD
-#EXTINF:-1 tvg-id="CTV.Life.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-life-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Life Channel
-http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176818&extension=ts&play_token=S0COCcblVR
-#EXTINF:-1 tvg-id="CTV.Nature.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-nature-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Nature Channel
-http://103.176.90.186:80/live/f956994304/de7dd50f24/626961.ts
+#EXTINF:-1 tvg-id="CTV.Life.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-life-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Life Channel
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/11652.m3u8
+#EXTINF:-1 tvg-id="CTV.Nature.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-nature-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Nature Channel
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1338.m3u8
 #EXTINF:-1 tvg-id="CTV.Speed.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-speed-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Speed Channel
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176878&extension=ts&play_token=VtvsuRWFjW
-#EXTINF:-1 tvg-id="CTV.Sci-Fi.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-sci-fi-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Sci Fi Channel
-http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=176819&extension=ts&play_token=UaZUBYQb4Y
+#EXTINF:-1 tvg-id="CTV.Sci-Fi.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-sci-fi-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Sci Fi Channel
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1330.m3u8
 #EXTINF:-1 tvg-id="CTV.Wild.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-wild-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Wild Channel
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29439.ts
 #EXTINF:-1 tvg-id="CTV.(CFTO).Toronto,.ON.ca" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s10108_h15_ab.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV East
@@ -626,7 +626,7 @@ http://kstv.us:8080/live/Felix12/3330312491/40729.ts
 #EXTINF:-1 tvg-id="deja.view.ca" tvg-logo="https://media.starlite.best/deja.view.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DejaView
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907625&extension=ts&play_token=f3fZCGMcb3
 #EXTINF:-1 tvg-id="Discovery.Channel.ca" tvg-logo="https://media.starlite.best/discovery.channel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Discovery Channel
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/59398.ts
+http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1339.m3u8
 #EXTINF:-1 tvg-id="Disney.Channel.Canada.-.East.ca" tvg-logo="https://pbs.twimg.com/media/GbUhOuOXIAA898B.jpg" group-title="Canada 🇨🇦" tvg-status="unstable",Disney Channel
 http://kstv.us:8080/live/Felix12/3330312491/40725.ts
 #EXTINF:-1 tvg-id="dtour.ca" tvg-logo="https://media.starlite.best/dtour.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DTOUR
