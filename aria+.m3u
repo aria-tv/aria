@@ -2303,6 +2303,8 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177743&e
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177654&extension=ts&play_token=wAewzgUq9E
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-arte-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",Sky Arte
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1167209&extension=ts&play_token=IfXa0tAoqG
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/disney-jr-uk.png" group-title="Italy 🇮🇹" tvg-status="unstable",Disney Jr.
+http://83.29.64.200:8001/1:0:19:DFD:2260:FBFF:820000:0:0:0:
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="not-working",NHK BS
 https://43.100.9.67/api/streams/live/bs101/1080p/mpegts
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="not-working",WOWOW Prime
