@@ -12,7 +12,7 @@
 | 8 | TV3 Plus | [>](http://212.10.107.47:9981/stream/channelid/560194473?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/TV3Puls.dk.png"/> | &nbsp; | unstable |
 | 9 | TV3 Sport | [>](http://212.10.107.47:9981/stream/channelid/1613155941?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/TV3SPORT.dk.png"/> | &nbsp; | unstable |
 | 10 | TV3 Max | [>](http://212.10.107.47:9981/stream/channelid/844841987?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/TV3MAX.dk.png"/> | &nbsp; | unstable |
-| 11 | See | [>](http://212.10.107.47:9981/stream/channelid/1443435740?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/see-dk.png"/> | &nbsp; | unstable |
+| 11 | See | [>](http://212.10.107.47:9981/stream/channelid/1443435740?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/See.dk.png"/> | &nbsp; | unstable |
 | 12 | dk4 | [>](http://212.10.107.47:9981/stream/channelid/1254619829?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/dk4-dk.png"/> | &nbsp; | unstable |
 | 13 | TV2 Charlie | [>](http://212.10.107.47:9981/stream/channelid/491207877?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-charlie-dk.png"/> | &nbsp; | unstable |
 | 14 | TV2 Echo | [>](http://212.10.107.47:9981/stream/channelid/797996765?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-echo-dk.png"/> | &nbsp; | unstable |
