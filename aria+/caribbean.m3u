@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="not-working",CVM (Jamaica)
+#EXTINF:-1 tvg-id="CVM (Jamaica)" tvg-logo="https://cdn.iptvboss.pro/logos/Caribbean/CVMJamaica.jm.png" group-title="Caribbean 🏝️" tvg-status="&nbsp;",CVM (Jamaica)
 http://1tv41.icu:8080/5ZCJFs/416986/66371
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="unstable",TVJ (Jamaica)
 http://ilvip.net:80/live/0546556529/0546556529/257137.ts
