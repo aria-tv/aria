@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | Disney Channel | [>](http://212.10.107.47:9981/stream/channelid/875419046?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/disney-channel-de.png"/> | &nbsp; | unstable |
+| 1 | Disney Channel | [>](http://212.10.107.47:9981/stream/channelid/875419046?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/DisneyChannel.dk.png"/> | &nbsp; | unstable |
 | 2 | DR 1 | [>](http://212.10.107.47:9981/stream/channelid/1548418828?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/thumb/4/44/DR1_logo_2020.svg/1200px-DR1_logo_2020.svg.png"/> | &nbsp; | unstable |
 | 3 | DR 2 | [>](http://212.10.107.47:9981/stream/channelid/20794524?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/thumb/0/07/DR2_logo_2020.svg/1200px-DR2_logo_2020.svg.png"/> | &nbsp; | unstable |
 | 4 | DR Ramasjang | [>](http://212.10.107.47:9981/stream/channelid/1571785928?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/1200px-DR_Ramasjang_2020.svg.png"/> | &nbsp; | unstable |
