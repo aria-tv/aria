@@ -209,7 +209,7 @@ http://159.196.84.125:9981/stream/channelid/2038176257?profile=pass
 http://159.196.84.125:9981/stream/channelid/1645496299?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/SBSWorldMovies.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",SBS World Movie
 http://159.196.84.125:9981/stream/channelid/546450552?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/sbs-food-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",SBS Food
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/SBSFoodHobart.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",SBS Food
 http://159.196.84.125:9981/stream/channelid/1736878013?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/nitv-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",NITV
 http://159.196.84.125:9981/stream/channelid/1297185641?profile=pass
