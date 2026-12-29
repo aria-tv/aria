@@ -13,7 +13,7 @@
 | 9 | Teletrece | [>](http://38.7.195.43:8000/play/a02m) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Teletrece2025.png"/> | &nbsp; | not-working |
 | 10 | 13C | [>](http://190.83.15.112:8000/play/a052/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/13C.cl.png"/> | &nbsp; | stable |
 | 11 | ETC | [>](http://181.78.201.70:8000/play/a0tu/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/ETCTV.cl.png"/> | &nbsp; | not-working |
-| 12 | CNN Chile | [>](http://138.36.253.13:8008/play/a00k/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/CNN_Chile_logo_2017.svg/1200px-CNN_Chile_logo_2017.svg.png"/> | &nbsp; | not-working |
+| 12 | CNN Chile | [>](http://138.36.253.13:8008/play/a00k/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/CNNChile.cl.png"/> | &nbsp; | not-working |
 | 13 | Canal Vive | [>](https://tr.live.clarovtrcdn.vtrplay.com/vivehdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/5/52/Vive_VTR.jpg/revision/latest?cb=20190412011653&path-prefix=es"/> | &nbsp; | not-working |
 | 14 | La Red 2 | [>](http://38.7.197.119:4000/play/a01b/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/La_Red_Logotipo_2021.svg/1200px-La_Red_Logotipo_2021.svg.png"/> | &nbsp; | unstable |
 | 15 | TVN | [>](http://38.7.197.119:4000/play/a01n/index.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/7/7e/TVN_Chile_2016.svg/revision/latest/scale-to-width-down/200?cb=20210906211028"/> | &nbsp; | unstable |
