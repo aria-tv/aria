@@ -4,8 +4,8 @@
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | HRT 1 | [>](http://88.207.21.218:9981/stream/channelid/966025490?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT1.hr.png"/> | &nbsp; | not-working |
 | 2 | HRT 2 | [>](http://88.207.21.218:9981/stream/channelid/462753074?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT2.hr.png"/> | &nbsp; | not-working |
-| 3 | HRT 3 | [>](http://88.207.21.218:9981/stream/channelid/578628343?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/hrt-3-hr.png?raw=true"/> | &nbsp; | not-working |
-| 4 | HRT 4 | [>](http://88.207.21.218:9981/stream/channelid/1956094901?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/hrt-4-hr.png?raw=true"/> | &nbsp; | not-working |
+| 3 | HRT 3 | [>](http://88.207.21.218:9981/stream/channelid/578628343?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT3.hr.png"/> | &nbsp; | not-working |
+| 4 | HRT 4 | [>](http://88.207.21.218:9981/stream/channelid/1956094901?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT4.hr.png"/> | &nbsp; | not-working |
 | 5 | RTL Televizija | [>](http://88.207.21.218:9981/stream/channelid/1370121079?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-hr.png?raw=true"/> | &nbsp; | not-working |
 | 6 | RTL 2 | [>](http://88.207.21.218:9981/stream/channelid/1367283234?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl2-hr.png?raw=true"/> | &nbsp; | not-working |
 | 7 | RTL Kockica | [>](http://88.207.21.218:9981/stream/channelid/352766752?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-kockica-hr.png?raw=true"/> | &nbsp; | not-working |
