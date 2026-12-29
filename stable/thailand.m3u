@@ -1,3 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png" group-title="Thailand 🇹🇭" tvg-status="stable",Boom
 https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/MCOT_Ch9_Logo.png/120px-MCOT_Ch9_Logo.png" group-title="Thailand 🇹🇭" tvg-status="stable",9MCOT HD
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/chunklist_w1676543676_b2000000.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a8/One_31_Logo.png" group-title="Thailand 🇹🇭" tvg-status="stable",ONE31
+https://live-us1.thaimomo.com/live-as/chone-3/chunklist_w1232461806.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ch3HDLogo.svg/120px-Ch3HDLogo.svg.png" group-title="Thailand 🇹🇭" tvg-status="stable",Channel 3 HD
+https://live-us1.thaimomo.com/live-as/ch3hd-3/chunklist_w841569512.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/True4U4.webp/250px-True4U4.webp.png" group-title="Thailand 🇹🇭" tvg-status="stable",True4U
+https://live-us1.thaimomo.com/live-as/chTrue4u-2/chunklist_w818359121.m3u8

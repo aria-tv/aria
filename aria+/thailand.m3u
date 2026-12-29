@@ -17,21 +17,21 @@ http://184.82.146.234:9981/stream/channelid/1271905988?ticket=206F0125AB4FD01869
 http://58.136.40.226:9981/stream/channelid/999920245?ticket=3358DC26E0F7377A300C3797613BD6A975E0342E&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/MONOMAX_Sports_2026.svg/120px-MONOMAX_Sports_2026.svg.png" group-title="Thailand 🇹🇭" tvg-status="not-working",MONOMAX Sports
 http://184.82.146.234:9981/stream/channelid/1619961505?ticket=EA2E80B4BFF09B04B4317A7D10053C1D3A6D7712&profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/MCOT_Ch9_Logo.png/120px-MCOT_Ch9_Logo.png" group-title="Thailand 🇹🇭" tvg-status="not-working",9MCOT HD
-http://184.82.146.234:9981/stream/channelid/438797393?ticket=125B16196014F14F4A3B549454F8743B4830890B&profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a8/One_31_Logo.png" group-title="Thailand 🇹🇭" tvg-status="unstable",ONE31
-http://58.136.40.226:9981/stream/channelid/673541081?ticket=20F62CB91FDFF21F8ABCB75CD0E0FD00AC0B03A6&profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/MCOT_Ch9_Logo.png/120px-MCOT_Ch9_Logo.png" group-title="Thailand 🇹🇭" tvg-status="stable",9MCOT HD
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/chunklist_w1676543676_b2000000.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a8/One_31_Logo.png" group-title="Thailand 🇹🇭" tvg-status="stable",ONE31
+https://live-us1.thaimomo.com/live-as/chone-3/chunklist_w1232461806.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Thairath_TV32.svg/120px-Thairath_TV32.svg.png" group-title="Thailand 🇹🇭" tvg-status="not-working",Thairath TV
 http://184.82.146.234:9981/stream/channelid/1326120070?ticket=8F4F3D2F9629EC66B85870A08A7B6286DF28CEA4&profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ch3HDLogo.svg/120px-Ch3HDLogo.svg.png" group-title="Thailand 🇹🇭" tvg-status="unstable",Channel 3 HD
-http://58.136.40.226:9981/stream/channelid/430631437?ticket=62A2306187E265D091CBDDE0E12C05220BDB0488&profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ch3HDLogo.svg/120px-Ch3HDLogo.svg.png" group-title="Thailand 🇹🇭" tvg-status="stable",Channel 3 HD
+https://live-us1.thaimomo.com/live-as/ch3hd-3/chunklist_w841569512.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Amarin_TV_HD_34_Logo.svg/120px-Amarin_TV_HD_34_Logo.svg.png" group-title="Thailand 🇹🇭" tvg-status="not-working",Amarin TV
 http://184.82.146.234:9981/stream/channelid/1369358776?ticket=2223AB6192CAC800C1A7DE77611EC83C1C7A2C88&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Logo_Channel_7_HD.svg/120px-Logo_Channel_7_HD.svg.png" group-title="Thailand 🇹🇭" tvg-status="unstable",Channel 7 HD
 http://58.136.40.226:9981/stream/channelid/1374126650?ticket=D3027DF4BC1E793F41E3FAB826F8840519C86212&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PPTV_logo_2026.svg/1280px-PPTV_logo_2026.svg.png" group-title="Thailand 🇹🇭" tvg-status="not-working",PPTV HD 36
 http://184.82.146.234:9981/stream/channelid/1204577145?ticket=BBF5ADA0128B3E56709E49E5EB3E69C1C39EF11D&profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/True4U4.webp/250px-True4U4.webp.png" group-title="Thailand 🇹🇭" tvg-status="unstable",True4U
-http://58.136.40.226:9981/stream/channelid/509658106?ticket=4372D663BD4E20F66A8C2E43A2CAE08696C4463B&profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/True4U4.webp/250px-True4U4.webp.png" group-title="Thailand 🇹🇭" tvg-status="stable",True4U
+https://live-us1.thaimomo.com/live-as/chTrue4u-2/chunklist_w818359121.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a9/GMM_25_Logo.png" group-title="Thailand 🇹🇭" tvg-status="unstable",GMM 25
 http://58.136.40.226:9981/stream/channelid/1437681052?ticket=3B6BCC890F62BE95FC4AB955D0613636D1FF1CA9&profile=pass
