@@ -341,6 +341,8 @@ https://tvr-moldova.lg.mncdn.com/tvrmoldova/tvrmoldova.stream/playlist.m3u8
 http://ba261103.amazzin.pw/iptv/9YNR783B2M6ANV6KFA25R382/19452/index.m3u8
 #EXTINF:-1 tvg-id="ParliamentTV.nz" tvg-logo="" group-title="New Zealand 🇳🇿" tvg-status="stable",Parliament TV
 https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4nbQ0Bt1/Logo-of-the-Korean-Central-Television-svg.png" group-title="North Korea 🇰🇵" tvg-status="stable",Korea Central Television (KCTV)
+http://204.152.198.164:520/stream/pruebas/kctv/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/8OIbcX3lD89pQJzRMVLG7MIb_-_ieZfC4WyHXDaAJHL4YhPl6xkpIHtIMGrY3u8ZsZ1hJuEu4w=s900-c-k-c0x00ffffff-no-rj" group-title="Pakistan" tvg-status="stable",Kids Zone
 http://103.86.132.58:9981/stream/channelid/173427603?ticket=7E330200AE2EE5775EABF7E19DED05F4CCAA74DA&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/DtPjYiYQmNE3qGko36l8Oxy31GGjN3TnsG4l0j2w8MzTOwsCqVoSdolIJhCZZF9b7kp_9LYk=s900-c-k-c0x00ffffff-no-rj" group-title="Pakistan" tvg-status="stable",InPlus Pakistan

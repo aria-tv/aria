@@ -2791,8 +2791,8 @@ https://hls107.streamcollecting.cc/SkySport8NZ/index.m3u8
 https://hls107.streamcollecting.cc/SkySport9NZ/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c1/Sky_Sport_NZ_2019.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="New Zealand 🇳🇿" tvg-status="not-working",Sky Sport Select
 https://hls107.streamcollecting.cc/SkySportSelectNZ/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4nbQ0Bt1/Logo-of-the-Korean-Central-Television-svg.png" group-title="North Korea 🇰🇵" tvg-status="not-working",Korea Central Television (KCTV)
-https://tv.intchoson.com/kctv/main_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/4nbQ0Bt1/Logo-of-the-Korean-Central-Television-svg.png" group-title="North Korea 🇰🇵" tvg-status="stable",Korea Central Television (KCTV)
+http://204.152.198.164:520/stream/pruebas/kctv/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_MRT_1_%282012-%29.svg/1200px-Logo_of_MRT_1_%282012-%29.svg.png" group-title="North Macedonia 🇲🇰" tvg-status="not-working",MRT 1 (MPT 1)
 http://77.29.115.67:9981/stream/channelid/2136120294?ticket=63EF6B0C9CA5FB9CFF499E693EDB1D78A176253F&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Logo_of_MRT_2_%282012-%29.svg/1200px-Logo_of_MRT_2_%282012-%29.svg.png" group-title="North Macedonia 🇲🇰" tvg-status="not-working",MRT 2 (MPT 2)
