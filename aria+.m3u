@@ -553,6 +553,14 @@ http://77.76.8.12:82/nickjr/mpegts
 http://77.76.8.12:82/nicktoons/mpegts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png" group-title="Bulgaria 🇧🇬" tvg-status="not-working",Cartoonito
 http://77.76.8.12:82/cartoonito/mpegts
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/TVK_2.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cambodia 🇰🇭" tvg-status="stable",TVK2
+https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://tse2.mm.bing.net/th/id/OIP.NsC9NJE8p7qwXIfDq0J7KQHaFP?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Cambodia 🇰🇭" tvg-status="stable",Apsara TV11
+https://live.ams.com.kh/app/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://ardbtv.ardb.com.kh/wp-content/uploads/2023/08/027e0fb5-c97b-4f60-80f5-e89e50623778.png" group-title="Cambodia 🇰🇭" tvg-status="stable",ARDB TV
+https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cambodia.mom-gmr.org/uploads/_processed_/4/9/csm_18-400_import_301618af97.png" group-title="Cambodia 🇰🇭" tvg-status="stable",SEA TV
+https://seatv.netlinkbroadcaster.com/hls/test.m3u8
 #EXTINF:-1 tvg-id="Adult.Swim.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/adult-swim-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Adult Swim
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/11598.m3u8
 #EXTINF:-1 tvg-id="AMI.TV.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/AMItv.svg/1200px-AMItv.svg.png" group-title="Canada 🇨🇦" tvg-status="unstable",AMI
