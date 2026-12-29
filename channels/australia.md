@@ -30,16 +30,16 @@
 | 26 | 9Life | [>](http://44.32.200.142:5004/auto/v94) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9LifeAdelaide.au.png"/> | &nbsp; | not-working |
 | 27 | 9Rush | [>](http://44.32.200.142:5004/auto/v96) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9Rush.png"/> | &nbsp; | not-working |
 | 28 | Comedy | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263591&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/comedy-au.png"/> | &nbsp; | not-working |
-| 29 | Lifestyle | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/lifestyle-au.png"/> | &nbsp; | not-working |
-| 30 | Showcase | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/showcase-au.png"/> | &nbsp; | not-working |
+| 29 | Lifestyle | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/LifeStyle.au.png"/> | &nbsp; | not-working |
+| 30 | Showcase | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SHOWCASE.au.png"/> | &nbsp; | not-working |
 | 31 | Fox8 | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263669&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox8-au.png"/> | &nbsp; | not-working |
-| 32 | Fox Sports 501 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts) | <img height="20" src="https://i.imgur.com/59gCbVd.png"/> | FoxCricket.au | not-working |
-| 33 | Fox Sports 502 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts) | <img height="20" src="https://i.imgur.com/idKGREY.png"/> | FoxLeague.au | not-working |
-| 34 | Fox Sports 503 | [>](https://a1xs.vip/700003) | <img height="20" src="https://i.imgur.com/5PUsSnn.png"/> | FoxSports503.au | not-working |
-| 35 | Fox Sports 504 | [>](https://a1xs.vip/700004) | <img height="20" src="https://i.imgur.com/aEoU7gf.png"/> | FoxFooty.au | not-working |
-| 36 | Fox Sports 505 | [>](https://a1xs.vip/700005) | <img height="20" src="https://i.imgur.com/angJkah.png"/> | FoxSports505.au | not-working |
+| 32 | Fox Sports 501 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXCRICKET.au.au.png"/> | FoxCricket.au | not-working |
+| 33 | Fox Sports 502 | [>](https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXLEAGUE.au.au.png"/> | FoxLeague.au | not-working |
+| 34 | Fox Sports 503 | [>](https://a1xs.vip/700003) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS503.au.png"/> | FoxSports503.au | not-working |
+| 35 | Fox Sports 504 | [>](https://a1xs.vip/700004) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFoxFooty.au.au.png"/> | FoxFooty.au | not-working |
+| 36 | Fox Sports 505 | [>](https://a1xs.vip/700005) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS505.au.au.png"/> | FoxSports505.au | not-working |
 | 37 | Fox Sports 506 | [>](https://a1xs.vip/700006) | <img height="20" src="https://i.imgur.com/eA1hiR0.png"/> | FoxSports506.au | not-working |
-| 38 | Fox Sports 507 | [>](https://a1xs.vip/700007) | <img height="20" src="https://i.imgur.com/kGm7Ts1.png"/> | FoxSportsMore.au | not-working |
+| 38 | Fox Sports 507 | [>](https://a1xs.vip/700007) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS506.au.png"/> | FoxSportsMore.au | not-working |
 | 39 | ESPN | [>](http://groundhogday.in/live/Jok123/Jok123/1003707.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-us.png"/> | &nbsp; | not-working |
 | 40 | ESPN 2 | [>](http://groundhogday.in/live/Jok123/Jok123/1003706.ts) | <img height="20" src="https://a.espncdn.com/watchespn/images/web/network_logos/channel_logo_espn2_2x.png"/> | &nbsp; | not-working |
 | 41 | BBC First | [>](https://liveovh010.cda.pl/zkr7GNESGht4_0Wk12c78A/17538736/2782059/enc113/bbcfirsthdraw/bbcfirsthdraw.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/bbc-first-au.png"/> | &nbsp; | not-working |
