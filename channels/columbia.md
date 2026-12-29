@@ -13,4 +13,4 @@
 | 9 | Mimusica Popular | [>](http://190.60.32.178:8178/play/a07e/index.m3u8) | <img height="20" src="https://www.latingroup.us/images/logommpo.png"/> | &nbsp; | not-working |
 | 10 | TV Argo | [>](http://190.60.32.178:8178/play/a098/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Colombia/TvAgro.co.png"/> | &nbsp; | not-working |
 | 11 | CNC Valledupuar | [>](http://190.60.32.178:8178/play/a098/index.m3u8) | <img height="20" src="https://play-lh.googleusercontent.com/iMR8AchblZ-F96N931_Zhhsx69cmCmNooDGEM98YrCF_7wo-17tbmvrjRQtnHu-bbiiMV6D6HIToc0xDUhscXw"/> | &nbsp; | not-working |
-| 12 | NTN24 | [>](http://190.60.32.178:8178/play/a0ne/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/7/73/NTN24_Logo.png"/> | &nbsp; | unstable |
+| 12 | NTN24 | [>](http://190.60.32.178:8178/play/a0ne/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Colombia/NTN24.co.png"/> | &nbsp; | unstable |
