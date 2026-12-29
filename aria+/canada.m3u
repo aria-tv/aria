@@ -43,27 +43,27 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907608&e
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907609&extension=ts&play_token=w1YsPT7Qz3
 #EXTINF:-1 tvg-id="Crave4.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Crave4.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 4
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907610&extension=ts&play_token=HOfq3dlHgp
-#EXTINF:-1 tvg-id="Crime.+.Investigation.Canada.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crime-and-investigation-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crime and Investigation
+#EXTINF:-1 tvg-id="Crime.+.Investigation.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CrimePlusInvestigation.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crime and Investigation
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44268.ts
-#EXTINF:-1 tvg-id="CTV.News.Channel.ca" tvg-logo="https://media.starlite.best/ctv.news.channel.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV News Channel
+#EXTINF:-1 tvg-id="CTV.News.Channel.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVNewsChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV News Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2603
-#EXTINF:-1 tvg-id="CP24.(CablePulse.24).ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cp24-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CP24
+#EXTINF:-1 tvg-id="CP24.(CablePulse.24).ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CP24.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CP24
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907404&extension=ts&play_token=fey8rYUuqN
-#EXTINF:-1 tvg-id="CTV.Comedy.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-comedy-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Comedy Channel
+#EXTINF:-1 tvg-id="CTV.Comedy.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV%20COMEDY.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Comedy Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2596
-#EXTINF:-1 tvg-id="ctv.drama.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-drama-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Drama Channel
+#EXTINF:-1 tvg-id="ctv.drama.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVDramaChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Drama Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2595
-#EXTINF:-1 tvg-id="CTV.Life.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-life-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Life Channel
+#EXTINF:-1 tvg-id="CTV.Life.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVLifeChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Life Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2604
-#EXTINF:-1 tvg-id="CTV.Nature.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-nature-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Nature Channel
+#EXTINF:-1 tvg-id="CTV.Nature.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVNature.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Nature Channel
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1338.m3u8
-#EXTINF:-1 tvg-id="CTV.Speed.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-speed-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Speed Channel
+#EXTINF:-1 tvg-id="CTV.Speed.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVSpeed.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Speed Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2692
-#EXTINF:-1 tvg-id="CTV.Sci-Fi.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-sci-fi-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Sci Fi Channel
+#EXTINF:-1 tvg-id="CTV.Sci-Fi.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVSciFiChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Sci Fi Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2606
-#EXTINF:-1 tvg-id="CTV.Wild.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-wild-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Wild Channel
+#EXTINF:-1 tvg-id="CTV.Wild.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVWild.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Wild Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2696
-#EXTINF:-1 tvg-id="CTV.(CFTO).Toronto,.ON.ca" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s10108_h15_ab.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV East
+#EXTINF:-1 tvg-id="CTV.(CFTO).Toronto,.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV East
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907256&extension=ts&play_token=MieI7tgHmi
 #EXTINF:-1 tvg-id="CTV2.Barrie,.ON.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-2-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 East
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907277&extension=ts&play_token=4KQsTkfrxT
