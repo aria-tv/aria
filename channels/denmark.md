@@ -6,7 +6,7 @@
 | 2 | DR 1 | [>](http://212.10.107.47:9981/stream/channelid/1548418828?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/DR1.dk.png"/> | &nbsp; | unstable |
 | 3 | DR 2 | [>](http://212.10.107.47:9981/stream/channelid/20794524?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/DR2.dk.png"/> | &nbsp; | unstable |
 | 4 | DR Ramasjang | [>](http://212.10.107.47:9981/stream/channelid/1571785928?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/DRRamasjang.dk.png"/> | &nbsp; | unstable |
-| 5 | BBC Nordic | [>](http://86.52.58.131:9981/stream/channelid/982754499?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/BBC_Nordic_2023.svg/1200px-BBC_Nordic_2023.svg.png"/> | &nbsp; | not-working |
+| 5 | BBC Nordic | [>](http://86.52.58.131:9981/stream/channelid/982754499?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Denmark/BBCNordic.dk.png"/> | &nbsp; | not-working |
 | 6 | TV2 | [>](http://212.10.107.47:9981/stream/channelid/688969442?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-dk.png"/> | &nbsp; | unstable |
 | 7 | TV3 | [>](http://212.10.107.47:9981/stream/channelid/633917802?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv3-dk.png"/> | &nbsp; | unstable |
 | 8 | TV3 Plus | [>](http://212.10.107.47:9981/stream/channelid/560194473?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv3-plus-dk.png"/> | &nbsp; | unstable |
