@@ -637,9 +637,9 @@ http://theariatv.github.io/channeldead.mp4
 https://m3usmart4k.gojo45749.workers.dev/?id=2650
 #EXTINF:-1 tvg-id="FX.Networks.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FX.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FX West
 http://theariatv.github.io/channeldead.mp4
-#EXTINF:-1 tvg-id="FXX.Canada.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fxx-us.png" group-title="Canada 🇨🇦" tvg-status="unstable",FXX
+#EXTINF:-1 tvg-id="FXX.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",FXX
 https://m3usmart4k.gojo45749.workers.dev/?id=2642
-#EXTINF:-1 tvg-id="FXX.Networks.Canada.ca" tvg-logo="https://media.starlite.best/fxx.canada.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FXX West
+#EXTINF:-1 tvg-id="FXX.Networks.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FXX West
 http://theariatv.github.io/channeldead.mp4
 #EXTINF:-1 tvg-id="Fox.Sports.Racing.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/fox-sports-racing-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fox Sports Racing
 http://theariatv.github.io/channeldead.mp4
