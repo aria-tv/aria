@@ -43,7 +43,7 @@
 | 39 | DTOUR | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/DTOUR.ca.png"/> | dtour.ca | unstable |
 | 40 | E! (Leaves on December 31st) | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907715&extension=ts&play_token=wXLfghOT2v) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/EEntertainmentTelevision.ca.png"/> | E!.Canada.ca | unstable |
 | 41 | Fairchild TV 1 | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png"/> | Fairchild.TV.ca | not-working |
-| 42 | Fairchild TV 2 | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://i.ibb.co/pByRhL7N/eWfNXvf.png"/> | Fairchild.TV.2.ca | not-working |
+| 42 | Fairchild TV 2 | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png"/> | Fairchild.TV.2.ca | not-working |
 | 43 | FAITH TV | [>](http://theariatv.github.io/channeldead.mp4) | FAITH TV | &nbsp; | not-working |
 | 44 | Fight Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29398.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Fight_network_logo.svg/1200px-Fight_network_logo.svg.png"/> | Fight.Network.ca | unstable |
 | 45 | Flavour Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/59397.ts) | <img height="20" src="https://i.ibb.co/Fb8t9Gh9/Flavour-Network-logo-svg.png"/> | Flavour.Network.Canada.ca | unstable |
