@@ -607,15 +607,15 @@ https://m3usmart4k.gojo45749.workers.dev/?id=2606
 https://m3usmart4k.gojo45749.workers.dev/?id=2696
 #EXTINF:-1 tvg-id="CTV.(CFTO).Toronto,.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV East
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907256&extension=ts&play_token=MieI7tgHmi
-#EXTINF:-1 tvg-id="CTV2.Barrie,.ON.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-2-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 East
+#EXTINF:-1 tvg-id="CTV2.Barrie,.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV2.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 East
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907277&extension=ts&play_token=4KQsTkfrxT
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4d/Daystar_2008_flat.svg/revision/latest/scale-to-width-down/300?cb=20230715194009" group-title="Canada 🇨🇦" tvg-status="unstable",Daystar
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Daystar.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Daystar
 http://kstv.us:8080/live/Felix12/3330312491/40729.ts
-#EXTINF:-1 tvg-id="deja.view.ca" tvg-logo="https://media.starlite.best/deja.view.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DejaView
+#EXTINF:-1 tvg-id="deja.view.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/DejaView.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DejaView
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907625&extension=ts&play_token=f3fZCGMcb3
-#EXTINF:-1 tvg-id="Discovery.Channel.ca" tvg-logo="https://media.starlite.best/discovery.channel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Discovery Channel
+#EXTINF:-1 tvg-id="Discovery.Channel.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/DiscoveryChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Discovery Channel
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1339.m3u8
-#EXTINF:-1 tvg-id="Disney.Channel.Canada.-.East.ca" tvg-logo="https://pbs.twimg.com/media/GbUhOuOXIAA898B.jpg" group-title="Canada 🇨🇦" tvg-status="unstable",Disney Channel
+#EXTINF:-1 tvg-id="Disney.Channel.Canada.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/DisneyChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Disney Channel
 http://kstv.us:8080/live/Felix12/3330312491/40725.ts
 #EXTINF:-1 tvg-id="dtour.ca" tvg-logo="https://media.starlite.best/dtour.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DTOUR
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg
