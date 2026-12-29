@@ -56,7 +56,7 @@
 | 52 | Game TV | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29249.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/GameTVCanada.ca.png"/> | Game.TV.ca | unstable |
 | 53 | Game+ | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-plus-ca.png"/> | Game.Plus.ca | not-working |
 | 54 | Global Toronto (CIII-DT) | [>](http://204.15.194.229:5004/auto/v41.1) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/GlobalToronto-CIII.ca.png"/> | Global.(CIII-DT-41).Toronto.ca | unstable |
-| 55 | Global News BC1 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21223.ts) | <img height="20" src="https://globalnews.ca/wp-content/uploads/2015/01/BC1-pos-hor.png?w=320"/> | Global.News.BC1.ca | unstable |
+| 55 | Global News BC1 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21223.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/GlobalNewsBC1.ca.png"/> | Global.News.BC1.ca | unstable |
 | 56 | HBO | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45333.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/hbo-1-ca.png"/> | HBO1.ca | unstable |
 | 57 | HBO 2 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45334.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/hbo-2-ca.png"/> | HBO.2.HD.(HBO2).ca | unstable |
 | 58 | Home Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21202.ts) | <img height="20" src="https://i.ibb.co/fGMcLQTP/Home-Network-logo-svg.png"/> | Home.Network.ca | unstable |
