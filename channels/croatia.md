@@ -20,7 +20,7 @@
 | 16 | Toon Kids | [>](http://88.207.21.218:9981/stream/channelid/2043736018?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/ToonKids.hr.png"/> | &nbsp; | not-working |
 | 17 | Jugoton TV | [>](http://88.207.21.218:9981/stream/channelid/1154560296?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/Jugoton.hr.png"/> | &nbsp; | not-working |
 | 18 | Kino TV | [>](http://88.207.21.218:9981/stream/channelid/1393287692?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/KinoTV.hr.png"/> | &nbsp; | not-working |
-| 19 | Sportska Televizija | [>](http://88.207.21.218:9981/stream/channelid/93847705?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/sportska-televizija-hr.png?raw=true"/> | &nbsp; | not-working |
+| 19 | Sportska Televizija | [>](http://88.207.21.218:9981/stream/channelid/93847705?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/Sportskatelevizija.hr.png"/> | &nbsp; | not-working |
 | 20 | CMC | [>](http://88.207.21.218:9981/stream/channelid/1495964521?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/cmc-hr.png?raw=true"/> | &nbsp; | not-working |
 | 21 | OTV | [>](http://88.207.21.218:9981/stream/channelid/457754451?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/otv-hr.png?raw=true"/> | &nbsp; | not-working |
 | 22 | Blue Televizija | [>](http://88.207.21.218:9981/stream/channelid/93847705?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/blue-televizija-hr.png?raw=true"/> | &nbsp; | not-working |
