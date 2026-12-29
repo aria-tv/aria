@@ -249,25 +249,25 @@ http://44.32.200.142:5004/auto/v94
 http://44.32.200.142:5004/auto/v96
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/comedy-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Comedy
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263591&extension=ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/lifestyle-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Lifestyle
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/LifeStyle.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Lifestyle
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/showcase-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Showcase
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/SHOWCASE.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Showcase
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/fox8-au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox8
 http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263669&extension=ts
-#EXTINF:-1 tvg-id="FoxCricket.au" tvg-logo="https://i.imgur.com/59gCbVd.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 501
+#EXTINF:-1 tvg-id="FoxCricket.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXCRICKET.au.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 501
 https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2450001.ts
-#EXTINF:-1 tvg-id="FoxLeague.au" tvg-logo="https://i.imgur.com/idKGREY.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 502
+#EXTINF:-1 tvg-id="FoxLeague.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXLEAGUE.au.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 502
 https://iptv.andrew999uk.com/ts/USER1/kqgkhy0k2det/2460001.ts
-#EXTINF:-1 tvg-id="FoxSports503.au" tvg-logo="https://i.imgur.com/5PUsSnn.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 503
+#EXTINF:-1 tvg-id="FoxSports503.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS503.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 503
 https://a1xs.vip/700003
-#EXTINF:-1 tvg-id="FoxFooty.au" tvg-logo="https://i.imgur.com/aEoU7gf.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 504
+#EXTINF:-1 tvg-id="FoxFooty.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFoxFooty.au.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 504
 https://a1xs.vip/700004
-#EXTINF:-1 tvg-id="FoxSports505.au" tvg-logo="https://i.imgur.com/angJkah.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 505
+#EXTINF:-1 tvg-id="FoxSports505.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS505.au.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 505
 https://a1xs.vip/700005
 #EXTINF:-1 tvg-id="FoxSports506.au" tvg-logo="https://i.imgur.com/eA1hiR0.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 506
 https://a1xs.vip/700006
-#EXTINF:-1 tvg-id="FoxSportsMore.au" tvg-logo="https://i.imgur.com/kGm7Ts1.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 507
+#EXTINF:-1 tvg-id="FoxSportsMore.au" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/NSW-SydneyFOXSPORTS506.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",Fox Sports 507
 https://a1xs.vip/700007
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-us.png" group-title="Australia 🇦🇺" tvg-status="not-working",ESPN
 http://groundhogday.in/live/Jok123/Jok123/1003707.ts
