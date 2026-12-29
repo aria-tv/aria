@@ -16,7 +16,7 @@
 | 12 | RTL Living | [>](http://88.207.21.218:9981/stream/channelid/1188033740?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLLiving.hr.png"/> | &nbsp; | not-working |
 | 13 | RTL Crime | [>](http://88.207.21.218:9981/stream/channelid/888216525?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLCrime.hr.png"/> | &nbsp; | not-working |
 | 14 | RTL Adria | [>](http://88.207.21.218:9981/stream/channelid/1782700814?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLAdria.hr.png"/> | &nbsp; | not-working |
-| 15 | RTL Passion | [>](http://88.207.21.218:9981/stream/channelid/1631882802?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-passion-hr.png?raw=true"/> | &nbsp; | not-working |
+| 15 | RTL Passion | [>](http://88.207.21.218:9981/stream/channelid/1631882802?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLPassion.hr.png"/> | &nbsp; | not-working |
 | 16 | Toon Kids | [>](http://88.207.21.218:9981/stream/channelid/2043736018?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/toon-kids-hr.png?raw=true"/> | &nbsp; | not-working |
 | 17 | Jugoton TV | [>](http://88.207.21.218:9981/stream/channelid/1154560296?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/jugoton-tv-hr.png?raw=true"/> | &nbsp; | not-working |
 | 18 | Kino TV | [>](http://88.207.21.218:9981/stream/channelid/1393287692?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/kino-tv-hr.png?raw=true"/> | &nbsp; | not-working |
