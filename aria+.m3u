@@ -129,7 +129,7 @@ https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1_1080p/index.m3u8
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Argentina/Pakapaka.ar.png" group-title="Argentina 🇦🇷" tvg-status="not-working",Paka Paka
 http://38.250.127.17:9800/play/a0am/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/Televisi%C3%B3n_P%C3%BAblica_%28Argentina_2021%29.png" group-title="Argentina 🇦🇷" tvg-status="not-working",Televisión Pública
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Argentina/TelevisionPublica.ar.png" group-title="Argentina 🇦🇷" tvg-status="not-working",Televisión Pública
 http://190.183.123.194:9981/stream/channelid/567003788?profile=pass
 #EXTINF:-1 tvg-id="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/2x2_logo_2021.svg" group-title="Aria Web Channels 📺" tvg-status="not-working",2x2_english
 https://mci01.nive.live/18/index.m3u8
