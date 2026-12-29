@@ -1021,7 +1021,7 @@ https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/Promo/default/index.mpd
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLLiving.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Living
 http://88.207.21.218:9981/stream/channelid/1188033740?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-crime-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Crime
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLCrime.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Crime
 http://88.207.21.218:9981/stream/channelid/888216525?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-adria-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Adria
 http://88.207.21.218:9981/stream/channelid/1782700814?profile=pass
