@@ -41,7 +41,7 @@
 | 37 | Východoceská TV | [>](https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png"/> | V1.cz | unstable |
 | 38 | UTV | [>](https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8) | UTV | utv.cz | unstable |
 | 39 | Disney Channel | [>](https://webstream.odjezdy.online/CZ/Disney/video.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/DISNEYCHANNEL.cz.png"/> | Disney Channel | Disney.Channel.cz | unstable |
-| 40 | Prima SHOW | [>](http://90.178.86.156:9981/stream/channelid/748255433?ticket=216B5B41838A2332296FA05EDB09FA11B1A155EE&profile=pass) | Prima SHOW | Prima.Show.cz | unstable |
+| 40 | Prima SHOW | [>](http://90.178.86.156:9981/stream/channelid/748255433?ticket=216B5B41838A2332296FA05EDB09FA11B1A155EE&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/PRIMASHOW.cz.png"/> | Prima SHOW | Prima.Show.cz | unstable |
 | 41 | OCKO | [>](http://90.178.86.156:9981/stream/channelid/1183792288?ticket=6CE25AF67B8D74983939FCF3B123AD08A5B0BAE8&profile=pass) | OCKO | Óčko.cz | unstable |
 | 42 | OCKO STAR | [>](http://90.178.86.156:9981/stream/channelid/1340646702?ticket=6A7ED7E2087641A202EA744A9DE44B07A2EE2FAC&profile=pass) | OCKO STAR | Óčko.STAR.cz | unstable |
 | 43 | TV Barrandov | [>](http://90.178.86.156:9981/stream/channelid/1149773228?ticket=56A407B3D9D49568B131C27B70C4B903FD070FE5&profile=pass) | TV Barrandov | TV.Barrandov.cz | not-working |
