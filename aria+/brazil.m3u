@@ -77,23 +77,23 @@ http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/2189
 http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/22222
 #EXTINF:-1 tvg-id="SporTV3.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/SporTV3.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Sportv 3
 http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/7153
-#EXTINF:-1 tvg-id="Studio.Universal.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/studio-universal-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Studio Universal
+#EXTINF:-1 tvg-id="Studio.Universal.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/StudioUniversal.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Studio Universal
 http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/60684
 #EXTINF:-1 tvg-id="Canal.Saude.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/canal-saude-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",Canal Saude
 https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 #EXTINF:-1 tvg-id="Agro.Canal.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/agro-canal-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Agro Canal
 https://aovivo.equipea.com.br:5443/aovivort/streams/RmvrJTkqJYoGD6gD1725309082818.m3u8
-#EXTINF:-1 tvg-id="Canal.Rural.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/canal-rural-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Canal Rural
+#EXTINF:-1 tvg-id="Canal.Rural.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/CanalRural.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Canal Rural
 https://607d2a1a47b1f.streamlock.net/crur/smil:canalrural.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Record.News.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/record-news-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Record News
+#EXTINF:-1 tvg-id="Record.News.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/RecordNews.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Record News
 http://170.83.49.66:8083/RECORDNEWSHD/index.m3u8
-#EXTINF:-1 tvg-id="Tooncast.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/tooncast-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Tooncast
+#EXTINF:-1 tvg-id="Tooncast.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/Tooncast.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Tooncast
 http://170.83.49.66:8083/TOONCAST/index.m3u8
-#EXTINF:-1 tvg-id="Cartoonito.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/cartoonito-br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/Cartoonito.br.png" group-title="Brazil 🇧🇷" tvg-status="not-working",Cartoonito
 http://170.83.49.66:8083/BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="Band.Sports.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/band-sports-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",BAND Sports
+#EXTINF:-1 tvg-id="Band.Sports.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/BandSports.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",BAND Sports
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
-#EXTINF:-1 tvg-id="USA.Network.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/usa-network-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",USA Network
+#EXTINF:-1 tvg-id="USA.Network.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/USA.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",USA Network
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
-#EXTINF:-1 tvg-id="History.Channel.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/history-channel-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",History Channel
+#EXTINF:-1 tvg-id="History.Channel.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/HistoryChannel.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",History Channel
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8

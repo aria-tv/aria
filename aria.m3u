@@ -71,11 +71,11 @@ https://mob.webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 http://190.83.85.68/rede_brasil/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Saude.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/canal-saude-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",Canal Saude
 https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-#EXTINF:-1 tvg-id="Band.Sports.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/band-sports-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",BAND Sports
+#EXTINF:-1 tvg-id="Band.Sports.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/BandSports.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",BAND Sports
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
-#EXTINF:-1 tvg-id="USA.Network.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/usa-network-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",USA Network
+#EXTINF:-1 tvg-id="USA.Network.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/USA.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",USA Network
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
-#EXTINF:-1 tvg-id="History.Channel.br" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/history-channel-br.png" group-title="Brazil 🇧🇷" tvg-status="stable",History Channel
+#EXTINF:-1 tvg-id="History.Channel.br" tvg-logo="https://cdn.iptvboss.pro/logos/Brazil/HistoryChannel.br.png" group-title="Brazil 🇧🇷" tvg-status="stable",History Channel
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/TVK_2.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cambodia" tvg-status="stable",TVK2
 https://live.kh.malimarcdn.com/live/tvk2.stream/chunklist.m3u8
