@@ -621,7 +621,7 @@ http://kstv.us:8080/live/Felix12/3330312491/40725.ts
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg
 #EXTINF:-1 tvg-id="E!.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/EEntertainmentTelevision.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",E! (Leaves on December 31st)
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907715&extension=ts&play_token=wXLfghOT2v
-#EXTINF:-1 tvg-id="Fairchild.TV.ca" tvg-logo="https://i.ibb.co/j1mXv3z/schedule-logo1.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fairchild TV 1
+#EXTINF:-1 tvg-id="Fairchild.TV.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fairchild TV 1
 http://theariatv.github.io/channeldead.mp4
 #EXTINF:-1 tvg-id="Fairchild.TV.2.ca" tvg-logo="https://i.ibb.co/pByRhL7N/eWfNXvf.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fairchild TV 2
 http://theariatv.github.io/channeldead.mp4
