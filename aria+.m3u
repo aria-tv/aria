@@ -215,7 +215,7 @@ http://159.196.84.125:9981/stream/channelid/1736878013?profile=pass
 http://159.196.84.125:9981/stream/channelid/1297185641?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/10.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Network 10
 http://159.196.84.125:9981/stream/channelid/811002629?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/10_Drama_2025_logo.svg/330px-10_Drama_2025_logo.svg.png" group-title="Australia 🇦🇺" tvg-status="unstable",10 Drama
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/10BOLDBrisbane.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",10 Drama
 http://159.196.84.125:9981/stream/channelid/1311644738?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e9/10_Comedy.svg/revision/latest?cb=20250629224211" group-title="Australia 🇦🇺" tvg-status="unstable",10 Comedy
 http://159.196.84.125:9981/stream/channelid/1885411835?profile=pass
