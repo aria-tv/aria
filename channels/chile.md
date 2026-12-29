@@ -16,4 +16,4 @@
 | 12 | CNN Chile | [>](http://138.36.253.13:8008/play/a00k/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/CNNChile.cl.png"/> | &nbsp; | not-working |
 | 13 | Canal Vive | [>](https://tr.live.clarovtrcdn.vtrplay.com/vivehdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/5/52/Vive_VTR.jpg/revision/latest?cb=20190412011653&path-prefix=es"/> | &nbsp; | not-working |
 | 14 | La Red 2 | [>](http://38.7.197.119:4000/play/a01b/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/La_Red_Logotipo_2021.svg/1200px-La_Red_Logotipo_2021.svg.png"/> | &nbsp; | unstable |
-| 15 | TVN | [>](http://38.7.197.119:4000/play/a01n/index.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/7/7e/TVN_Chile_2016.svg/revision/latest/scale-to-width-down/200?cb=20210906211028"/> | &nbsp; | unstable |
+| 15 | TVN | [>](http://38.7.197.119:4000/play/a01n/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/TVN.cl.png"/> | &nbsp; | unstable |
