@@ -53,7 +53,7 @@
 | 49 | FXX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2642) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png"/> | FXX.Canada.ca | unstable |
 | 50 | FXX West | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png"/> | FXX.Networks.Canada.ca | not-working |
 | 51 | Fox Sports Racing | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FoxSportsRacing.ca.png"/> | Fox.Sports.Racing.ca | not-working |
-| 52 | Game TV | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29249.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-tv-ca.png"/> | Game.TV.ca | unstable |
+| 52 | Game TV | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29249.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/GameTVCanada.ca.png"/> | Game.TV.ca | unstable |
 | 53 | Game+ | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-plus-ca.png"/> | Game.Plus.ca | not-working |
 | 54 | Global Toronto (CIII-DT) | [>](http://204.15.194.229:5004/auto/v41.1) | <img height="20" src="https://assets.vms.corusappservices.com/upload/staging/Global-Toronto_GuideLogo_240x144.png"/> | Global.(CIII-DT-41).Toronto.ca | unstable |
 | 55 | Global News BC1 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21223.ts) | <img height="20" src="https://globalnews.ca/wp-content/uploads/2015/01/BC1-pos-hor.png?w=320"/> | Global.News.BC1.ca | unstable |
