@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv1-fi.png"/> | &nbsp; | unstable |
+| 1 | Yle TV1 | [>](https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true) | <img height="20" src="https://cdn.iptvboss.pro/logos/Finland/YleTV1.fi.png"/> | &nbsp; | unstable |
 | 2 | Yle TV2 | [>](https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv2-fi.png"/> | &nbsp; | unstable |
 | 3 | MTV3 | [>](https://live-fi.tvkaista.net/mtv3/live.m3u8?hd=true) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv3-fi.png"/> | &nbsp; | unstable |
 | 4 | Nelonen | [>](https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/nelonen-fi.png"/> | &nbsp; | unstable |
