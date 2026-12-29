@@ -13,7 +13,7 @@ http://88.207.21.218:9981/stream/channelid/1370121079?profile=pass
 http://88.207.21.218:9981/stream/channelid/1367283234?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLKockica.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Kockica
 http://88.207.21.218:9981/stream/channelid/352766752?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/nova-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",Nova HD
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/Nova.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",Nova HD
 http://89.201.195.79:9981/stream/channelid/294410472?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-living-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",Doma HD
 http://88.207.21.218:9981/stream/channelid/1300843533?profile=pass
