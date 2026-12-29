@@ -8,4 +8,4 @@
 | 4 | TyC Sports | [>](https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1_1080p/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Argentina/TyCSports.ar.png"/> | &nbsp; | unstable |
 | 5 | GEN TV | [>](https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8) | <img height="20" src="https://gentvoficial.com/wp-content/uploads/2025/08/logo-footer.png"/> | &nbsp; | unstable |
 | 6 | Paka Paka | [>](http://38.250.127.17:9800/play/a0am/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Argentina/Pakapaka.ar.png"/> | &nbsp; | not-working |
-| 7 | Televisión Pública | [>](http://190.183.123.194:9981/stream/channelid/567003788?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Televisi%C3%B3n_P%C3%BAblica_%28Argentina_2021%29.png"/> | &nbsp; | not-working |
+| 7 | Televisión Pública | [>](http://190.183.123.194:9981/stream/channelid/567003788?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Argentina/TelevisionPublica.ar.png"/> | &nbsp; | not-working |
