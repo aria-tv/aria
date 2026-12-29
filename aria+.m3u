@@ -1205,7 +1205,7 @@ http://212.10.107.47:9981/stream/channelid/1548418828?profile=pass
 http://212.10.107.47:9981/stream/channelid/20794524?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/DRRamasjang.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",DR Ramasjang
 http://212.10.107.47:9981/stream/channelid/1571785928?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/BBC_Nordic_2023.svg/1200px-BBC_Nordic_2023.svg.png" group-title="Denmark 🇩🇰" tvg-status="not-working",BBC Nordic
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/BBCNordic.dk.png" group-title="Denmark 🇩🇰" tvg-status="not-working",BBC Nordic
 http://86.52.58.131:9981/stream/channelid/982754499?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",TV2
 http://212.10.107.47:9981/stream/channelid/688969442?profile=pass
