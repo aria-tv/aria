@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | ABC TV | [>](https://c.mjh.nz/abc-nsw.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-au.png"/> | &nbsp; | not-working |
+| 1 | ABC TV | [>](https://c.mjh.nz/abc-nsw.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/ABCPerth.au.png"/> | &nbsp; | not-working |
 | 2 | ABC Entertains | [>](https://c.mjh.nz/abc-me.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-entertains-au.png"/> | &nbsp; | stable |
 | 3 | ABC Kids | [>](https://c.mjh.nz/abc-kids.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-kids-au.png"/> | &nbsp; | stable |
 | 4 | ABC Family | [>](https://c.mjh.nz/abc-tv-plus.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-family-au.png"/> | &nbsp; | not-working |
