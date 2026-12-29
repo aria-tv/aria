@@ -32,3 +32,4 @@
 | 28 | Viva Plus | [>](http://str2.iptvhd.ru:8080/viva_plus/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/viva-plus-il.png"/> | &nbsp; | stable |
 | 29 | HOT Comedy | [>](http://str2.iptvhd.ru:8080/HOTCOMEDY/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/hot-comedy-il.png"/> | &nbsp; | not-working |
 | 30 | One | [>](http://str2.iptvhd.ru:8080/One/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/one-il.png"/> | &nbsp; | stable |
+| 31 | Arutz Hayeladim | [>](https://n-121-5.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/israel/arutz-hayeladim-il.png"/> | &nbsp; | stable |
