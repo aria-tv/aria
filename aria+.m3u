@@ -9,7 +9,7 @@ https://video-auth4.iol.pt/live_tvi_africa/live_tvi_africa/edge_servers/tviafric
 http://41.74.140.96:8000/play/a00b/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://rtc.cv/upload/img/apresentador/logotipo_tcv.png" group-title="Africa 🌍" tvg-status="not-working",TCV
 http://41.74.140.96:8000/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Bang_Bang_logo_2009.png" group-title="Albania 🇦🇱" tvg-status="not-working",Bang Bang
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Albania/BangBang.al.png" group-title="Albania 🇦🇱" tvg-status="not-working",Bang Bang
 https://ranapkz.site/RANAPK33k/TVD/play.php?id=193
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/db/%C3%87ufo_logo.png" group-title="Albania 🇦🇱" tvg-status="not-working",Cufo
 https://ranapkz.site/RANAPK33k/TVD/play.php?id=194
