@@ -115,9 +115,9 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45333.ts
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45334.ts
 #EXTINF:-1 tvg-id="Home.Network.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/HomeNetwork.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Home Network
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21202.ts
-#EXTINF:-1 tvg-id="History.Canada.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/history-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",History
+#EXTINF:-1 tvg-id="History.Canada.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/History.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",History
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44247.ts
-#EXTINF:-1 tvg-id="History.2.Canada.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/History2_logo_%282022%29.svg" group-title="Canada 🇨🇦" tvg-status="not-working",History 2
+#EXTINF:-1 tvg-id="History.2.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/HISTORY2.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",History 2
 http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/112783.ts
 #EXTINF:-1 tvg-id="HGTV.CA.ca" tvg-logo="https://i.ibb.co/WNVR55Q2/HGTV-2010-svg.png" group-title="Canada 🇨🇦" tvg-status="not-working",HGTV
 http://theariatv.github.io/channeldead.mp4
