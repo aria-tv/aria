@@ -17,9 +17,9 @@
 | 13 | Nova News | [>](http://78.130.234.23:9981/stream/channelid/890748357?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/NOVANEWS.bg.png"/> | &nbsp; | not-working |
 | 14 | Ring | [>](http://78.130.234.23:9981/stream/channelid/1373620928?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/RING.bg.png"/> | &nbsp; | not-working |
 | 15 | Evrokom | [>](http://78.130.234.23:9981/stream/channelid/1079185859?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/evrokom-bg.png"/> | &nbsp; | not-working |
-| 16 | Ekids | [>](http://78.130.234.23:9981/stream/channelid/1717094548?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/ekids-bg.png"/> | &nbsp; | not-working |
-| 17 | Supertoons | [>](http://77.76.8.12:82/supertoons/mpegts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/bulgaria/supertoons-bg.png"/> | &nbsp; | not-working |
-| 18 | Nickelodeon | [>](http://77.76.8.12:82/nickelodeon/mpegts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nickelodeon-us.png"/> | &nbsp; | not-working |
-| 19 | Nick Jr. | [>](http://77.76.8.12:82/nickjr/mpegts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-jr-us.png"/> | &nbsp; | not-working |
-| 20 | Nicktoons | [>](http://77.76.8.12:82/nicktoons/mpegts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-toons-us.png"/> | &nbsp; | not-working |
+| 16 | Ekids | [>](http://78.130.234.23:9981/stream/channelid/1717094548?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/EKids.bg.png"/> | &nbsp; | not-working |
+| 17 | Supertoons | [>](http://77.76.8.12:82/supertoons/mpegts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/SuperToons.bg.png"/> | &nbsp; | not-working |
+| 18 | Nickelodeon | [>](http://77.76.8.12:82/nickelodeon/mpegts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/Nickelodeon.bg.png"/> | &nbsp; | not-working |
+| 19 | Nick Jr. | [>](http://77.76.8.12:82/nickjr/mpegts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/NickJr.bg.png"/> | &nbsp; | not-working |
+| 20 | Nicktoons | [>](http://77.76.8.12:82/nicktoons/mpegts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Bulgaria/Nicktoons.bg.png"/> | &nbsp; | not-working |
 | 21 | Cartoonito | [>](http://77.76.8.12:82/cartoonito/mpegts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png"/> | &nbsp; | not-working |
