@@ -887,7 +887,7 @@ http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177299&ex
 http://1tv41.icu:8080/5ZCJFs/416986/66371
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="unstable",TVJ (Jamaica)
 http://ilvip.net:80/live/0546556529/0546556529/257137.ts
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="not-working",RETV (Jamaica)
+#EXTINF:-1 tvg-id="RETV (Jamaica)" tvg-logo="https://cdn.iptvboss.pro/logos/Caribbean/RETV.jm.png" group-title="Caribbean 🏝️" tvg-status="&nbsp;",RETV (Jamaica)
 http://1tv41.icu:8080/5ZCJFs/416986/21094
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="not-working",TVJ Sports (Jamaica)
 http://1tv41.icu:8080/5ZCJFs/416986/66077
