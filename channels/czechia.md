@@ -28,7 +28,7 @@
 | 24 | JOJ Family Ⓢ | [>](https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Family) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/JOJFAMILY.cz.png"/> | JojFamily.sk | not-working |
 | 25 | JOJ Cinema | [>](https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%20Cinema) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/JOJCINEMA.cz.png"/> | JojCinema.cz | not-working |
 | 26 | CS Film | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Film) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/cs-film-sk.png"/> | CSFilm.cz | not-working |
-| 27 | CS History | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-history-cz.png"/> | CSHistory.cz | not-working |
+| 27 | CS History | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CS%20History) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/CSHistory.cz.png"/> | CSHistory.cz | not-working |
 | 28 | CS Mystery | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cs-mystery-cz.png"/> | CSMystery.cz | not-working |
 | 29 | Óčko Ⓢ | [>](https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png"/> | Ocko.cz | stable |
 | 30 | Óčko Star Ⓢ | [>](https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-star-cz.png"/> | OckoStar.cz | stable |
