@@ -6,7 +6,7 @@
 | 2 | Boomerang Reborn | [>](https://twitch-m3u8.bastypro112.workers.dev/boomerangrebornalt/index.m3u8) | <img height="20" src="https://file.garden/aVld1TSOlQ1xao-b/boomerangreborn.png"/> | boomerangreborn | unstable |
 | 3 | Cartoon Network/Toomani Extras | [>](https://mci01.nive.live/8/index.m3u8) | <img height="20" src="https://static.wikitide.net/indietvwiki/3/33/CNExtras_Logo.png"/> | cnextras | not-working |
 | 4 | Eel Channel | [>](https://mci01.nive.live/28/index.m3u8) | <img height="20" src="https://cdn.vaughnsoft.net/profile/1781875585/eel_ch.jpg"/> | &nbsp; | not-working |
-| 5 | Toon Disney | [>](https://mci01.nive.live/29/index.m3u8) | <img height="20" src="https://static.wikitide.net/indietvwiki/thumb/a/a1/TD_AGAIN.png/800px-TD_AGAIN.png"/> | &nbsp; | not-working |
+| 5 | Toon Disney | [>](https://toy.vcdn.fyi/tdshuffle/index.m3u8) | <img height="20" src="https://static.wikitide.net/indietvwiki/thumb/a/a1/TD_AGAIN.png/800px-TD_AGAIN.png"/> | &nbsp; | stable |
 | 6 | Placid | [>](https://toy.vcdn.fyi/placid/index.m3u8) | <img height="20" src="https://static.wikitide.net/indietvwiki/0/03/Placid_%282026%29.svg"/> | &nbsp; | stable |
 | 7 | Magical | [>](https://watch.mistweather.com/hls/magicaltv/playlist.m3u8) | <img height="20" src="https://api.mistweather.com/api/v1.5/image/a5dacfb2-b663-40f8-a959-9cf03326f28c?width=96&height=96&fit=inside"/> | &nbsp; | not-working |
 | 8 | Animax_NA | [>](https://animax.live/hls/stream.m3u8) | <img height="20" src="https://static.wikitide.net/indietvwiki/2/22/Animax_NA_logo_%282025-12-05%29-v1234.svg"/> | &nbsp; | unstable |
