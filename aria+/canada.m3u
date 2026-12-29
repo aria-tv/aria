@@ -31,17 +31,17 @@ http://143.244.43.215:49893/ghLs2zdZSnFvSS00146d1d313e3e877129258db5c1707579b746
 http://44.25.145.45:5004/auto/v6.1
 #EXTINF:-1 tvg-id="CITY.Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CityTV East
 http://204.15.194.229:5004/auto/v57.1
-#EXTINF:-1 tvg-id="CMT.Canada.ca" tvg-logo="https://media.starlite.best/cmt.canada.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CMT
+#EXTINF:-1 tvg-id="CMT.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CMT
 https://m3usmart4k.gojo45749.workers.dev/?id=2587
-#EXTINF:-1 tvg-id="Cottage.Life.ca" tvg-logo="https://media.starlite.best/cottage.life.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Cottage Life
+#EXTINF:-1 tvg-id="Cottage.Life.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CottageLife.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Cottage Life
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29418.ts
-#EXTINF:-1 tvg-id="Crave1.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crave-1-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 1
+#EXTINF:-1 tvg-id="Crave1.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Crave1.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 1
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907607&extension=ts&play_token=YkA1JkFMxU
-#EXTINF:-1 tvg-id="Crave2.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crave-2-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 2
+#EXTINF:-1 tvg-id="Crave2.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Crave2.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 2
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907608&extension=ts&play_token=DViCxn2cKh
-#EXTINF:-1 tvg-id="Crave3.-.East.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crave-3-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 3
+#EXTINF:-1 tvg-id="Crave3.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Crave3.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 3
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907609&extension=ts&play_token=w1YsPT7Qz3
-#EXTINF:-1 tvg-id="Crave4.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crave-4-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 4
+#EXTINF:-1 tvg-id="Crave4.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Crave4.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crave 4
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907610&extension=ts&play_token=HOfq3dlHgp
 #EXTINF:-1 tvg-id="Crime.+.Investigation.Canada.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/crime-and-investigation-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crime and Investigation
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44268.ts
