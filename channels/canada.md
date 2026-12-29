@@ -47,7 +47,7 @@
 | 43 | FAITH TV | [>](http://theariatv.github.io/channeldead.mp4) | FAITH TV | &nbsp; | not-working |
 | 44 | Fight Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29398.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Fight_network_logo.svg/1200px-Fight_network_logo.svg.png"/> | Fight.Network.ca | unstable |
 | 45 | Flavour Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/59397.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FlavourNetwork.ca.png"/> | Flavour.Network.Canada.ca | unstable |
-| 46 | Food Network | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/food-network-us.png"/> | Food.Network.ca | not-working |
+| 46 | Food Network | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FoodNetwork.ca.png"/> | Food.Network.ca | not-working |
 | 47 | FX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2650) | <img height="20" src="https://media.starlite.best/fx.networks.ca.png"/> | FX.Networks.Canada.ca | unstable |
 | 48 | FX West | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://media.starlite.best/fx.networks.ca.png"/> | FX.Networks.Canada.ca | not-working |
 | 49 | FXX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2642) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fxx-us.png"/> | FXX.Canada.ca | unstable |
