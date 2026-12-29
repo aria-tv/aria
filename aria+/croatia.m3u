@@ -27,7 +27,7 @@ http://88.207.21.218:9981/stream/channelid/1188033740?profile=pass
 http://88.207.21.218:9981/stream/channelid/888216525?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLAdria.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Adria
 http://88.207.21.218:9981/stream/channelid/1782700814?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-passion-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Passion
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLPassion.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Passion
 http://88.207.21.218:9981/stream/channelid/1631882802?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/toon-kids-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",Toon Kids
 http://88.207.21.218:9981/stream/channelid/2043736018?profile=pass
