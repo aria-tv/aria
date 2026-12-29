@@ -15,7 +15,7 @@
 | 11 | CBC East | [>](http://204.15.194.229:5004/auto/v5.1) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png"/> | CBC.(CBLT).Toronto.ON.ca | not-working |
 | 12 | CBC News Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44286.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBCNewsNetwork.ca.png"/> | CBC.News.Network.ca | unstable |
 | 13 | CHCH (CHCH-DT) | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907406&extension=ts&play_token=Xs7KJWLbHg) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CHCH.ca.png"/> | CHCH.Hamilton.ON.ca | unstable |
-| 14 | NTV (CJON-DT) | [>](http://143.244.43.215:49893/ghLs2zdZSnFvSS00146d1d313e3e877129258db5c1707579b746f27f75f2f7efba8a/tracks-v1a1/mono.m3u8?token=72a2cf112f34eee9507e3ec5510d8c97) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/NTVBangla.ca.png"/> | &nbsp; | unstable |
+| 14 | NTV (CJON-DT) | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2666) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"/> | &nbsp; | unstable |
 | 15 | CHEK (CHEK-DT) | [>](http://44.25.145.45:5004/auto/v6.1) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CHEK.ca.png"/> | CHEK.Victoria.BC.ca | not-working |
 | 16 | CityTV East | [>](http://204.15.194.229:5004/auto/v57.1) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png"/> | CITY.Toronto.ON.ca | unstable |
 | 17 | CMT | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2587) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png"/> | CMT.Canada.ca | not-working |
