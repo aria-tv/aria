@@ -549,9 +549,9 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8
 #EXTINF:-1 tvg-id="APTN.Languages.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/APTNLanguages.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",APTN Languages
 http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts
-#EXTINF:-1 tvg-id="BBC.Earth.HD.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/bbc-earth-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",BBC Earth
+#EXTINF:-1 tvg-id="BBC.Earth.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",BBC Earth
 https://m3usmart4k.gojo45749.workers.dev/?id=2694
-#EXTINF:-1 tvg-id="BBC.First.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC First
+#EXTINF:-1 tvg-id="BBC.First.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCFirst.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC First
 http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935" group-title="Canada 🇨🇦" tvg-status="not-working",beIN Sports Canada
 https://m3usmart4k.gojo45749.workers.dev/?id=2558
