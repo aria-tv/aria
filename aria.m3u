@@ -85,7 +85,7 @@ https://live.ams.com.kh/app/stream/playlist.m3u8
 https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cambodia.mom-gmr.org/uploads/_processed_/4/9/csm_18-400_import_301618af97.png" group-title="Cambodia" tvg-status="stable",SEA TV
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
-#EXTINF:-1 tvg-id="Knowledge.Network.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/knowledge-network-ca.png" group-title="Canada 🇨🇦" tvg-status="stable",Knowledge Network
+#EXTINF:-1 tvg-id="Knowledge.Network.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/KnowledgeNetwork.ca.png" group-title="Canada 🇨🇦" tvg-status="stable",Knowledge Network
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/13c_%282025%29.png" group-title="Chile 🇨🇱" tvg-status="stable",13C
 http://190.83.15.112:8000/play/a052/index.m3u8
