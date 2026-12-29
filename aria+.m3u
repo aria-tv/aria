@@ -217,23 +217,23 @@ http://159.196.84.125:9981/stream/channelid/1297185641?profile=pass
 http://159.196.84.125:9981/stream/channelid/811002629?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/10BOLDBrisbane.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",10 Drama
 http://159.196.84.125:9981/stream/channelid/1311644738?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e9/10_Comedy.svg/revision/latest?cb=20250629224211" group-title="Australia 🇦🇺" tvg-status="unstable",10 Comedy
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/10PeachBrisbane.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",10 Comedy
 http://159.196.84.125:9981/stream/channelid/1885411835?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/nickelodeon-au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Nickelodeon
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/Nickelodeon.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Nickelodeon
 http://159.196.84.125:9981/stream/channelid/1773436072?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/you-tv-au.png" group-title="Australia 🇦🇺" tvg-status="unstable",You TV
 http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/gecko-tv-au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Gecko
 http://159.196.84.125:9981/stream/channelid/1172460123?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Seven_%282003%29.svg/revision/latest?cb=20210502163741" group-title="Australia 🇦🇺" tvg-status="not-working",7 Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7 Network
 http://159.196.84.125:9981/stream/channelid/990019146?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/33/7two_2020.svg/revision/latest?cb=20200728123516" group-title="Australia 🇦🇺" tvg-status="not-working",7two
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7two
 http://159.196.84.125:9981/stream/channelid/68277909?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/54/7mate_2020.svg/revision/latest?cb=20200710160634" group-title="Australia 🇦🇺" tvg-status="not-working",7mate
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7mate
 http://159.196.84.125:9981/stream/channelid/276457669?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f6/7flix_2020.svg/revision/latest?cb=20200728124851" group-title="Australia 🇦🇺" tvg-status="unstable",7flix
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7flixCanberra.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7flix
 http://159.196.84.125:9981/stream/channelid/468392388?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/7Bravo_2024.svg/revision/latest?cb=20240508040002" group-title="Australia 🇦🇺" tvg-status="unstable",7bravo
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7BravoBrisbane.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7bravo
 http://159.196.84.125:9981/stream/channelid/933551435?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/racing-com-au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Racing.com
 http://159.196.84.125:9981/stream/channelid/908132787?profile=pass
