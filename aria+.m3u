@@ -1221,7 +1221,7 @@ http://212.10.107.47:9981/stream/channelid/844841987?profile=pass
 http://212.10.107.47:9981/stream/channelid/1443435740?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/dk4-dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",dk4
 http://212.10.107.47:9981/stream/channelid/1254619829?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-charlie-dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",TV2 Charlie
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/TV2CHARLIE.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",TV2 Charlie
 http://212.10.107.47:9981/stream/channelid/491207877?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/denmark/tv2-echo-dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",TV2 Echo
 http://212.10.107.47:9981/stream/channelid/797996765?profile=pass
