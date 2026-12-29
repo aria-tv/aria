@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv1-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle TV1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Finland/YleTV1.fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle TV1
 https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv2-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle TV2
 https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true
