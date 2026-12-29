@@ -50,8 +50,8 @@
 | 46 | Food Network | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FoodNetwork.ca.png"/> | Food.Network.ca | not-working |
 | 47 | FX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2650) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FX.ca.png"/> | FX.Networks.Canada.ca | unstable |
 | 48 | FX West | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FX.ca.png"/> | FX.Networks.Canada.ca | not-working |
-| 49 | FXX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2642) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fxx-us.png"/> | FXX.Canada.ca | unstable |
-| 50 | FXX West | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://media.starlite.best/fxx.canada.ca.png"/> | FXX.Networks.Canada.ca | not-working |
+| 49 | FXX | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2642) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png"/> | FXX.Canada.ca | unstable |
+| 50 | FXX West | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png"/> | FXX.Networks.Canada.ca | not-working |
 | 51 | Fox Sports Racing | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/fox-sports-racing-ca.png"/> | Fox.Sports.Racing.ca | not-working |
 | 52 | Game TV | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29249.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-tv-ca.png"/> | Game.TV.ca | unstable |
 | 53 | Game+ | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-plus-ca.png"/> | Game.Plus.ca | not-working |
