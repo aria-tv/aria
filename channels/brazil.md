@@ -30,10 +30,10 @@
 | 26 | Gloob | [>](http://45.185.11.126:8000/play/a07v/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/Gloob.br.png"/> | Gloob.br | not-working |
 | 27 | Gloobinho | [>](http://45.185.11.126:8000/play/a071/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/Gloobinho.br.png"/> | Gloobinho.br | not-working |
 | 28 | GNT | [>](http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/13770) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/GNT.br.png"/> | GNT.br | not-working |
-| 29 | Multishow | [>](http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/46178) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/multishow-br.png"/> | Multishow.br | not-working |
-| 30 | Globo News | [>](http://45.185.11.126:8000/play/a08d/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/globo-news-br.png"/> | Globo.News.br | not-working |
+| 29 | Multishow | [>](http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/46178) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/Multishow.br.png"/> | Multishow.br | not-working |
+| 30 | Globo News | [>](http://45.185.11.126:8000/play/a08d/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/GloboNews.br.png"/> | Globo.News.br | not-working |
 | 31 | Globoplay Novelas | [>](http://45.185.11.126:8000/play/a06w/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/globoplay-novelas-br.png"/> | Globoplay.Novelas.br | not-working |
-| 32 | BIS | [>](http://45.185.11.126:8000/play/a07w/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/bis-br.png"/> | BIS.br | not-working |
+| 32 | BIS | [>](http://45.185.11.126:8000/play/a07w/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Brazil/BIS.br.png"/> | BIS.br | not-working |
 | 33 | Arte1 | [>](http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/13631) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/arte1-br.png"/> | Combate.br | not-working |
 | 34 | BAND News | [>](http://170.83.49.66:8083/BANDNEWSHD/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/band-news-br.png"/> | Band.News.br | not-working |
 | 35 | Megapix | [>](http://143.244.35.74:8880/IgorRangelXX/IgorRangel3/13720) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/megapix-br.png"/> | Megapix.br | not-working |
