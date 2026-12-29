@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | La Red | [>](http://38.7.197.119:4000/play/a01a/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/La_Red_Logotipo_2021.svg/1200px-La_Red_Logotipo_2021.svg.png"/> | &nbsp; | unstable |
+| 1 | La Red | [>](http://38.7.197.119:4000/play/a01a/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Chile/LaRed.cl.png"/> | &nbsp; | unstable |
 | 2 | Chilevision | [>](http://38.7.195.43:8000/play/a02g) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Chilevisi%C3%B3n_%282018-%29.png/1200px-Chilevisi%C3%B3n_%282018-%29.png"/> | &nbsp; | not-working |
 | 3 | CHV Noticias | [>](http://38.7.195.43:8000/play/a02i) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/c/c7/CHV_Noticias_2018.png"/> | &nbsp; | not-working |
 | 4 | MEGA | [>](http://177.93.46.178:8001/play/a00e/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Logotipo_de_Mega_%282020-%29.svg"/> | &nbsp; | not-working |
