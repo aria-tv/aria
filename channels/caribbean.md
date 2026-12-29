@@ -4,7 +4,7 @@
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | CVM (Jamaica) | [>](http://1tv41.icu:8080/5ZCJFs/416986/66371) | <img height="20" src="https://cdn.iptvboss.pro/logos/Caribbean/CVMJamaica.jm.png"/> | CVM (Jamaica) | &nbsp; | not-working |
 | 2 | TVJ (Jamaica) | [>](http://ilvip.net:80/live/0546556529/0546556529/257137.ts) | TVJ (Jamaica) | &nbsp; | unstable |
-| 3 | RETV (Jamaica) | [>](http://1tv41.icu:8080/5ZCJFs/416986/21094) | RETV (Jamaica) | &nbsp; | not-working |
+| 3 | RETV (Jamaica) | [>](http://1tv41.icu:8080/5ZCJFs/416986/21094) | <img height="20" src="https://cdn.iptvboss.pro/logos/Caribbean/RETV.jm.png"/> | RETV (Jamaica) | &nbsp; | not-working |
 | 4 | TVJ Sports (Jamaica) | [>](http://1tv41.icu:8080/5ZCJFs/416986/66077) | TVJ Sports (Jamaica) | &nbsp; | not-working |
 | 5 | JNN (Jamaica) | [>](http://1tv41.icu:8080/5ZCJFs/416986/99566) | JNN (Jamaica) | &nbsp; | not-working |
 | 6 | RUSH Sports (Any Caribbean Country) | [>](http://1tv41.icu:8080/5ZCJFs/416986/100043) | RUSH Sports (Any Caribbean Country) | &nbsp; | not-working |
