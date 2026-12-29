@@ -91,9 +91,9 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29398.ts
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/59397.ts
 #EXTINF:-1 tvg-id="Food.Network.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FoodNetwork.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Food Network
 http://theariatv.github.io/channeldead.mp4
-#EXTINF:-1 tvg-id="FX.Networks.Canada.ca" tvg-logo="https://media.starlite.best/fx.networks.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",FX
+#EXTINF:-1 tvg-id="FX.Networks.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FX.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",FX
 https://m3usmart4k.gojo45749.workers.dev/?id=2650
-#EXTINF:-1 tvg-id="FX.Networks.Canada.ca" tvg-logo="https://media.starlite.best/fx.networks.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FX West
+#EXTINF:-1 tvg-id="FX.Networks.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FX.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FX West
 http://theariatv.github.io/channeldead.mp4
 #EXTINF:-1 tvg-id="FXX.Canada.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fxx-us.png" group-title="Canada 🇨🇦" tvg-status="unstable",FXX
 https://m3usmart4k.gojo45749.workers.dev/?id=2642
