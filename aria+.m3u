@@ -135,7 +135,7 @@ http://190.183.123.194:9981/stream/channelid/567003788?profile=pass
 https://dai.google.com/linear/hls/pb/event/n138F0CsRVCgtuMoGGz9WA/stream/2ad2d995-0905-42cf-8c73-8f317a543784:TPE2/master.m3u8?CMCD=mtp%3D1600%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22f3db59e3-1954-4384-a4e0-c4cd5aadbe43%22%2Csu
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Hell's Kitchen
 https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://media.discordapp.net/attachments/1399831905708277868/1587594271702384711/ARIA_FAST.png?ex=6b3581e2&is=6b343062&hm=2d1656d807e4ad42ee2c9c0be6346d17ed408752744f9efed5b8a7bd0a880262&format=webp&quality=lossless&width=1280&height=960" group-title="Aria FAST" tvg-status="stable",Nosey UK
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Nosey UK
 https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
