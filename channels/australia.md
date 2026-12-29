@@ -23,12 +23,12 @@
 | 19 | 7mate | [>](http://159.196.84.125:9981/stream/channelid/276457669?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png"/> | &nbsp; | not-working |
 | 20 | 7flix | [>](http://159.196.84.125:9981/stream/channelid/468392388?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7flixCanberra.au.png"/> | &nbsp; | unstable |
 | 21 | 7bravo | [>](http://159.196.84.125:9981/stream/channelid/933551435?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7BravoBrisbane.au.png"/> | &nbsp; | unstable |
-| 22 | Racing.com | [>](http://159.196.84.125:9981/stream/channelid/908132787?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/racing-com-au.png"/> | &nbsp; | unstable |
-| 23 | 9 Network | [>](http://44.32.200.142:5004/auto/v90) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/2/20/Nine_2023.svg/revision/latest?cb=20240111174930"/> | &nbsp; | not-working |
-| 24 | 9Go! | [>](http://44.32.200.142:5004/auto/v93) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/a/a4/9Go%21_2017-.png/revision/latest?cb=20240610101234"/> | &nbsp; | not-working |
-| 25 | 9Gem | [>](http://44.32.200.142:5004/auto/v92) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/f/f6/9Gem_2017.svg/revision/latest?cb=20191126203640"/> | &nbsp; | not-working |
-| 26 | 9Life | [>](http://44.32.200.142:5004/auto/v94) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/36/9Life_2015-flat.svg/revision/latest?cb=20191126203559"/> | &nbsp; | not-working |
-| 27 | 9Rush | [>](http://44.32.200.142:5004/auto/v96) | <img height="20" src="https://www.nineforbrands.com.au/wp-content/uploads/2020/08/9RUSH_2D_LOGO_DESERT_RGB.png"/> | &nbsp; | not-working |
+| 22 | Racing.com | [>](http://159.196.84.125:9981/stream/channelid/908132787?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/RACINGCOM.au.png"/> | &nbsp; | unstable |
+| 23 | 9 Network | [>](http://44.32.200.142:5004/auto/v90) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/Channel9Adelaide.au.png"/> | &nbsp; | not-working |
+| 24 | 9Go! | [>](http://44.32.200.142:5004/auto/v93) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9GO%21Darwin.au.png"/> | &nbsp; | not-working |
+| 25 | 9Gem | [>](http://44.32.200.142:5004/auto/v92) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9Gem.au.png"/> | &nbsp; | not-working |
+| 26 | 9Life | [>](http://44.32.200.142:5004/auto/v94) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9LifeAdelaide.au.png"/> | &nbsp; | not-working |
+| 27 | 9Rush | [>](http://44.32.200.142:5004/auto/v96) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/9Rush.png"/> | &nbsp; | not-working |
 | 28 | Comedy | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263591&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/comedy-au.png"/> | &nbsp; | not-working |
 | 29 | Lifestyle | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263675&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/lifestyle-au.png"/> | &nbsp; | not-working |
 | 30 | Showcase | [>](http://aox.p13.pro/play/live.php?mac=00:1A:79:C6:E1:17&stream=2263681&extension=ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/showcase-au.png"/> | &nbsp; | not-working |
