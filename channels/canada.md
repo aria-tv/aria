@@ -2,15 +2,15 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | Adult Swim | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/11598.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/adult-swim-ca.png"/> | Adult.Swim.-.East.ca | unstable |
-| 2 | AMI | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/AMItv.svg/1200px-AMItv.svg.png"/> | AMI.TV.ca | unstable |
-| 3 | APTN | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/aptn-ca.png"/> | APTN.-.East.ca | unstable |
-| 4 | APTN Languages | [>](http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts) | <img height="20" src="https://creeliteracy.org/wp-content/uploads/2024/09/Screenshot-2024-09-09-at-3.16.52%E2%80%AFPM.png"/> | APTN.Languages.ca | not-working |
+| 1 | Adult Swim | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/11598.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/AdultSwim.ca.png"/> | Adult.Swim.-.East.ca | unstable |
+| 2 | AMI | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/AmiTV.ca.png"/> | AMI.TV.ca | unstable |
+| 3 | APTN | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/APTN.ca.png"/> | APTN.-.East.ca | unstable |
+| 4 | APTN Languages | [>](http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/APTNLanguages.ca.png"/> | APTN.Languages.ca | not-working |
 | 5 | BBC Earth | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2694) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/bbc-earth-ca.png"/> | BBC.Earth.HD.ca | not-working |
-| 6 | BBC First | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/9/91/BBC_First_Foxtel_logo.svg"/> | BBC.First.HD.ca | unstable |
+| 6 | BBC First | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png"/> | BBC.First.HD.ca | unstable |
 | 7 | beIN Sports Canada | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2558) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935"/> | &nbsp; | not-working |
-| 8 | BNN Bloomberg | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2583) | <img height="20" src="https://media.starlite.best/bnn.bloomberg.ca.png"/> | bnn.bloomberg.ca | unstable |
-| 9 | Boomerang | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/boomerang-ca.png"/> | Boomerang.Canada.ca | unstable |
+| 8 | BNN Bloomberg | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2583) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png"/> | bnn.bloomberg.ca | unstable |
+| 9 | Boomerang | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/Boomerang.ca.png"/> | Boomerang.Canada.ca | unstable |
 | 10 | Cartoon Network | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907633&extension=ts&play_token=V5uZw32EbT) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cartoon-network-ca.png"/> | Cartoon.Network.Canada.-.East.ca | unstable |
 | 11 | CBC East | [>](http://204.15.194.229:5004/auto/v5.1) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/cbc-toronto-ca.png"/> | CBC.(CBLT).Toronto.ON.ca | not-working |
 | 12 | CBC News Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44286.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/cbc-news-network-ca.png"/> | CBC.News.Network.ca | unstable |
