@@ -59,7 +59,7 @@
 | 55 | Global News BC1 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21223.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/GlobalNewsBC1.ca.png"/> | Global.News.BC1.ca | unstable |
 | 56 | HBO | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45333.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/HBO1.ca.png"/> | HBO1.ca | unstable |
 | 57 | HBO 2 | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/45334.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/HBO2.ca.png"/> | HBO.2.HD.(HBO2).ca | unstable |
-| 58 | Home Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21202.ts) | <img height="20" src="https://i.ibb.co/fGMcLQTP/Home-Network-logo-svg.png"/> | Home.Network.ca | unstable |
+| 58 | Home Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21202.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/HomeNetwork.ca.png"/> | Home.Network.ca | unstable |
 | 59 | History | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44247.ts) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/history-channel-ca.png"/> | History.Canada.East.ca | unstable |
 | 60 | History 2 | [>](http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/112783.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/c/c9/History2_logo_%282022%29.svg"/> | History.2.Canada.ca | not-working |
 | 61 | HGTV | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://i.ibb.co/WNVR55Q2/HGTV-2010-svg.png"/> | HGTV.CA.ca | not-working |
