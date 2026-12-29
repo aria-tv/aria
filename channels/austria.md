@@ -14,5 +14,5 @@
 | 10 | ServusTV | [>](http://193.154.67.174:9981/stream/channelid/1190779055?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ServusTV.at.png"/> | ServusTV | not-working |
 | 11 | Tirol TV | [>](http://212.186.45.34:9981/stream/channelid/308149845?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/TirolTV.at.png"/> | Tirol TV | not-working |
 | 12 | ProSieben Austria | [>](http://212.95.30.186:9981/stream/channelid/719855917?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ProSieben.at.png"/> | ProSieben Austria | unstable |
-| 13 | Kabel Eins Austria | [>](http://212.95.30.186:9981/stream/channelid/1665759621?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/ded14cb4fe1f98bf27f4e628e1cb8622ac3c53ee/countries/austria/kabel-eins-austria-at.png"/> | Kabel Eins Austria | unstable |
+| 13 | Kabel Eins Austria | [>](http://212.95.30.186:9981/stream/channelid/1665759621?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/KabelEins.at.png"/> | Kabel Eins Austria | unstable |
 | 14 | Canal+ Action | [>](http://5.231.70.95/CanalActionHDMax/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/ded14cb4fe1f98bf27f4e628e1cb8622ac3c53ee/countries/austria/canal-plus-action-austria-at.png"/> | &nbsp; | not-working |
