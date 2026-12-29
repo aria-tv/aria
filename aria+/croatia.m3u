@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/hrt-1-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",HRT 1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/HRT1.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",HRT 1
 http://88.207.21.218:9981/stream/channelid/966025490?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/hrt-2-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",HRT 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/HRT2.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",HRT 2
 http://88.207.21.218:9981/stream/channelid/462753074?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/hrt-3-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",HRT 3
 http://88.207.21.218:9981/stream/channelid/578628343?profile=pass
