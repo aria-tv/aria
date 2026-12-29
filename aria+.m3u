@@ -1035,7 +1035,7 @@ http://88.207.21.218:9981/stream/channelid/1154560296?profile=pass
 http://88.207.21.218:9981/stream/channelid/1393287692?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/Sportskatelevizija.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",Sportska Televizija
 http://88.207.21.218:9981/stream/channelid/93847705?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/cmc-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",CMC
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/CMC-CroatianMusicChannel.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",CMC
 http://88.207.21.218:9981/stream/channelid/1495964521?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/otv-hr.png?raw=true" group-title="Croatia 🇭🇷" tvg-status="not-working",OTV
 http://88.207.21.218:9981/stream/channelid/457754451?profile=pass
