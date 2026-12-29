@@ -6,7 +6,7 @@
 | 2 | Discovery | [>](https://biptv.s.gy/discoveryuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DiscoveryChannel.uk.png"/> | Discovery.HD.uk | not-working |
 | 3 | Sky Atlantic | [>](https://biptv.s.gy/skyatlanticuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyAtlantic.uk.png"/> | Sky.Atlantic.HD.uk | not-working |
 | 4 | Sky Sports Main Event | [>](https://xemzi.short.gy/2000001) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEvent.uk.png"/> | SkySpMainEvHD.uk | unstable |
-| 5 | Sky Sports Main Event UHD | [>](https://xemzi.short.gy/2000015) | <img height="20" src="https://i.ibb.co/gwCk7Bc/sky-m-event-uhd.png"/> | SkySpMainEvHD.uk | unstable |
+| 5 | Sky Sports Main Event UHD | [>](https://xemzi.short.gy/2000015) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEventUHD.png"/> | SkySpMainEvHD.uk | unstable |
 | 6 | Sky Sports Premier League | [>](https://xemzi.short.gy/2000002) | <img height="20" src="https://i.ibb.co/rcSRMh9/sky-sports-pl.png"/> | SkySp.PL.HD.uk | unstable |
 | 7 | Sky Sports Football | [>](https://xemzi.short.gy/2000003) | <img height="20" src="https://i.ibb.co/WcCrBqx/sky-football.png"/> | SkySp.Fball.HD.uk | unstable |
 | 8 | Sky Sports News | [>](https://xemzi.short.gy/2000004) | <img height="20" src="https://i.ibb.co/7WMDvDP/sky-news.png"/> | SkySp.News.HD.uk | unstable |
