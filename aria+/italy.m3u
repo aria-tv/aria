@@ -97,13 +97,13 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177743&e
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=177654&extension=ts&play_token=wAewzgUq9E
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/sky-arte-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",Sky Arte
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1167209&extension=ts&play_token=IfXa0tAoqG
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/disney-jr-uk.png" group-title="Italy 🇮🇹" tvg-status="unstable",Disney Jr.
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/disney-jr-uk.png" group-title="Italy 🇮🇹" tvg-status="not-working",Disney Jr.
 http://83.29.64.200:8001/1:0:19:DFD:2260:FBFF:820000:0:0:0:
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/dea-kids-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",DeAKids
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/dea-kids-it.png" group-title="Italy 🇮🇹" tvg-status="not-working",DeAKids
 http://83.29.64.200:8001/1:0:1:2CC4:19C8:FBFF:820000:0:0:0:
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/dea-junior-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",DeAJunior
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/dea-junior-it.png" group-title="Italy 🇮🇹" tvg-status="not-working",DeAJunior
 http://83.29.64.200:8001/1:0:1:2C31:19C8:FBFF:820000:0:0:0:
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/cartoon-network-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",Cartoon Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/cartoon-network-it.png" group-title="Italy 🇮🇹" tvg-status="not-working",Cartoon Network
 http://83.29.64.200:8001/1:0:19:37B2:2260:FBFF:820000:0:0:0:
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/boomerang-it.png" group-title="Italy 🇮🇹" tvg-status="unstable",Boomerang
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/boomerang-it.png" group-title="Italy 🇮🇹" tvg-status="not-working",Boomerang
 http://83.29.64.200:8001/1:0:1:3C07:19C8:FBFF:820000:0:0:0
