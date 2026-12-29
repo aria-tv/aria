@@ -367,7 +367,7 @@ http://94.140.179.76:9981/stream/channelid/1055186061?profile=pass
 http://94.140.179.76:9981/stream/channelid/1264893039?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Belgium/RTLTVI.be.png" group-title="Belgium 🇧🇪" tvg-status="unstable",RTL TVI
 https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/tipik-be.png" group-title="Belgium 🇧🇪" tvg-status="stable",Tipik
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Belgium/Tipik.be.png" group-title="Belgium 🇧🇪" tvg-status="stable",Tipik
 http://204.152.198.164:520/stream/test/rtbftipiklive5/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Bosnia And Herzegovina 🇧🇦" tvg-status="stable",BHT 1 HD
 https://mob.webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
