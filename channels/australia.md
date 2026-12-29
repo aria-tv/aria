@@ -6,7 +6,7 @@
 | 2 | ABC Entertains | [>](https://c.mjh.nz/abc-me.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/ABCMEMelbourne.au.png"/> | &nbsp; | stable |
 | 3 | ABC Kids | [>](https://c.mjh.nz/abc-kids.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/AbcKids.au.png"/> | &nbsp; | stable |
 | 4 | ABC Family | [>](https://c.mjh.nz/abc-tv-plus.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-family-au.png"/> | &nbsp; | not-working |
-| 5 | ABC News | [>](https://c.mjh.nz/abc-news.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-news-au.png"/> | &nbsp; | not-working |
+| 5 | ABC News | [>](https://c.mjh.nz/abc-news.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/ABCNewsHobart.au.png"/> | &nbsp; | not-working |
 | 6 | SBS | [>](http://159.196.84.125:9981/stream/channelid/2038176257?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/sbs-au.png"/> | &nbsp; | not-working |
 | 7 | SBS2 | [>](http://159.196.84.125:9981/stream/channelid/1645496299?profile=pass) | <img height="20" src="https://i0.wp.com/tvtonight.com.au/wp-content/uploads/SBS2-.jpg?ssl=1"/> | &nbsp; | not-working |
 | 8 | SBS World Movie | [>](http://159.196.84.125:9981/stream/channelid/546450552?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/sbs-world-movie-au.png"/> | &nbsp; | not-working |
