@@ -6,8 +6,8 @@
 | 2 | AMI | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/AmiTV.ca.png"/> | AMI.TV.ca | unstable |
 | 3 | APTN | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/APTN.ca.png"/> | APTN.-.East.ca | unstable |
 | 4 | APTN Languages | [>](http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/APTNLanguages.ca.png"/> | APTN.Languages.ca | not-working |
-| 5 | BBC Earth | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2694) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/bbc-earth-ca.png"/> | BBC.Earth.HD.ca | not-working |
-| 6 | BBC First | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png"/> | BBC.First.HD.ca | unstable |
+| 5 | BBC Earth | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2694) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png"/> | BBC.Earth.HD.ca | not-working |
+| 6 | BBC First | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BBCFirst.ca.png"/> | BBC.First.HD.ca | unstable |
 | 7 | beIN Sports Canada | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2558) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935"/> | &nbsp; | not-working |
 | 8 | BNN Bloomberg | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2583) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png"/> | bnn.bloomberg.ca | unstable |
 | 9 | Boomerang | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/Boomerang.ca.png"/> | Boomerang.Canada.ca | unstable |
