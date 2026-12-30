@@ -1,6 +1,6 @@
 # Aria Fast
 
-| # | Channel 7| Link | Logo | EPG id | Type |
+| # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | Sitcom Central | [>](https://dai.google.com/linear/hls/pb/event/n138F0CsRVCgtuMoGGz9WA/stream/2ad2d995-0905-42cf-8c73-8f317a543784:TPE2/master.m3u8?CMCD=mtp%3D1600%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22f3db59e3-1954-4384-a4e0-c4cd5aadbe43%22%2Csu) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | not-working |
 | 2 | Hell's Kitchen | [>](https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
