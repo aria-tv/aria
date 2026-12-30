@@ -137,7 +137,7 @@
 | 133 | QVC West | [>](https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/4/48/QVC.svg/revision/latest/scale-to-width-down/250?cb=20190429184243"/> | QVCPacific.us | stable |
 | 134 | QVC2 | [>](https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/a/ab/QVC2_%282017%29.svg/revision/latest?cb=20210225125729"/> | QVC2.us | stable |
 | 135 | Discovery Familia | [>](http://200.115.120.1:8000/play/ca053) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-familia-us.png"/> | &nbsp; | unstable |
-| 136 | MeTV+ | [>](http://206.212.244.63/111/index.m3u8) | <img height="20" src="https://www.metv.com/images/MeTV_Plus_Color.png"/> | &nbsp; | not-working |
+| 136 | MeTV+ | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235499.m3u8) | <img height="20" src="https://www.metv.com/images/MeTV_Plus_Color.png"/> | &nbsp; | not-working |
 | 137 | Rewind TV | [>](http://206.212.244.63/111/index.m3u8) | <img height="20" src="https://rewindtv.com/wp-content/uploads/2021/08/RewindTV_logo_primary_black_withtagline.png"/> | &nbsp; | not-working |
 | 138 | Heartland | [>](http://206.212.244.63/111/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png"/> | &nbsp; | not-working |
 | 144 | Game Show Central | [>](http://200.115.120.1:8000/play/ca053) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Game_Show_Central.svg/250px-Game_Show_Central.svg.png"/> | &nbsp; | unstable |
@@ -186,3 +186,7 @@
 | 187 | FYI | [>](https://sr-live-ae2.akamaized.net/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/live_v3_nr_ae/0de5960457f74c6da3ce7e751d605d66/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fyi-us.png"/> | &nbsp; | unstable |
 | 188 | Crime + Investigation | [>](http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/crime-plus-investigation-us.png"/> | &nbsp; | unstable |
 | 189 | Destination America | [>](http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/crime-plus-investigation-us.png"/> | &nbsp; | unstable |
+| 190 | Great American Faith & Living | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235472.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/great-american-faith-and-living-us.png"/> | &nbsp; | unstable |
+| 191 | Military History | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235501.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/military-history-us.png"/> | &nbsp; | unstable |
+
+
