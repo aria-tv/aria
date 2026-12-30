@@ -13,3 +13,6 @@
 | 9 | Dateline 24/7 | [>](https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
 | 10 | Brat TV | [>](https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
 | 11 | Bravo Vault | [>](https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
+| 12 | U&Laughs | [>](https://jmp2.uk/stvp-GBBD3100003J5) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
+| 13 | AMC Reality | [>](https://jmp2.uk/stvp-GB2900009S9) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
+| 14 | POP | [>](https://jmp2.uk/stvp-GBBC430000128) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
