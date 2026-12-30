@@ -4031,7 +4031,7 @@ https://streamer.fibernet-tv.com/DISCOVERY-LIFE-1209/index.m3u8
 https://streamer.fibernet-tv.com/VICELAND-1209/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/travel-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Travel Channel
 https://streamer.fibernet-tv.com/TRAVEL-1410/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/travel-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",OWN
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/own-us.png" group-title="United States 🇺🇸" tvg-status="unstable",OWN
 https://streamer.fibernet-tv.com/OWN-1211/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-espanol-us.png" group-title="United States 🇺🇸" tvg-status="unstable",beIN Sports Espanol
 https://streamer.fibernet-tv.com/OWN-1211/index.m3u8
