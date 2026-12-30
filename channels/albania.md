@@ -14,7 +14,7 @@
 | 10 | News 24 | [>](https://tv.balkanweb.com/news24/livestream/playlist.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/News24.al.png"/> | &nbsp; | stable |
 | 11 | A2 CNN | [>](https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/A2CNN.al.png"/> | &nbsp; | unstable |
 | 12 | Ora News | [>](https://live1.mediadesk.al/oranews.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/OraNews.al.png"/> | &nbsp; | unstable |
-| 13 | TOP Channel | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=5&extension=ts&play_token=Hfy3UrTiL5) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/TopChannel.al.png"/> | &nbsp; | unstable |
+| 13 | TOP Channel | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=5&extension=ts&play_token=Hfy3UrTiL5) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/TopChannel.al.png"/> | &nbsp; | not-working |
 | 14 | Klan | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=9&extension=ts&play_token=kvqyaVR8oB) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/Klan.al.png"/> | &nbsp; | unstable |
 | 15 | RTSH 1 | [>](http://217.73.139.200:5443/play/a00f) | <img height="20" src="https://cdn.iptvboss.pro/logos/Albania/RTSH1.al.png"/> | &nbsp; | not-working |
 | 16 | RTSH 2 | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=67&extension=ts&play_token=RszxpMgIa8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/3c/RTSH22026.svg/revision/latest/scale-to-width-down/300?cb=20260921081306"/> | &nbsp; | unstable |

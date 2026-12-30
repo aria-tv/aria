@@ -35,8 +35,6 @@ https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 https://qatartv.akamaized.net/hls/live/20000611/qtv2/stream_04/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Argentina/ElTrece.ar.png" group-title="Argentina 🇦🇷" tvg-status="stable",El Trece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Sitcom Central
-https://dai.google.com/linear/hls/pb/event/n138F0CsRVCgtuMoGGz9WA/stream/2ad2d995-0905-42cf-8c73-8f317a543784:TPE2/master.m3u8?CMCD=mtp%3D1600%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22f3db59e3-1954-4384-a4e0-c4cd5aadbe43%22%2Csu
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Hell's Kitchen
 https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Nosey UK
@@ -71,10 +69,6 @@ https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="zenith" tvg-logo="https://webchnl.com/assets/img/channelicons/zenith.png?v=1773360618" group-title="Aria Web Channels 📺" tvg-status="stable",zén!th
 https://live.azenagroup.com/zenith/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Aria Web Channels 📺" tvg-status="stable",BirdONE
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Aria Web Channels 📺" tvg-status="stable",BirdTWO/BirdKIDS
-https://aria.5x0.org/channeldead.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/ABCMEMelbourne.au.png" group-title="Australia 🇦🇺" tvg-status="stable",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/AbcKids.au.png" group-title="Australia 🇦🇺" tvg-status="stable",ABC Kids
@@ -137,10 +131,6 @@ https://hls-m015-live-aka-canalplus.akamaized.net/live/disk/cnews-clair-hd/hls-v
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8
 #EXTINF:-1 tvg-id="BFM2.fr@HD" tvg-logo="https://static.s-sfr.fr/amac/BOL/Photos/image_bfm2.png" group-title="France 🇫🇷" tvg-status="stable",BFM2
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pirveli_Arkhi_Logo_2022.svg/1200px-Pirveli_Arkhi_Logo_2022.svg.png" group-title="Georgia 🇬🇪" tvg-status="stable",Pirveli Arkhi (1TV)
-https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgwMrBPeRCuNpL2M8TlkH0JNW3QOgLOBRjVV0N1kp7Xg&s=10" group-title="Georgia 🇬🇪" tvg-status="stable",Pirveli Arkhi Sporti (1TV Sport)
-https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/Imedi_Logo.png" group-title="Georgia 🇬🇪" tvg-status="stable",Imedi
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/rtl-de.png" group-title="Germany 🇩🇪" tvg-status="stable",RTL
@@ -265,20 +255,6 @@ https://cachehsi1a.netplus.ch/live/eds/dmaxitalia/browser-dash/dmaxitalia.mpd
 ttp://team-tv.co:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/italy/real-time-it.png" group-title="Italy 🇮🇹" tvg-status="stable",RealTime
 ttp://team-tv.co:81/realtime/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",NHK G
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",NHK E
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",Nippon TV
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",Fuji TV
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",TBS
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",TV Asahi
-https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",TV Tokyo
-https://aria.5x0.org/channeldead.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",NHK World Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Japan 🇯🇵" tvg-status="stable",NHK World Premium
@@ -415,8 +391,6 @@ http://ba261103.amazzin.pw/iptv/9YNR783B2M6ANV6KFA25R382/6376/index.m3u8
 http://ba261103.amazzin.pw/iptv/9YNR783B2M6ANV6KFA25R382/31750/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://tvtvtv.ru/logos/niki_kids.png" group-title="Ukraine 🇺🇦" tvg-status="stable",NIKI Kids
 http://ba261103.amazzin.pw/iptv/9YNR783B2M6ANV6KFA25R382/6332/index.m3u8
-#EXTINF:-1 tvg-id="Disney.Cinema.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/DisneyPlusCinema.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",Disney+ Cinema
-https://aria.5x0.org/channeldead.mp4
 #EXTINF:-1 tvg-id="BBC.One.Lon.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/BBCOne.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",BBC One
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",BBC Two

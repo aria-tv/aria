@@ -30,7 +30,7 @@
 | 26 | Sky Cinema Action | [>](https://a1xs.vip/210006) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaAction.uk.png"/> | Sky.Action.uk | not-working |
 | 27 | Sky Cinema Family | [>](https://a1xs.vip/210007) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaFamily.uk.png"/> | Sky.Family.HD.uk | not-working |
 | 28 | Sky Cinema Comedy | [>](https://a1xs.vip/210005) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaComedy.uk.png"/> | Sky.Comedy.Cinema.uk | not-working |
-| 29 | Disney+ Cinema | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DisneyPlusCinema.uk.png"/> | Disney.Cinema.uk | stable |
+| 29 | Disney+ Cinema | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DisneyPlusCinema.uk.png"/> | Disney.Cinema.uk | not-working |
 | 30 | Cartoon Network | [>](http://platinumxmedia.xyz/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40416.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/CartoonNetwork.uk.png"/> | CartoonNetwork.uk | unstable |
 | 31 | Boomerang | [>](http://204.52.191.254:80/play/live.php?mac=00:1A:79:E6:15:73&stream=717690&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Boomerang.uk.png"/> | Boomerang.uk | not-working |
 | 32 | Cartoonito | [>](http://204.52.191.254:80/play/live.php?mac=00:1A:79:E6:15:73&stream=162238&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Cartoonito.uk.png"/> | Cartoonito.uk | not-working |
@@ -65,7 +65,7 @@
 | 61 | 5DRAMA | [>](http://81.78.186.155:7000/stream/channelid/2109240032?ticket=0BF0684D9DA3252A9569E6D60CB0C6222BF57A14&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/5Drama.uk.png"/> | 5SELECT.uk | not-working |
 | 62 | Great! TV | [>](https://biptv.s.gy/greattvuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GREAT%21tv.uk.png"/> | Great.TV.uk | not-working |
 | 63 | Great! Action | [>](http://81.78.186.155:7000/stream/channelid/202413153?ticket=057B1D45A52048679A131141A958ED1B5DEB9780&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GREAT%21action.uk.png"/> | Great.Action.uk | not-working |
-| 64 | Great! Mystery | [>](https://biptv.s.gy/greatmysteryuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GREAT%21mystery.uk.png"/> | Great! Mystery | <img height= | unstable |
+| 64 | Great! Mystery | [>](https://biptv.s.gy/greatmysteryuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GREAT%21mystery.uk.png"/> | Great! Mystery | unstable |
 | 65 | Great! Romance/Great! Christmas | [>](https://biptv.s.gy/greatromanceuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GREAT%21romance.uk.png"/> | Great! Romance/Great! Christmas | not-working |
 | 66 | Sky Arts | [>](http://81.78.186.155:7000/stream/channelid/301482187?ticket=625A11AF533FBBE70619A9862B5648FA7146E2C4&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyArts.uk.png"/> | &nbsp; | not-working |
 | 67 | Together TV | [>](http://185.99.136.50:9981/stream/channelid/944647027?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/TogetherTV.uk.png"/> | Together.TV.uk | not-working |
@@ -83,5 +83,5 @@
 | 79 | U&DaveJaVu | [>](http:\\82.68.56.43:9981\stream\channelid\1021226135?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png"/> | U&Davejavu.uk | not-working |
 | 80 | U&Eden | [>](https://biptv.s.gy/uandedenuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/U%26Eden.uk.png"/> | U.and.Eden.uk | not-working |
 | 81 | E4 +1 | [>](http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png"/> | E4.+1.uk | not-working |
-| 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> |  | stable |
-| 83 | Star Bharat UK | [>](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png"/> |  | stable |
+| 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
+| 83 | Star Bharat UK | [>](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png"/> | &nbsp; | stable |

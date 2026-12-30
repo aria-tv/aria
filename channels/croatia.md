@@ -2,17 +2,17 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | HRT 1 | [>](http://188.252.167.222:9981/stream/channelid/966025490?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT1.hr.png"/> | &nbsp; | unstable |
-| 2 | HRT 2 | [>](http://188.252.167.222:9981/stream/channelid/462753074?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT2.hr.png"/> | &nbsp; | unstable |
-| 3 | HRT 3 | [>](http://188.252.167.222:9981/stream/channelid/578628343?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT3.hr.png"/> | &nbsp; | unstable |
-| 4 | HRT 4 | [>](http://188.252.167.222:9981/stream/channelid/1956094901?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT4.hr.png"/> | &nbsp; | unstable |
-| 5 | RTL Televizija | [>](http://188.252.167.222:9981/stream/channelid/1370121079?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-hr.png?raw=true"/> | &nbsp; | unstable |
-| 6 | RTL 2 | [>](http://188.252.167.222:9981/stream/channelid/1367283234?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTL2.hr.png"/> | &nbsp; | unstable |
+| 1 | HRT 1 | [>](http://188.252.167.222:9981/stream/channelid/966025490?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT1.hr.png"/> | &nbsp; | not-working |
+| 2 | HRT 2 | [>](http://188.252.167.222:9981/stream/channelid/462753074?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT2.hr.png"/> | &nbsp; | not-working |
+| 3 | HRT 3 | [>](http://188.252.167.222:9981/stream/channelid/578628343?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT3.hr.png"/> | &nbsp; | not-working |
+| 4 | HRT 4 | [>](http://188.252.167.222:9981/stream/channelid/1956094901?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT4.hr.png"/> | &nbsp; | not-working |
+| 5 | RTL Televizija | [>](http://188.252.167.222:9981/stream/channelid/1370121079?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-hr.png?raw=true"/> | &nbsp; | not-working |
+| 6 | RTL 2 | [>](http://188.252.167.222:9981/stream/channelid/1367283234?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTL2.hr.png"/> | &nbsp; | not-working |
 | 7 | RTL Kockica | [>](http://188.252.167.222:9981/stream/channelid/352766752?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLKockica.hr.png"/> | &nbsp; | unstable |
-| 8 | Nova HD | [>](http://188.252.167.222:9981/stream/channelid/1426019979?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/Nova.hr.png"/> | &nbsp; | unstable |
-| 9 | Doma HD | [>](http://188.252.167.222:9981/stream/channelid/1300843533?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/DomaTV.hr.png"/> | &nbsp; | unstable |
-| 10 | MAXtv Promo HD | [>](https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/Promo/default/index.mpd) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/MAXtvPromo.hr.png"/> | MAXtv Promo HD | &nbsp; | not-working |
-| 11 | N1 info HR (CNN Croatia) | [>](https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/N1.hr.png"/> | N1 info HR (CNN Croatia) | &nbsp; | unstable |
+| 8 | Nova HD | [>](http://188.252.167.222:9981/stream/channelid/1426019979?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/Nova.hr.png"/> | &nbsp; | not-working |
+| 9 | Doma HD | [>](http://188.252.167.222:9981/stream/channelid/1300843533?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/DomaTV.hr.png"/> | &nbsp; | not-working |
+| 10 | MAXtv Promo HD | [>](https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/Promo/default/index.mpd) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/MAXtvPromo.hr.png"/> | MAXtv Promo HD | not-working |
+| 11 | N1 info HR (CNN Croatia) | [>](https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/N1.hr.png"/> | N1 info HR (CNN Croatia) | unstable |
 | 12 | RTL Living | [>](http://88.207.21.218:9981/stream/channelid/1188033740?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLLiving.hr.png"/> | &nbsp; | not-working |
 | 13 | RTL Crime | [>](http://88.207.21.218:9981/stream/channelid/888216525?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLCrime.hr.png"/> | &nbsp; | not-working |
 | 14 | RTL Adria | [>](http://88.207.21.218:9981/stream/channelid/1782700814?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLAdria.hr.png"/> | &nbsp; | not-working |
