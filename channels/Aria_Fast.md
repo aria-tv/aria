@@ -16,3 +16,5 @@
 | 12 | U&Laughs | [>](https://jmp2.uk/stvp-GBBD3100003J5) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
 | 13 | AMC Reality | [>](https://jmp2.uk/stvp-GB2900009S9) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
 | 14 | POP | [>](https://jmp2.uk/stvp-GBBC430000128) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
+| 15 | Dennis and Gnasher | [>](https://jmp2.uk/stvp-GB2400008GK) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
+| 16 | Ketchup Junior | [>](https://jmp2.uk/stvp-GB3400003A9) | <img height="20" src="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png"/> | &nbsp; | stable |
