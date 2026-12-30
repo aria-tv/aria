@@ -57,109 +57,109 @@ http://41.205.93.154/AMC/index.m3u8
 https://streamer.fibernet-tv.com/USA-1521/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BET.us.png" group-title="United States 🇺🇸" tvg-status="unstable",BET
 http://95.143.42.59:1234/stream/fubochannels/bet/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bet-her-us.png" group-title="United States 🇺🇸" tvg-status="unstable",BET Her
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BETHer.us.png" group-title="United States 🇺🇸" tvg-status="unstable",BET Her
 http://95.143.42.59:1234/stream/fubochannels/bether/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cleo-tv-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Cleo TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/CleoTV.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Cleo TV
 http://lunar.pm:8080/live/2055676975/MAAvrCmWZ8FZ/105644.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bounce-tv-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Bounce
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BounceTV.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Bounce
 http://108.14.66.42:5004/auto/v31.2
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cb/Dabl_logo.svg/1200px-Dabl_logo.svg.png" group-title="United States 🇺🇸" tvg-status="not-working",Dabl
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Dabl.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Dabl
 http://108.14.66.42:5004/auto/v2.3
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bbc-america-us.png" group-title="United States 🇺🇸" tvg-status="unstable",BBC America
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BBCAmerica.us.png" group-title="United States 🇺🇸" tvg-status="unstable",BBC America
 https://bcovlive-a.akamaihd.net/7f5ec16d102f4b5d92e8e27bc95ff424/us-east-1/6240731308001/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/up-tv-us.png" group-title="United States 🇺🇸" tvg-status="not-working",UP TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/UP.us.png" group-title="United States 🇺🇸" tvg-status="not-working",UP TV
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/10525
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/we-tv-us.png" group-title="United States 🇺🇸" tvg-status="not-working",We TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/WeTV.us.png" group-title="United States 🇺🇸" tvg-status="not-working",We TV
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/9237
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/oxygen-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Oxygen True Crimes
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Oxygen.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Oxygen True Crimes
 https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L4W-HCIJD2VSjvH6wrG2AIc/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tbs-us.png" group-title="United States 🇺🇸" tvg-status="unstable",TBS
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TBS.us.png" group-title="United States 🇺🇸" tvg-status="unstable",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tbs-us.png" group-title="United States 🇺🇸" tvg-status="stable",TBS West
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TBS.us.png" group-title="United States 🇺🇸" tvg-status="stable",TBS West
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fx-us.png" group-title="United States 🇺🇸" tvg-status="not-working",FX
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FX.us.png" group-title="United States 🇺🇸" tvg-status="not-working",FX
 http://23.237.104.106:8080/USA_FX/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fxx-us.png" group-title="United States 🇺🇸" tvg-status="not-working",FXX
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FXX.us.png" group-title="United States 🇺🇸" tvg-status="not-working",FXX
 http://23.237.104.106:8080/USA_FXX/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bravo-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Bravo
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Bravo.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/e-entertainment-us.png" group-title="United States 🇺🇸" tvg-status="unstable",E!
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/EEntertainmentTelevision.us.png" group-title="United States 🇺🇸" tvg-status="unstable",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tlc-us.png" group-title="United States 🇺🇸" tvg-status="not-working",TLC
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TLC.us.png" group-title="United States 🇺🇸" tvg-status="not-working",TLC
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46691
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/paramount-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Paramount Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/ParamountNetwork.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hallmark-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Hallmark Channel
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/HallmarkChannel.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Hallmark Channel
 https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L1q4my6fUg08Q2zqVa-uUJQ/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hallmark-mystery-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Hallmark Mystery
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/HallmarkMystery.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Hallmark Mystery
 https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L-9sP0Dd9Kj61EQ1M2lGYPE/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/great-american-family-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Great American Family
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/GreatAmericanFamily.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Great American Family
 https://streamer.fibernet-tv.com/GAC-1407/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/lifetime-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Lifetime
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Lifetime.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Lifetime
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235493.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/lifetime-movie-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Lifetime Movie Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/LifetimeMoviesNetwork.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Lifetime Movie Network
 http://23.237.104.27:8080/USA_LMN/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-us.png" group-title="United States 🇺🇸" tvg-status="unstable",MTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MTV.us.png" group-title="United States 🇺🇸" tvg-status="unstable",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-2-us.png" group-title="United States 🇺🇸" tvg-status="unstable",MTV2
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MTV2.us.png" group-title="United States 🇺🇸" tvg-status="unstable",MTV2
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235506.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/vh1-us.png" group-title="United States 🇺🇸" tvg-status="unstable",VH1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/VH1.us.png" group-title="United States 🇺🇸" tvg-status="unstable",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/comedy-central-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Comedy Central
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/ComedyCentral.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Comedy Central
 https://cms.futuretvnow.com:443/play/r-sJBpX7tlhlLMAQ7qROfjPDHnieLZ5Qo38RRsBhwyU/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/syfy-us.png" group-title="United States 🇺🇸" tvg-status="unstable",SYFY
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Syfy.us.png" group-title="United States 🇺🇸" tvg-status="unstable",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tv-land-us.png" group-title="United States 🇺🇸" tvg-status="not-working",TV Land
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TVLand.us.png" group-title="United States 🇺🇸" tvg-status="not-working",TV Land
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46696
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/insp-us.png" group-title="United States 🇺🇸" tvg-status="not-working",INSP
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/INSP.us.png" group-title="United States 🇺🇸" tvg-status="not-working",INSP
 http://lunar.pm:8080/live/2055676975/MAAvrCmWZ8FZ/69080.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/1200px-TCM_2021.svg.png" group-title="United States 🇺🇸" tvg-status="stable",TCM
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TCM.us.png" group-title="United States 🇺🇸" tvg-status="stable",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/1200px-TCM_2021.svg.png" group-title="United States 🇺🇸" tvg-status="stable",TCM West
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TCM.us.png" group-title="United States 🇺🇸" tvg-status="stable",TCM West
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Cartoon Network/Adult Swim
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/CartoonNetwork.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Cartoon Network/Adult Swim
 http://72.92.102.16:8090/devices/ANY/channels/921/hls/stream.m3u8?abr=false&acodec=copy&bitrate=copy&dvr_client_name=Web+Player&indexed=true&ssize=1&vcodec=copy
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nickelodeon-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nickelodeon
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Nickelodeon.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Disney Channel
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/DisneyChannel.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Disney Channel
 https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8i8pDKWYEK3Dls4V5wd26y4/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-family-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Discovery Family (DFC)
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/DiscoveryFamilyChannel.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Discovery Family (DFC)
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/57347
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/byu-tv-us.png" group-title="United States 🇺🇸" tvg-status="not-working",BYU TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BYUtv.us.png" group-title="United States 🇺🇸" tvg-status="not-working",BYU TV
 http://128.230.54.128:5004/auto/v64.1
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-jr-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nick Jr.
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/NickJr.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nick Jr.
 https://cms.futuretvnow.com:443/play/GtESHmVI5cl7mXG7iLuUxCRqqVOwYCOC0elzH49T3aI/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-xd-us.png" group-title="United States 🇺🇸" tvg-status="stable",Disney XD
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/DisneyXD.us.png" group-title="United States 🇺🇸" tvg-status="stable",Disney XD
 https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8ttZjD7Uw35ibFyG9u9o38w/ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/game-show-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Game Show Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/GameShowNetwork.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/buzzer-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Buzzer
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BUZZR.prime.png" group-title="United States 🇺🇸" tvg-status="unstable",Buzzer
 https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/national-geographic-us.png" group-title="United States 🇺🇸" tvg-status="not-working",National Geographic
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/NationalGeographic.us.png" group-title="United States 🇺🇸" tvg-status="not-working",National Geographic
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46722
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fs1-us.png" group-title="United States 🇺🇸" tvg-status="stable",FS1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FoxSports1.us.png" group-title="United States 🇺🇸" tvg-status="stable",FS1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-deportes-us.png" group-title="United States 🇺🇸" tvg-status="unstable",FOX Deportes
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FOXDeportes.prime.png" group-title="United States 🇺🇸" tvg-status="unstable",FOX Deportes
 http://95.143.42.59:1234/stream/fubochannels/foxdeportes/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/big-ten-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Big Ten Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BigTen.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fanduel-tv-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Fanduel TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FanDuelTV.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Fanduel TV
 https://d2jl8r92tdc3f1.cloudfront.net/out/v1/59419700344b4625b7cb0693ba265ea3/TVGindex_1.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fanduel-racing-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Fanduel Racing
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FanDuelRacing.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Fanduel Racing
 https://d3ehq1uaxory6w.cloudfront.net/out/v1/35c05f080f4e49a4b4eb031b5a14e505/TVG2index_2.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sec-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",SEC Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/SECNetwork.us.png" group-title="United States 🇺🇸" tvg-status="unstable",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sportsnet-new-york-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Sportsnet New York
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/SNY.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Sportsnet New York
 http://212.102.60.231/SNY/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mlb-network-us.png" group-title="United States 🇺🇸" tvg-status="not-working",MLB Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MLBNetwork.prime.png" group-title="United States 🇺🇸" tvg-status="not-working",MLB Network
 http://89.105.221.127/MLBNetwork/mpegts?token=test
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-tv-us.png" group-title="United States 🇺🇸" tvg-status="unstable",NBA TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/NBAtv.us.png" group-title="United States 🇺🇸" tvg-status="unstable",NBA TV
 http://212.102.60.231/NBA_TV/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nesc-us.png" group-title="United States 🇺🇸" tvg-status="not-working",NESC
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/NESN.us.png" group-title="United States 🇺🇸" tvg-status="not-working",NESC
 http://23.237.104.106:8080/USA_NESN/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/msg-us.png" group-title="United States 🇺🇸" tvg-status="not-working",MSG
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MSG.us.png" group-title="United States 🇺🇸" tvg-status="not-working",MSG
 http://23.237.104.106:8080/USA_MSG/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nick-toons-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nicktoons
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Nicktoons.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nicktoons
 https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L3D2n8-azk2iEDUaXkaK18I/ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-jr-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Disney Jr.
 https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8hpzJfpKHSZA8ftqtjjMyZk/ts
