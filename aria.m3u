@@ -55,6 +55,26 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_cha
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Bravo Vault
 https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Hell's Kitchen
+https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Nosey UK
+https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",WB TV's At The Movies
+https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Hallmark Movies and More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Lionsgate's Moviesphere
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Antiques Roadshow
+https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Dateline 24/7
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Brat TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Bravo Vault
+https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikitide.net/indietvwiki/thumb/a/a1/TD_AGAIN.png/800px-TD_AGAIN.png" group-title="Aria Web Channels 📺" tvg-status="stable",Toon Disney
 https://toy.vcdn.fyi/tdshuffle/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_%282026%29.svg" group-title="Aria Web Channels 📺" tvg-status="stable",Placid

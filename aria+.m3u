@@ -153,6 +153,28 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_cha
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria FAST" tvg-status="stable",Bravo Vault
 https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="not-working",Sitcom Central
+https://dai.google.com/linear/hls/pb/event/n138F0CsRVCgtuMoGGz9WA/stream/2ad2d995-0905-42cf-8c73-8f317a543784:TPE2/master.m3u8?CMCD=mtp%3D1600%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22f3db59e3-1954-4384-a4e0-c4cd5aadbe43%22%2Csu
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Hell's Kitchen
+https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Nosey UK
+https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",WB TV's At The Movies
+https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Hallmark Movies and More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Lionsgate's Moviesphere
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Antiques Roadshow
+https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Dateline 24/7
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Brat TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Bravo Vault
+https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/2x2_logo_2021.svg" group-title="Aria Web Channels 📺" tvg-status="not-working",2x2_english
 https://mci01.nive.live/18/index.m3u8
 #EXTINF:-1 tvg-id="boomerangreborn" tvg-logo="https://file.garden/aVld1TSOlQ1xao-b/boomerangreborn.png" group-title="Aria Web Channels 📺" tvg-status="unstable",Boomerang Reborn
@@ -1039,7 +1061,7 @@ http://188.252.167.222:9981/stream/channelid/1426019979?profile=pass
 http://188.252.167.222:9981/stream/channelid/1300843533?profile=pass
 #EXTINF:-1 tvg-id="MAXtv Promo HD" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/MAXtvPromo.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",MAXtv Promo HD
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/Promo/default/index.mpd
-#EXTINF:-1 tvg-id="N1 info HR (CNN Croatia)" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/N1.hr.png" group-title="Croatia 🇭🇷" tvg-status="&nbsp;",N1 info HR (CNN Croatia)
+#EXTINF:-1 tvg-id="N1 info HR (CNN Croatia)" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/N1.hr.png" group-title="Croatia 🇭🇷" tvg-status="unstable",N1 info HR (CNN Croatia)
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Croatia/RTLLiving.hr.png" group-title="Croatia 🇭🇷" tvg-status="not-working",RTL Living
 http://88.207.21.218:9981/stream/channelid/1188033740?profile=pass
@@ -1155,9 +1177,9 @@ https://stream.polar.cz/prahatv/prahatvlive-1/playlist.m3u8
 https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 #EXTINF:-1 tvg-id="utv.cz" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="unstable",UTV
 https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
-#EXTINF:-1 tvg-id="Disney Channel" tvg-logo="https://cdn.iptvboss.pro/logos/Czech_Republic/DISNEYCHANNEL.cz.png" group-title="Czechia 🇨🇿" tvg-status="disney.channel.cz",Disney Channel
+#EXTINF:-1 tvg-id="Disney Channel" tvg-logo="https://cdn.iptvboss.pro/logos/Czech_Republic/DISNEYCHANNEL.cz.png" group-title="Czechia 🇨🇿" tvg-status="unstable",Disney Channel
 https://webstream.odjezdy.online/CZ/Disney/video.m3u8
-#EXTINF:-1 tvg-id="Prima SHOW" tvg-logo="https://cdn.iptvboss.pro/logos/Czech_Republic/PRIMASHOW.cz.png" group-title="Czechia 🇨🇿" tvg-status="prima.show.cz",Prima SHOW
+#EXTINF:-1 tvg-id="Prima SHOW" tvg-logo="https://cdn.iptvboss.pro/logos/Czech_Republic/PRIMASHOW.cz.png" group-title="Czechia 🇨🇿" tvg-status="unstable",Prima SHOW
 http://90.178.86.156:9981/stream/channelid/748255433?ticket=216B5B41838A2332296FA05EDB09FA11B1A155EE&profile=pass
 #EXTINF:-1 tvg-id="Óčko.cz" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="unstable",OCKO
 http://90.178.86.156:9981/stream/channelid/1183792288?ticket=6CE25AF67B8D74983939FCF3B123AD08A5B0BAE8&profile=pass
@@ -3161,14 +3183,14 @@ http://89.201.195.79:9981/stream/channelid/395198200?profile=pass
 http://89.201.195.79:9981/stream/channelid/312651670?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.sportspro.com/wp-content/uploads/2023/03/Eurosport_Logo_2015.svg_.png" group-title="Slovenia 🇸🇮" tvg-status="not-working",Eurosport
 http://93.103.246.35:10206/
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-1-za.png" group-title="South Africa 🇿🇦" tvg-status="not-working",SABC 1
-https://m3ufilter.media4u.top/live/media4u/media4u/1800.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-2-za.png" group-title="South Africa 🇿🇦" tvg-status="not-working",SABC 2
-https://m3ufilter.media4u.top/live/media4u/media4u/1801.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-3-za.png" group-title="South Africa 🇿🇦" tvg-status="not-working",SABC 3
-https://m3ufilter.media4u.top/live/media4u/media4u/1802.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-news-za.png" group-title="South Africa 🇿🇦" tvg-status="not-working",SABC News
-https://m3ufilter.media4u.top/live/media4u/media4u/1803.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-1-za.png" group-title="South Africa 🇿🇦" tvg-status="unstable",SABC 1
+http://tv-16ksnd013579.com/live/20CC2D7/Z4A3KBX/178485.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-2-za.png" group-title="South Africa 🇿🇦" tvg-status="unstable",SABC 2
+http://tv-16ksnd013579.com/live/20CC2D7/Z4A3KBX/178486.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-3-za.png" group-title="South Africa 🇿🇦" tvg-status="unstable",SABC 3
+http://tv-16ksnd013579.com/live/20CC2D7/Z4A3KBX/178487.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/sabc-news-za.png" group-title="South Africa 🇿🇦" tvg-status="unstable",SABC News
+http://tv-16ksnd013579.com/live/20CC2D7/Z4A3KBX/109905.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/south-africa/m-net-za.png" group-title="South Africa 🇿🇦" tvg-status="not-working",M-Net
 https://m3ufilter.media4u.top/live/media4u/media4u/1765.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cartoon-network-us.png" group-title="South Korea 🇰🇷" tvg-status="stable",Cartoon Network
@@ -3611,7 +3633,7 @@ http://81.78.186.155:7000/stream/channelid/2109240032?ticket=0BF0684D9DA3252A956
 https://biptv.s.gy/greattvuk
 #EXTINF:-1 tvg-id="Great.Action.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GREAT%21action.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Great! Action
 http://81.78.186.155:7000/stream/channelid/202413153?ticket=057B1D45A52048679A131141A958ED1B5DEB9780&profile=pass
-#EXTINF:-1 tvg-id="Great! Mystery" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GREAT%21mystery.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="<img height=",Great! Mystery
+#EXTINF:-1 tvg-id="Great! Mystery" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GREAT%21mystery.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Great! Mystery
 https://biptv.s.gy/greatmysteryuk
 #EXTINF:-1 tvg-id="Great! Romance/Great! Christmas" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GREAT%21romance.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Great! Romance/Great! Christmas
 https://biptv.s.gy/greatromanceuk
