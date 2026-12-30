@@ -623,7 +623,7 @@ https://m3usmart4k.gojo45749.workers.dev/?id=2666
 http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/1423681.m3u8
 #EXTINF:-1 tvg-id="CITY.Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CityTV East
 http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3123.m3u8
-#EXTINF:-1 tvg-id="CMT.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CMT
+#EXTINF:-1 tvg-id="CMT.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CMT
 https://m3usmart4k.gojo45749.workers.dev/?id=2587
 #EXTINF:-1 tvg-id="Cottage.Life.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CottageLife.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Cottage Life
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29418.ts
@@ -637,11 +637,11 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907609&e
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907610&extension=ts&play_token=HOfq3dlHgp
 #EXTINF:-1 tvg-id="Crime.+.Investigation.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CrimePlusInvestigation.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Crime and Investigation
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44268.ts
-#EXTINF:-1 tvg-id="CTV.News.Channel.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVNewsChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV News Channel
+#EXTINF:-1 tvg-id="CTV.News.Channel.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVNewsChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV News Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2603
 #EXTINF:-1 tvg-id="CP24.(CablePulse.24).ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CP24.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CP24
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907404&extension=ts&play_token=fey8rYUuqN
-#EXTINF:-1 tvg-id="CTV.Comedy.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV%20COMEDY.png" group-title="Canada 🇨🇦" tvg-status="not-working",CTV Comedy Channel
+#EXTINF:-1 tvg-id="CTV.Comedy.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV%20COMEDY.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Comedy Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2596
 #EXTINF:-1 tvg-id="ctv.drama.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTVDramaChannel.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV Drama Channel
 https://m3usmart4k.gojo45749.workers.dev/?id=2595
