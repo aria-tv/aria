@@ -131,15 +131,15 @@ https://biptv.s.gy/greatmysteryuk
 https://biptv.s.gy/greatromanceuk
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/SkyArts.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Sky Arts
 http://81.78.186.155:7000/stream/channelid/301482187?ticket=625A11AF533FBBE70619A9862B5648FA7146E2C4&profile=pass
-#EXTINF:-1 tvg-id="Together.TV.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/Together_TV_logo.svg/2560px-Together_TV_logo.svg.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Together TV
+#EXTINF:-1 tvg-id="Together.TV.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/TogetherTV.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Together TV
 http://185.99.136.50:9981/stream/channelid/944647027?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.pbsamerica.co.uk/wp-content/themes/pbs-2022/img/logo.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",PBS America
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/PBSAmerica.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",PBS America
 https://biptv.s.gy/pbsamericauk
-#EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Sky News
+#EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Sky News
 [https://aria.5x0.org/channeldead.mp4
-#EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",BBC News
+#EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/BBCNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",BBC News
 http://86.180.115.121:1990/stream/channelid/396948315?profile=pass
-#EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gb-news-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",GB News
+#EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GBNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",GB News
 http://86.180.115.121:1990/stream/channelid/1566175602?profile=pass
 #EXTINF:-1 tvg-id="CNBC.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnbc-us.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",CNBC
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
