@@ -7,20 +7,20 @@
 | 3 | ABC Kids | [>](https://c.mjh.nz/abc-kids.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/AbcKids.au.png"/> | &nbsp; | stable |
 | 4 | ABC Family | [>](https://c.mjh.nz/abc-tv-plus.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-family-au.png"/> | &nbsp; | unstable |
 | 5 | ABC News | [>](https://c.mjh.nz/abc-news.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/ABCNewsHobart.au.png"/> | &nbsp; | unstable |
-| 6 | SBS | [>](http://159.196.84.125:9981/stream/channelid/2038176257?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBS.au.png"/> | &nbsp; | not-working |
-| 7 | SBS2 | [>](http://159.196.84.125:9981/stream/channelid/1645496299?profile=pass) | <img height="20" src="https://i0.wp.com/tvtonight.com.au/wp-content/uploads/SBS2-.jpg?ssl=1"/> | &nbsp; | not-working |
-| 8 | SBS World Movie | [>](http://159.196.84.125:9981/stream/channelid/546450552?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBSWorldMovies.au.png"/> | &nbsp; | not-working |
-| 9 | SBS Food | [>](http://159.196.84.125:9981/stream/channelid/1736878013?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBSFoodHobart.au.png"/> | &nbsp; | not-working |
-| 10 | NITV | [>](http://159.196.84.125:9981/stream/channelid/1297185641?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NITV.au.png"/> | &nbsp; | not-working |
+| 6 | SBS | [>](http://159.196.84.125:9981/stream/channelid/2038176257?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBS.au.png"/> | &nbsp; | unstable |
+| 7 | SBS2 | [>](http://159.196.84.125:9981/stream/channelid/1645496299?profile=pass) | <img height="20" src="https://i0.wp.com/tvtonight.com.au/wp-content/uploads/SBS2-.jpg?ssl=1"/> | &nbsp; | unstable |
+| 8 | SBS World Movie | [>](http://159.196.84.125:9981/stream/channelid/546450552?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBSWorldMovies.au.png"/> | &nbsp; | unstable |
+| 9 | SBS Food | [>](http://159.196.84.125:9981/stream/channelid/1736878013?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/SBSFoodHobart.au.png"/> | &nbsp; | unstable |
+| 10 | NITV | [>](http://159.196.84.125:9981/stream/channelid/1297185641?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/NITV.au.png"/> | &nbsp; | unstable |
 | 11 | Network 10 | [>](http://159.196.84.125:9981/stream/channelid/811002629?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/10.au.png"/> | &nbsp; | unstable |
 | 12 | 10 Drama | [>](http://159.196.84.125:9981/stream/channelid/1311644738?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/10BOLDBrisbane.au.png"/> | &nbsp; | unstable |
 | 13 | 10 Comedy | [>](http://159.196.84.125:9981/stream/channelid/1885411835?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/10PeachBrisbane.au.png"/> | &nbsp; | unstable |
 | 14 | Nickelodeon | [>](http://159.196.84.125:9981/stream/channelid/1773436072?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/Nickelodeon.au.png"/> | &nbsp; | unstable |
 | 15 | You TV | [>](http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/you-tv-au.png"/> | &nbsp; | unstable |
 | 16 | Gecko | [>](http://159.196.84.125:9981/stream/channelid/1172460123?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/gecko-tv-au.png"/> | &nbsp; | unstable |
-| 17 | 7 Network | [>](http://159.196.84.125:9981/stream/channelid/990019146?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png"/> | &nbsp; | not-working |
-| 18 | 7two | [>](http://159.196.84.125:9981/stream/channelid/68277909?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png"/> | &nbsp; | not-working |
-| 19 | 7mate | [>](http://159.196.84.125:9981/stream/channelid/276457669?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png"/> | &nbsp; | not-working |
+| 17 | 7 Network | [>](http://159.196.84.125:9981/stream/channelid/990019146?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png"/> | &nbsp; | unstable |
+| 18 | 7two | [>](http://159.196.84.125:9981/stream/channelid/68277909?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png"/> | &nbsp; | unstable |
+| 19 | 7mate | [>](http://159.196.84.125:9981/stream/channelid/276457669?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png"/> | &nbsp; | unstable |
 | 20 | 7flix | [>](http://159.196.84.125:9981/stream/channelid/468392388?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7flixCanberra.au.png"/> | &nbsp; | unstable |
 | 21 | 7bravo | [>](http://159.196.84.125:9981/stream/channelid/933551435?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7BravoBrisbane.au.png"/> | &nbsp; | unstable |
 | 22 | Racing.com | [>](http://159.196.84.125:9981/stream/channelid/908132787?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/RACINGCOM.au.png"/> | &nbsp; | unstable |
