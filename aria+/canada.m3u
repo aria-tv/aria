@@ -7,10 +7,10 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44292.ts
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/111608.m3u8
 #EXTINF:-1 tvg-id="APTN.Languages.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/APTNLanguages.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",APTN Languages
 http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts
-#EXTINF:-1 tvg-id="BBC.Earth.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",BBC Earth
+#EXTINF:-1 tvg-id="BBC.Earth.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCEarth.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC Earth
 https://m3usmart4k.gojo45749.workers.dev/?id=2694
 #EXTINF:-1 tvg-id="BBC.First.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCFirst.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC First
-http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=176826&extension=ts&play_token=AxUFSBlRvW
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/698467.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935" group-title="Canada 🇨🇦" tvg-status="not-working",beIN Sports Canada
 https://m3usmart4k.gojo45749.workers.dev/?id=2558
 #EXTINF:-1 tvg-id="bnn.bloomberg.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",BNN Bloomberg
@@ -19,18 +19,18 @@ https://m3usmart4k.gojo45749.workers.dev/?id=2583
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts
 #EXTINF:-1 tvg-id="Cartoon.Network.Canada.-.East.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CartoonNetwork.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Cartoon Network
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907633&extension=ts&play_token=V5uZw32EbT
-#EXTINF:-1 tvg-id="CBC.(CBLT).Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CBC East
-http://204.15.194.229:5004/auto/v5.1
+#EXTINF:-1 tvg-id="CBC.(CBLT).Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CBC East
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3251.m3u8
 #EXTINF:-1 tvg-id="CBC.News.Network.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CBCNewsNetwork.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CBC News Network
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44286.ts
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3126.m3u8
 #EXTINF:-1 tvg-id="CHCH.Hamilton.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CHCH.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CHCH (CHCH-DT)
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907406&extension=ts&play_token=Xs7KJWLbHg
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Canada 🇨🇦" tvg-status="unstable",NTV (CJON-DT)
 https://m3usmart4k.gojo45749.workers.dev/?id=2666
-#EXTINF:-1 tvg-id="CHEK.Victoria.BC.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CHEK.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CHEK (CHEK-DT)
-http://44.25.145.45:5004/auto/v6.1
-#EXTINF:-1 tvg-id="CITY.Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CityTV East
-http://204.15.194.229:5004/auto/v57.1
+#EXTINF:-1 tvg-id="CHEK.Victoria.BC.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CHEK.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CHEK (CHEK-DT)
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/1423681.m3u8
+#EXTINF:-1 tvg-id="CITY.Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CityTV East
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3123.m3u8
 #EXTINF:-1 tvg-id="CMT.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",CMT
 https://m3usmart4k.gojo45749.workers.dev/?id=2587
 #EXTINF:-1 tvg-id="Cottage.Life.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CottageLife.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Cottage Life
@@ -105,8 +105,8 @@ http://theariatv.github.io/channeldead.mp4
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29249.ts
 #EXTINF:-1 tvg-id="Game.Plus.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-plus-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Game+
 http://theariatv.github.io/channeldead.mp4
-#EXTINF:-1 tvg-id="Global.(CIII-DT-41).Toronto.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/GlobalToronto-CIII.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Global Toronto (CIII-DT)
-http://204.15.194.229:5004/auto/v41.1
+#EXTINF:-1 tvg-id="Global.(CIII-DT-41).Toronto.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/GlobalToronto-CIII.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Global East
+http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3277.m3u8
 #EXTINF:-1 tvg-id="Global.News.BC1.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/GlobalNewsBC1.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Global News BC1
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/21223.ts
 #EXTINF:-1 tvg-id="HBO1.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/HBO1.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",HBO
