@@ -2,10 +2,10 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | CBS (Eastern Feed) | [>](http://4.30.180.36:8420/cbs/index.m3u8?token=test) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/CBS_Logo.png"/> | &nbsp; | unstable |
+| 1 | CBS (Eastern Feed) | [>](http://4.30.180.36:8420/cbs/index.m3u8?token=test) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/CBS.png"/> | &nbsp; | unstable |
 | 2 | NBC (Eastern Feed) | [>](http://4.30.180.36:8420/nbc/index.m3u8?token=test) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/NBC_logo_2022.svg/960px-NBC_logo_2022.svg.png"/> | &nbsp; | unstable |
-| 3 | ABC (Eastern feed) | [>](http://23.237.104.27:8080/USA_ABC/index.m3u8) | <img height="20" src="https://cdn.tvpassport.com/image/station/240x135/v2/s10003_h15_ac.png"/> | &nbsp; | unstable |
-| 4 | FOX (Eastern Feed) | [>](http://23.237.104.27:8080/USA_FOX/index.m3u8) | <img height="20" src="https://cdn.tvpassport.com/image/station/240x135/v2/s10212_h15_ab.png"/> | &nbsp; | unstable |
+| 3 | ABC (Eastern feed) | [>](http://23.237.104.27:8080/USA_ABC/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/NBC.png"/> | &nbsp; | unstable |
+| 4 | FOX (Eastern Feed) | [>](http://23.237.104.27:8080/USA_FOX/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/FOX.png"/> | &nbsp; | unstable |
 | 5 | The CW (Eastern Feed) | [>](http://95.143.42.59:1234/stream/fubochannels/thecw/master.m3u8) | <img height="20" src="https://cdn.tvpassport.com/image/station/240x135/v2/s53098_h15_ac.png"/> | &nbsp; | unstable |
 | 6 | MyNetworkTV (Eastern Feed) | [>](http://95.143.42.59:1234/stream/fubochannels/mynetworktv/master.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1200px-MyNetworkTV_2D_Logo.svg.png"/> | &nbsp; | unstable |
 | 7 | MeTV | [>](https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/thumb/5/55/MeTV_Logo.svg/250px-MeTV_Logo.svg.png"/> | &nbsp; | stable |
