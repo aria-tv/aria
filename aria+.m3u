@@ -2541,14 +2541,14 @@ http://78.56.193.170:9981/stream/channelid/328469358?profile=pass
 http://78.56.193.170:9981/stream/channelid/850565852?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/Go3_Films.svg/revision/latest/scale-to-width-down/200?cb=20230808194500" group-title="Lithuania 🇱🇹" tvg-status="not-working",Go3 Films
 http://94.130.204.43:1234/stream/tet/go3filmslt/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="not-working",Go3 Sports 1
-http://94.130.204.43:1234/stream/tet/go3sport1/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="not-working",Go3 Sports 2
-http://94.130.204.43:1234/stream/tet/go3sport2/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="not-working",Go3 Sports Open
-http://94.130.204.43:1234/stream/tet/go3sportopen/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="not-working",Go3 Sports 3
-http://94.130.204.43:1234/stream/tet/go3sport3/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="stable",Go3 Sports 1
+http://194.76.0.151:1234/stream/allente/gosport1lt/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="stable",Go3 Sports 2
+http://194.76.0.151:1234/stream/allente/gosport2lt/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="stable",Go3 Sports Open
+http://194.76.0.151:1234/stream/allente/go3sportopenlt/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="Lithuania 🇱🇹" tvg-status="stable",Go3 Sports 3
+http://194.76.0.151:1234/stream/allente/gosport3lt/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/RTL_Luxembourg_2023.svg/2560px-RTL_Luxembourg_2023.svg.png" group-title="Luxembourg 🇱🇺" tvg-status="stable",RTL
 https://stream.rtl.lu/data/live/tele/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz9YMFptVTCaD9iYsUuIN4AP4PYsVxL0mhwg&s" group-title="Luxembourg 🇱🇺" tvg-status="stable",RTL ZWEE
