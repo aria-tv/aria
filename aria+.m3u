@@ -603,9 +603,9 @@ http://jabawalkies.club:8080/live/K1uWWBmaxJ/Xa1TFucw91/113068.ts
 https://m3usmart4k.gojo45749.workers.dev/?id=2694
 #EXTINF:-1 tvg-id="BBC.First.HD.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BBCFirst.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BBC First
 http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/698467.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935" group-title="Canada 🇨🇦" tvg-status="not-working",beIN Sports Canada
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935" group-title="Canada 🇨🇦" tvg-status="unstable",beIN Sports Canada
 https://m3usmart4k.gojo45749.workers.dev/?id=2558
-#EXTINF:-1 tvg-id="bnn.bloomberg.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",BNN Bloomberg
+#EXTINF:-1 tvg-id="bnn.bloomberg.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",BNN Bloomberg
 https://m3usmart4k.gojo45749.workers.dev/?id=2583
 #EXTINF:-1 tvg-id="Boomerang.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/Boomerang.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Boomerang
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts
