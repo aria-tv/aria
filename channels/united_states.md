@@ -192,7 +192,7 @@
 | 193 | Discovery Life | [>](https://streamer.fibernet-tv.com/DISCOVERY-LIFE-1209/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-life-us.png"/> | &nbsp; | unstable |
 | 194 | Viceland | [>](https://streamer.fibernet-tv.com/VICELAND-1209/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/viceland-us.png"/> | &nbsp; | unstable |
 | 195 | Travel Channel | [>](https://streamer.fibernet-tv.com/TRAVEL-1410/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/travel-channel-us.png"/> | &nbsp; | unstable |
-| 196 | OWN | [>](https://streamer.fibernet-tv.com/OWN-1211/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/travel-channel-us.png"/> | &nbsp; | unstable |
+| 196 | OWN | [>](https://streamer.fibernet-tv.com/OWN-1211/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/own-us.png"/> | &nbsp; | unstable |
 | 197 | beIN Sports Espanol | [>](https://streamer.fibernet-tv.com/OWN-1211/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-espanol-us.png"/> | &nbsp; | unstable |
 
 
