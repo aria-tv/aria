@@ -7,43 +7,43 @@ http://4.30.180.36:8420/nbc/index.m3u8?token=test
 http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/FOX.png" group-title="United States 🇺🇸" tvg-status="unstable",FOX (Eastern Feed)
 http://23.237.104.27:8080/USA_FOX/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s53098_h15_ac.png" group-title="United States 🇺🇸" tvg-status="unstable",The CW (Eastern Feed)
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/CW.png" group-title="United States 🇺🇸" tvg-status="unstable",The CW (Eastern Feed)
 http://95.143.42.59:1234/stream/fubochannels/thecw/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/1200px-MyNetworkTV_2D_Logo.svg.png" group-title="United States 🇺🇸" tvg-status="unstable",MyNetworkTV (Eastern Feed)
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MY.png" group-title="United States 🇺🇸" tvg-status="unstable",MyNetworkTV (Eastern Feed)
 http://95.143.42.59:1234/stream/fubochannels/mynetworktv/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/55/MeTV_Logo.svg/250px-MeTV_Logo.svg.png" group-title="United States 🇺🇸" tvg-status="stable",MeTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/MeTV.us.png" group-title="United States 🇺🇸" tvg-status="stable",MeTV
 https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.univision.ca/wp-content/uploads/2025/05/unvision-logo-without-words.webp" group-title="United States 🇺🇸" tvg-status="unstable",Univision
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/UNIVISION.png" group-title="United States 🇺🇸" tvg-status="unstable",Univision
 http://4.30.180.36:8420/wxtvdt/index.m3u8?token=test
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" group-title="United States 🇺🇸" tvg-status="unstable",Telemundo
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TELEMUNDO.png" group-title="United States 🇺🇸" tvg-status="unstable",Telemundo
 http://4.30.180.36:8420/wnjudt/index.m3u8?token=test
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Estrella_TV_2020_Logo.svg/1280px-Estrella_TV_2020_Logo.svg.png" group-title="United States 🇺🇸" tvg-status="unstable",Estrela TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/EstrellaTV.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Estrela TV
 http://95.143.42.59:1234/stream/fubochannels/estrella/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/AFN_Family.jpg/revision/latest?cb=20230801175332" group-title="United States 🇺🇸" tvg-status="unstable",AFN Family
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNFamily.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Family
 https://bbb.exoadash.com/TVD2810/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/AFN_Movie.jpg/revision/latest?cb=20230816172837" group-title="United States 🇺🇸" tvg-status="unstable",AFN Movie
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNMovie.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Movie
 https://bbb.exoadash.com/TVD2812/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/88/AFN_News.jpg/revision/latest?cb=20230825111528" group-title="United States 🇺🇸" tvg-status="unstable",AFN News
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNNews.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN News
 https://bbb.exoadash.com/TVD2809/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f7/AFN_Prime_Atlantic.jpg/revision/latest?cb=20230731122255" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Alantic
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNPrimeAtlantic.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Alantic
 https://bbb.exoadash.com/TVD2808/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/AFN_Prime_Pacific.jpg/revision/latest?cb=20230106115820" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Pacific
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNPrimePacific.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Prime Pacific
 https://bbb.exoadash.com/TVD2814/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/46/AFN_Spectrum.jpg/revision/latest?cb=20240209173948" group-title="United States 🇺🇸" tvg-status="unstable",AFN Spectrum
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNSpectrum.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Spectrum
 https://bbb.exoadash.com/TVD2807/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b2/AFN_Sports.jpg/revision/latest?cb=20230802170718" group-title="United States 🇺🇸" tvg-status="unstable",AFN Sports
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNSports.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Sports
 https://bbb.exoadash.com/TVD2813/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/61/AFN_Sports_2.png/revision/latest?cb=20230803110040" group-title="United States 🇺🇸" tvg-status="unstable",AFN Sports 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/AFNSports2.us.png" group-title="United States 🇺🇸" tvg-status="unstable",AFN Sports 2
 https://bbb.exoadash.com/TVD2811/index.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tru-tv-us.png" group-title="United States 🇺🇸" tvg-status="unstable",TruTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/truTV.us.png" group-title="United States 🇺🇸" tvg-status="unstable",TruTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tru-tv-us.png" group-title="United States 🇺🇸" tvg-status="stable",TruTV West
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/truTV.us.png" group-title="United States 🇺🇸" tvg-status="stable",TruTV West
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png" group-title="United States 🇺🇸" tvg-status="unstable",TNT
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TNT.us.png" group-title="United States 🇺🇸" tvg-status="unstable",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png" group-title="United States 🇺🇸" tvg-status="stable",TNT West
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/TNT.us.png" group-title="United States 🇺🇸" tvg-status="stable",TNT West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hln-us.png" group-title="United States 🇺🇸" tvg-status="stable",HLN
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/HLN.us.png" group-title="United States 🇺🇸" tvg-status="stable",HLN
 https://turnerlive.warnermediacdn.com/hls/live/586496/cnngo/hln/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/adult-swim-ca.png" group-title="United States 🇺🇸" tvg-status="stable",Adult Swim (5PM-6AM ONLY)
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
