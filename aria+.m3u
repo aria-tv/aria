@@ -159,6 +159,10 @@ https://jmp2.uk/stvp-GBBD3100003J5
 https://jmp2.uk/stvp-GB2900009S9
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",POP
 https://jmp2.uk/stvp-GBBC430000128
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Dennis and Gnasher
+https://jmp2.uk/stvp-GB2400008GK
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/aria-tv/aria/main/ARIA_FAST_Large.png" group-title="Aria Fast" tvg-status="stable",Ketchup Junior
+https://jmp2.uk/stvp-GB3400003A9
 #EXTINF:-1 tvg-id="2x2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/2x2_logo_2021.svg" group-title="Aria Web Channels 📺" tvg-status="not-working",2x2_english
 https://mci01.nive.live/18/index.m3u8
 #EXTINF:-1 tvg-id="boomerangreborn" tvg-logo="https://file.garden/aVld1TSOlQ1xao-b/boomerangreborn.png" group-title="Aria Web Channels 📺" tvg-status="unstable",Boomerang Reborn
