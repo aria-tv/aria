@@ -443,11 +443,11 @@ http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-edi-subs.m3u8
 #EXTINF:-1 tvg-id="E4.hd.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/E4.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",E4
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
-#EXTINF:-1 tvg-id="CNBC.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnbc-us.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",CNBC
+#EXTINF:-1 tvg-id="CNBC.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/CNBC.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",CNBC
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Kingdom 🇬🇧" tvg-status="stable",StarPlus UK
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",StarPlus UK
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Kingdom 🇬🇧" tvg-status="stable",Star Bharat UK
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",Star Bharat UK
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/55/MeTV_Logo.svg/250px-MeTV_Logo.svg.png" group-title="United States 🇺🇸" tvg-status="stable",MeTV
 https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8

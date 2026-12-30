@@ -3627,29 +3627,29 @@ https://biptv.s.gy/pbsamericauk
 http://86.180.115.121:1990/stream/channelid/396948315?profile=pass
 #EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GBNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",GB News
 http://86.180.115.121:1990/stream/channelid/1566175602?profile=pass
-#EXTINF:-1 tvg-id="CNBC.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnbc-us.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",CNBC
+#EXTINF:-1 tvg-id="CNBC.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/CNBC.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",CNBC
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CBBC.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-cbbc-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",CBBC
+#EXTINF:-1 tvg-id="CBBC.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/CBBC.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",CBBC
 https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-dash/bbc3cbbc.mpd
-#EXTINF:-1 tvg-id="CBeebies.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-cbeebies-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",CBeebies
+#EXTINF:-1 tvg-id="CBeebies.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/CBeebies.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",CBeebies
 https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-dash/bbc4cbeebies.mpd
-#EXTINF:-1 tvg-id="ITV1.+1.uk" tvg-logo="https://d16ia5iwuvax6y.cloudfront.net/uk-images/8a30f1fea0e06e96654d6ab9b504019d.png?k=VeeNdUjml3bSHdlZ0OXbGLy%2BmsLdYPwTV6iAxGkzq4d4s2GjEilBTb95V%2B%2B67mC7HpVZKvQ8RR1%2B6DPKlW1ipr%2FVYdvD6rziwrieG35iI8WJQYgtiqxZauMVaWOhLCgBPfRo2IY4%2F8%2FX%2Byb%2FUGqedA%3D%3D" group-title="United Kingdom 🇬🇧" tvg-status="not-working",ITV1 +1
+#EXTINF:-1 tvg-id="ITV1.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/ITV1%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",ITV1 +1
 http://86.180.115.121:1990/stream/channelid/1230363969?profile=pass
-#EXTINF:-1 tvg-id="ITV2.+1.uk" tvg-logo="https://d16ia5iwuvax6y.cloudfront.net/uk-images/bc9b3a1629adee4c3a4badea1cc9d64c.png?k=VeeNdUjml3bSHdlZ0OXbGLy%2BmsLdYPwTV6iAxGkzq4dkESAHq90hV8lYkvvXijZRR0fcfkZaXixc6E3uHMZqn%2BxshsNwJEtqAdJiAPe0Mp5klL4rR0FRzila%2BBOrgMKAOX01591XTEb41jmo6lSJ5w%3D%3D" group-title="United Kingdom 🇬🇧" tvg-status="not-working",ITV2 +1
+#EXTINF:-1 tvg-id="ITV2.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/ITV2%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",ITV2 +1
 http://86.180.115.121:1990/stream/channelid/214743974?profile=pass
-#EXTINF:-1 tvg-id="Channel.4.+1.uk" tvg-logo="https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2023-05/Channel-4-%2B1-logo.png?itok=TzH4_zSc" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Channel 4 +1
+#EXTINF:-1 tvg-id="Channel.4.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/Channel4%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Channel 4 +1
 http://86.180.115.121:1990/stream/channelid/549388043?profile=pass
-#EXTINF:-1 tvg-id="Channel.5.+1.uk" tvg-logo="https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2025-03/5%2B1-logo.png?itok=I7ZVZAp6" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Channel 5 +1
+#EXTINF:-1 tvg-id="Channel.5.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/Channel5%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Channel 5 +1
 http://86.180.115.121:1990/stream/channelid/986844643?profile=pass
-#EXTINF:-1 tvg-id="U&Davejavu.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/u-and-davejavu-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&DaveJaVu
+#EXTINF:-1 tvg-id="U&Davejavu.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&DaveJaVu
 http:\\82.68.56.43:9981\stream\channelid\1021226135?profile=pass
-#EXTINF:-1 tvg-id="U.and.Eden.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/u-and-eden-uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&Eden
+#EXTINF:-1 tvg-id="U.and.Eden.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/U%26Eden.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&Eden
 https://biptv.s.gy/uandedenuk
-#EXTINF:-1 tvg-id="E4.+1.uk" tvg-logo="https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2019-10/E4-%2B1-RGB-Colour-Positive-255x140.png?itok=B49Vws0Y" group-title="United Kingdom 🇬🇧" tvg-status="not-working",E4 +1
+#EXTINF:-1 tvg-id="E4.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",E4 +1
 http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Kingdom 🇬🇧" tvg-status="stable",StarPlus UK
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",StarPlus UK
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="United Kingdom 🇬🇧" tvg-status="stable",Star Bharat UK
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="stable",Star Bharat UK
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/CBS_Logo.png" group-title="United States 🇺🇸" tvg-status="unstable",CBS (Eastern Feed)
 http://4.30.180.36:8420/cbs/index.m3u8?token=test
