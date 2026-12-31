@@ -30,7 +30,7 @@
 | 26 | Sky Cinema Action | [>](https://a1xs.vip/210006) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaAction.uk.png"/> | Sky.Action.uk | not-working |
 | 27 | Sky Cinema Family | [>](https://a1xs.vip/210007) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaFamily.uk.png"/> | Sky.Family.HD.uk | not-working |
 | 28 | Sky Cinema Comedy | [>](https://a1xs.vip/210005) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyCinemaComedy.uk.png"/> | Sky.Comedy.Cinema.uk | not-working |
-| 29 | Disney+ Cinema | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DisneyPlusCinema.uk.png"/> | Disney.Cinema.uk | not-working |
+| 29 | Disney+ Cinema | [>](http://tv-16ksnd013579.com/20CC2D7/Z4A3KBX/1460681) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DisneyPlusCinema.uk.png"/> | Disney.Cinema.uk | unstable |
 | 30 | Cartoon Network | [>](http://platinumxmedia.xyz/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40416.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/CartoonNetwork.uk.png"/> | CartoonNetwork.uk | unstable |
 | 31 | Boomerang | [>](http://204.52.191.254:80/play/live.php?mac=00:1A:79:E6:15:73&stream=717690&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Boomerang.uk.png"/> | Boomerang.uk | not-working |
 | 32 | Cartoonito | [>](http://204.52.191.254:80/play/live.php?mac=00:1A:79:E6:15:73&stream=162238&extension=ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Cartoonito.uk.png"/> | Cartoonito.uk | not-working |
