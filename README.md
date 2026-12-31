@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./aria-banner.png" alt="Aria" width="100%">
+  <img src="./Aria%20abstract%20waves%20GitHub%20banner.png" alt="Aria" width="100%">
 </div>
 
 ## About
