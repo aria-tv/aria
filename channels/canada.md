@@ -180,5 +180,7 @@
 | 175 | CTV West | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28077.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTV.png"/> | CTV.(CFTO).Toronto,.ON.ca | unstable |
 | 176 | CityTV Saskatchewan | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28108.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png"/> | CITY.Toronto.ON.ca | unstable |
 | 177 | CityTV West | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28106.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png"/> | CITY.Toronto.ON.ca | unstable |
-| 178 | CTV2 Alantic | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28103.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTV2.png"/> |  | unstable |
-| 179 | CTV2 West | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28097.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTV2.png"/> |  | unstable |
+| 178 | CTV2 Alantic | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28103.m3u8) | <img height="20" src="https://th.bing.com/th/id/R.c389cfce58a91b16c3063eb7a64257f3?rik=BcX0%2bo6OA5werA&pid=ImgRaw&r=0"/> |  | unstable |
+| 179 | CTV2 West | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28097.m3u8) | <img height="20" src="https://th.bing.com/th/id/R.c389cfce58a91b16c3063eb7a64257f3?rik=BcX0%2bo6OA5werA&pid=ImgRaw&r=0"/> |  | unstable |
+| 180 | CBC Alantic | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28122.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png"/> | CBC.(CBLT).Toronto.ON.ca | unstable |
+| 181 | CBC West | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28116.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png"/> | CBC.(CBLT).Toronto.ON.ca | unstable |
