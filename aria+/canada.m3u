@@ -166,7 +166,7 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29280.ts
 #EXTINF:-1 tvg-id="outtv.ca" tvg-logo="https://play-lh.googleusercontent.com/jsVXFQfgTUMbNvWmk3Ccy4eVFSysQMI0vTEiTzgbLddzIGnPfsFLJ6OK29BRwGYhaPw" group-title="Canada 🇨🇦" tvg-status="unstable",OUTtv
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29368.ts
 #EXTINF:-1 tvg-id="Oxygen.True.Crime.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/oxygen-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Oxygen True Crimes
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/59399.ts
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44257?play_token=w1FBEibE6k
 #EXTINF:-1 tvg-id="REV.TV.HDTV.(Canada).(REVHD).ca" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s106713_h15_ab.png" group-title="Canada 🇨🇦" tvg-status="not-working",Rev TV
 http://theariatv.github.io/channeldead.mp4
 #EXTINF:-1 tvg-id="Rewind.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Rewind_CA.svg/revision/latest?cb=20220218191050" group-title="Canada 🇨🇦" tvg-status="not-working",Rewind TV
@@ -271,36 +271,34 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/48973.ts
 http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=177289&extension=ts&play_token=QtAZI5MJdO
 #EXTINF:-1 tvg-id="historia.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/07/Historia_2022_logo.webp" group-title="Canada 🇨🇦" tvg-status="not-working",Historia
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29294.ts
-#EXTINF:-1 tvg-id="artv.ca" tvg-logo="" group-title="Canada 🇨🇦" tvg-status="not-working",ICI Artv
+#EXTINF:-1 tvg-id="artv.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/ici-artv-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",ICI Artv
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=177265&extension=ts&play_token=AaJHUOReVc
 #EXTINF:-1 tvg-id="explora.ca" tvg-logo="https://solutionsmedia.cbcrc.ca/media/1168/ici-explora-logo.svg" group-title="Canada 🇨🇦" tvg-status="unstable",ICI Explora
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=956223&extension=ts&play_token=1fk1HOz1T8
 #EXTINF:-1 tvg-id="rdi.news.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/ici-rdi-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",ICI RDI
 http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=1544680&extension=ts&play_token=XWq0YGkMMS
-#EXTINF:-1 tvg-id="ici.tele.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/ici-tele-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",ICI Tele East
-http://204.15.194.229:5004/auto/v25.1
-#EXTINF:-1 tvg-id="lcn.ca" tvg-logo="https://media.starlite.best/lcn.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",LCN
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29319.ts
+#EXTINF:-1 tvg-id="ici.tele.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/ici-tele-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",ICI Tele East
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44260?play_token=eDVEiMqDN8
+#EXTINF:-1 tvg-id="lcn.ca" tvg-logo="https://media.starlite.best/lcn.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",LCN
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44256?play_token=6DdN69hn2N
 #EXTINF:-1 tvg-id="max.ca" tvg-logo="https://media.starlite.best/max.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",MAX
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29282.ts
-#EXTINF:-1 tvg-id="prise.2.ca" tvg-logo="https://media.starlite.best/prise.2.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Prise 2
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29269.ts
-#EXTINF:-1 tvg-id="rds.rseau.des.sports.ca" tvg-logo="https://media.starlite.best/rds.rseau.des.sports.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",RDS
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29268.ts
-#EXTINF:-1 tvg-id="rds.2.ca" tvg-logo="https://media.starlite.best/rds.2.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",RDS 2
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29363.ts
-#EXTINF:-1 tvg-id="rds.info.ca" tvg-logo="https://media.starlite.best/rds.info.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",RDS Info
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/49001.ts
+#EXTINF:-1 tvg-id="prise.2.ca" tvg-logo="https://media.starlite.best/prise.2.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Prise 2
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44252?play_token=aFZFRWgVcg
+#EXTINF:-1 tvg-id="rds.rseau.des.sports.ca" tvg-logo="https://media.starlite.best/rds.rseau.des.sports.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",RDS
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44251?play_token=uMMek8nQxo
+#EXTINF:-1 tvg-id="rds.2.ca" tvg-logo="https://media.starlite.best/rds.2.ca.png" group-title="Canada 🇨🇦" tvg-status="unstabl;e",RDS 2
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44250?play_token=uC6cE8tyDi
 #EXTINF:-1 tvg-id="series.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Series_Plus_2020_logo_Hi_Res.png" group-title="Canada 🇨🇦" tvg-status="not-working",Series Plus
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29267.ts
-#EXTINF:-1 tvg-id="super.ecran.1.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-1-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Super Ecran 1
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29348.ts
-#EXTINF:-1 tvg-id="super.ecran.2.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-2-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Super Ecran 2
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29347.ts
-#EXTINF:-1 tvg-id="super.ecran.3.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-3-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Super Ecran 3
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29346.ts
-#EXTINF:-1 tvg-id="super.ecran.4.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-4-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Super Ecran 4
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29345.ts
+#EXTINF:-1 tvg-id="super.ecran.1.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-1-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Super Ecran 1
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44247?play_token=i4wk6PCG6b
+#EXTINF:-1 tvg-id="super.ecran.2.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-2-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Super Ecran 2
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44246?play_token=AAGOC4yZir
+#EXTINF:-1 tvg-id="super.ecran.3.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-3-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Super Ecran 3
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44245?play_token=caajUyDBKf
+#EXTINF:-1 tvg-id="super.ecran.4.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/super-ecran-4-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Super Ecran 4
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44244?play_token=IguMXQN9t8
 #EXTINF:-1 tvg-id="" tvg-logo="https://m1.quebecormedia.com/emp/emp/523b7520-b555-11ee-a6d6-3701d1640652_ORIGINAL.jpg?impolicy=crop-resize&x=0&y=0&w=1200&h=312&width=925" group-title="Canada 🇨🇦" tvg-status="unstable",Témoin
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=900636&extension=ts&play_token=UVk8eISagP
 #EXTINF:-1 tvg-id="tele.quebec.civq.quebec.ca" tvg-logo="https://media.starlite.best/tele.quebec.civq.quebec.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Tele Québec
@@ -311,20 +309,20 @@ http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29312.ts
 https://m3usmart4k.gojo45749.workers.dev/?id=2685
 #EXTINF:-1 tvg-id="tv5.international.east.ca" tvg-logo="https://media.starlite.best/tv5.international.east.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",TV5 East
 https://m3usmart4k.gojo45749.workers.dev/?id=2684
-#EXTINF:-1 tvg-id="TVA.HD.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tva-ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",TVA East
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44202.ts
-#EXTINF:-1 tvg-id="tva.sports.ca" tvg-logo="https://media.starlite.best/tva.sports.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",TVA Sports
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29336.ts
+#EXTINF:-1 tvg-id="TVA.HD.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tva-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",TVA East
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44236?play_token=wglhLG8oys
+#EXTINF:-1 tvg-id="tva.sports.ca" tvg-logo="https://media.starlite.best/tva.sports.ca.png" group-title="Canada 🇨🇦" tvg-status="ustable",TVA Sports
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44235?play_token=9VpIF41anJ
 #EXTINF:-1 tvg-id="tva.sports.2.ca" tvg-logo="https://media.starlite.best/tva.sports.2.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",TVA Sport 2
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/61732.ts
 #EXTINF:-1 tvg-id="unis.tv.ca" tvg-logo="https://www.cooptel.ca/wp-content/uploads/2026/03/TV5-Unis_1000X1000-002.png" group-title="Canada 🇨🇦" tvg-status="unstable",TV5 Unis
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=900655&extension=ts&play_token=N9bJ9KyQar
-#EXTINF:-1 tvg-id="vie.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f3/Canal_Vie_2016_logo.png" group-title="Canada 🇨🇦" tvg-status="not-working",Vie
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29308.ts
-#EXTINF:-1 tvg-id="z.ca" tvg-logo="https://media.starlite.best/z.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Z
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29332.ts
-#EXTINF:-1 tvg-id="zeste.ca" tvg-logo="https://media.starlite.best/zeste.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Zeste
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29255.ts
+#EXTINF:-1 tvg-id="vie.ca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f3/Canal_Vie_2016_logo.png" group-title="Canada 🇨🇦" tvg-status="unstable",Vie
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44233?play_token=ze4v7RSPBi
+#EXTINF:-1 tvg-id="z.ca" tvg-logo="https://media.starlite.best/z.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Z
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44230?play_token=UyPEqdYrMs
+#EXTINF:-1 tvg-id="zeste.ca" tvg-logo="https://media.starlite.best/zeste.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Zeste
+http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44229?play_token=HMhvk9oOuB
 #EXTINF:-1 tvg-id="bravo.canada.ca" tvg-logo="https://media.starlite.best/bravo.canada.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Bravo
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29370.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://hollywoodsuite.ca/build/assets/70s-movies-logo-DlqznX7p.svg" group-title="Canada 🇨🇦" tvg-status="not-working",Hollywood Suite 70s+
