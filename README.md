@@ -1,5 +1,7 @@
 # Aria
- 
+ <div align="center">
+  <img src="aria-banner.png" alt="ARIA" width="100%">
+</div>
 ## About
 
 Aria is a free IPTV service, providing a large curated collection of channels from around the world. The channels are organized by their countries. Updates are very often.
