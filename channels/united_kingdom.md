@@ -85,4 +85,4 @@
 | 81 | E4 +1 | [>](http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png"/> | E4.+1.uk | not-working |
 | 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
 | 83 | Star Bharat UK | [>](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png"/> | &nbsp; | stable |
-| 84 | Nick Jr. Too/Nick Jr. Peppa/Nick Jr. PAW Patrol | [>]() | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/NickJrToo.uk.png"/> | Nick.Jr.uk | unstable |
+| 84 | Nick Jr. Too/Nick Jr. Peppa/Nick Jr. PAW Patrol | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/17329.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/NickJrToo.uk.png"/> | Nick.Jr.uk | not-working |
