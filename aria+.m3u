@@ -1357,12 +1357,12 @@ https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true
 https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/canal-j-fr.png" group-title="France 🇫🇷" tvg-status="not-working",Canal J
 http://45.90.106.7:9790/play/BfQm2084L6@U4N
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-fr.png" group-title="France 🇫🇷" tvg-status="not-working",Nickelodeon
-http://45.90.106.7:9790/play/FwZ4209O4@U4V
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-junior-fr.png" group-title="France 🇫🇷" tvg-status="not-working",Nickelodeon Junior
-http://45.90.106.7:9790/play/TcQd428P5@Y7M
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nicktoons-us.png" group-title="France 🇫🇷" tvg-status="not-working",Nicktoons
-http://45.90.106.7:9790/play/CzQL529P7@E4V
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-fr.png" group-title="France 🇫🇷" tvg-status="stable",Nickelodeon
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-junior-fr.png" group-title="France 🇫🇷" tvg-status="stable",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nicktoons-us.png" group-title="France 🇫🇷" tvg-status="stable",Nicktoons
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cartoon-network-fr.png" group-title="France 🇫🇷" tvg-status="not-working",Cartoon Network
 http://45.90.106.7:9790/play/VrQl2079K0@Y5B
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png" group-title="France 🇫🇷" tvg-status="not-working",Cartoonito
