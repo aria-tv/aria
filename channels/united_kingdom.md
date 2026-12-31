@@ -2,9 +2,9 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | MTV | [>](https://a1xs.vip/1000037) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/MTV.uk.png"/> | MTV.HD.uk | not-working |
+| 1 | MTV | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/17304.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/MTV.uk.png"/> | MTV.HD.uk | unstable |
 | 2 | Discovery | [>](https://biptv.s.gy/discoveryuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DiscoveryChannel.uk.png"/> | Discovery.HD.uk | not-working |
-| 3 | Sky Atlantic | [>](https://biptv.s.gy/skyatlanticuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyAtlantic.uk.png"/> | Sky.Atlantic.HD.uk | not-working |
+| 3 | Sky Atlantic | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/348266.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyAtlantic.uk.png"/> | Sky.Atlantic.HD.uk | not-working |
 | 4 | Sky Sports Main Event | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94430001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEvent.uk.png"/> | SkySpMainEvHD.uk | unstable |
 | 5 | Sky Sports Main Event UHD | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/2530001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEventUHD.png"/> | SkySpMainEvHD.uk | unstable |
 | 6 | Sky Sports Premier League | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94460001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsPremierLeague.uk.png"/> | SkySp.PL.HD.uk | unstable |
@@ -86,3 +86,5 @@
 | 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
 | 83 | Star Bharat UK | [>](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png"/> | &nbsp; | stable |
 | 84 | Nick Jr. Too/Nick Jr. Peppa/Nick Jr. PAW Patrol | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/17329.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/NickJrToo.uk.png"/> | Nick.Jr.uk | not-working |
+| 85 | Sky Mix | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1481823.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyMix.uk.png"/> | &nbsp; | unstable |
+| 86 | Sky Comedy | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1193389.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyComedy.uk.png"/> | &nbsp; | unstable |
