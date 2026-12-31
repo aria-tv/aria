@@ -943,10 +943,14 @@ https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28077.m3u8
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28108.m3u8
 #EXTINF:-1 tvg-id="CITY.Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CityTV West
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28106.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV2.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 Alantic
+#EXTINF:-1 tvg-id="" tvg-logo="https://th.bing.com/th/id/R.c389cfce58a91b16c3063eb7a64257f3?rik=BcX0%2bo6OA5werA&pid=ImgRaw&r=0" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 Alantic
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28103.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CTV2.png" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 West
+#EXTINF:-1 tvg-id="" tvg-logo="https://th.bing.com/th/id/R.c389cfce58a91b16c3063eb7a64257f3?rik=BcX0%2bo6OA5werA&pid=ImgRaw&r=0" group-title="Canada 🇨🇦" tvg-status="unstable",CTV2 West
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28097.m3u8
+#EXTINF:-1 tvg-id="CBC.(CBLT).Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CBC Alantic
+https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28122.m3u8
+#EXTINF:-1 tvg-id="CBC.(CBLT).Toronto.ON.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",CBC West
+https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/28116.m3u8
 #EXTINF:-1 tvg-id="CVM (Jamaica)" tvg-logo="https://cdn.iptvboss.pro/logos/Caribbean/CVMJamaica.jm.png" group-title="Caribbean 🏝️" tvg-status="not-working",CVM (Jamaica)
 http://1tv41.icu:8080/5ZCJFs/416986/66371
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Caribbean 🏝️" tvg-status="unstable",TVJ (Jamaica)
