@@ -3,9 +3,9 @@
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | Canal J | [>](http://45.90.106.7:9790/play/BfQm2084L6@U4N) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/canal-j-fr.png"/> | &nbsp; | not-working |
-| 2 | Nickelodeon | [>](http://45.90.106.7:9790/play/FwZ4209O4@U4V) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-fr.png"/> | &nbsp; | not-working |
-| 3 | Nickelodeon Junior | [>](http://45.90.106.7:9790/play/TcQd428P5@Y7M) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-junior-fr.png"/> | &nbsp; | not-working |
-| 4 | Nicktoons | [>](http://45.90.106.7:9790/play/CzQL529P7@E4V) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nicktoons-us.png"/> | &nbsp; | not-working |
+| 2 | Nickelodeon | [>](https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-fr.png"/> | &nbsp; | stable |
+| 3 | Nickelodeon Junior | [>](https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-junior-fr.png"/> | &nbsp; | stable |
+| 4 | Nicktoons | [>](https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nicktoons-us.png"/> | &nbsp; | stable |
 | 5 | Cartoon Network | [>](http://45.90.106.7:9790/play/VrQl2079K0@Y5B) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cartoon-network-fr.png"/> | &nbsp; | not-working |
 | 6 | Cartoonito | [>](http://45.90.106.7:9790/play/TqK5084L3@J4B) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png"/> | &nbsp; | not-working |
 | 7 | Boomerang | [>](http://45.90.106.7:9790/play/BzW5096K3@L7V) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/boomerang-uk.png"/> | &nbsp; | not-working |
