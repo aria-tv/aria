@@ -1,3 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/TV_Monaco_logo.png" group-title="Monaco 🇲🇨" tvg-status="stable",TVMonaco
-http://149.249.198.5:9981/stream/channelid/1580675096?profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png?_=20230903121938" group-title="Monaco 🇲🇨" tvg-status="stable",TVMonaco
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_monaco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Monaco 🇲🇨" tvg-status="stable",Monaco Info
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/monaco_info/live.livx/playlist.m3u8
