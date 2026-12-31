@@ -10,7 +10,7 @@
 | 6 | BBC First | [>](http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/698467.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BBCFirst.ca.png"/> | BBC.First.HD.ca | unstable |
 | 7 | beIN Sports Canada | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2558) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/3/35/BeINSports2017.png/revision/latest?cb=20170102171935"/> | &nbsp; | unstable |
 | 8 | BNN Bloomberg | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2583) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/BNNBloomberg.ca.png"/> | bnn.bloomberg.ca | unstable |
-| 9 | Boomerang | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/44270.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/Boomerang.ca.png"/> | Boomerang.Canada.ca | unstable |
+| 9 | Boomerang | [>](https://359.tangi.st/richardbryan/jEVQ3xBPRP/27951.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/Boomerang.ca.png"/> | Boomerang.Canada.ca | unstable |
 | 10 | Cartoon Network | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907633&extension=ts&play_token=V5uZw32EbT) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CartoonNetwork.ca.png"/> | Cartoon.Network.Canada.-.East.ca | unstable |
 | 11 | CBC East | [>](http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3251.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBC.ca.png"/> | CBC.(CBLT).Toronto.ON.ca | unstable |
 | 12 | CBC News Network | [>](http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/3126.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBCNewsNetwork.ca.png"/> | CBC.News.Network.ca | unstable |
