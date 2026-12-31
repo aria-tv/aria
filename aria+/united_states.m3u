@@ -373,9 +373,9 @@ http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235472.m3u8
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235501.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/aspire-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Aspire
 https://streamer.fibernet-tv.com/ASPIRE-219/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-life-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Discovery Life
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-life-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Discovery Life
 https://streamer.fibernet-tv.com/DISCOVERY-LIFE-1209/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/viceland-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Viceland
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/viceland-us.png" group-title="United States 🇺🇸" tvg-status="not-working",Viceland
 https://streamer.fibernet-tv.com/VICELAND-1209/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/travel-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Travel Channel
 https://streamer.fibernet-tv.com/TRAVEL-1410/index.m3u8

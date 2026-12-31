@@ -8,7 +8,7 @@
 | 4 | HRT 4 | [>](http://188.252.167.222:9981/stream/channelid/1956094901?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/HRT4.hr.png"/> | &nbsp; | not-working |
 | 5 | RTL Televizija | [>](http://188.252.167.222:9981/stream/channelid/1370121079?profile=pass) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/croatia/rtl-hr.png?raw=true"/> | &nbsp; | not-working |
 | 6 | RTL 2 | [>](http://188.252.167.222:9981/stream/channelid/1367283234?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTL2.hr.png"/> | &nbsp; | not-working |
-| 7 | RTL Kockica | [>](http://188.252.167.222:9981/stream/channelid/352766752?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLKockica.hr.png"/> | &nbsp; | unstable |
+| 7 | RTL Kockica | [>](http://188.252.167.222:9981/stream/channelid/352766752?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/RTLKockica.hr.png"/> | &nbsp; | not-working |
 | 8 | Nova HD | [>](http://188.252.167.222:9981/stream/channelid/1426019979?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/Nova.hr.png"/> | &nbsp; | not-working |
 | 9 | Doma HD | [>](http://188.252.167.222:9981/stream/channelid/1300843533?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/DomaTV.hr.png"/> | &nbsp; | not-working |
 | 10 | MAXtv Promo HD | [>](https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/Promo/default/index.mpd) | <img height="20" src="https://cdn.iptvboss.pro/logos/Croatia/MAXtvPromo.hr.png"/> | MAXtv Promo HD | not-working |
