@@ -2,15 +2,15 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | ČT1 | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CT1) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct1-cz.png"/> | CT1.cz | unstable |
-| 2 | ČT2 | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CT2) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct2-cz.png"/> | CT2.cz | unstable |
-| 3 | ČT24 | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CT24) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct24-cz.png"/> | CT24.cz | unstable |
-| 4 | ČT sport | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CTsport) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png"/> | CTSport.cz | unstable |
-| 5 | ČT :D | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CT_D) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png"/> | CTDecko.cz | unstable |
-| 6 | ČT art | [>](https://sktv.mxnticek.eu/new/stream.php?ch=CTart) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-art-cz.png"/> | CTart.cz | unstable |
+| 1 | ČT1 | [>](http://90.183.52.46:4000/play/a07o/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct1-cz.png"/> | CT1.cz | unstable |
+| 2 | ČT2 | [>](http://90.183.52.46:4000/play/a007/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct2-cz.png"/> | CT2.cz | unstable |
+| 3 | ČT24 | [>](http://90.183.52.46:4000/play/a008/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct24-cz.png"/> | CT24.cz | unstable |
+| 4 | ČT sport | [>](http://90.183.52.46:4000/play/a009/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png"/> | CTSport.cz | unstable |
+| 5 | ČT :D (12 AM - 2 PM (ET) ONLY) | [>](http://90.183.52.46:4000/play/a00a/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png"/> | CTDecko.cz | unstable |
+| 6 | ČT art (2 PM - 12 AM (ET) ONLY) | [>](http://90.183.52.46:4000/play/a00a/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-art-cz.png"/> | CTart.cz | unstable |
 | 7 | ČT sport Plus | [>](https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png"/> | &nbsp; | unstable |
-| 8 | TV Nova Ⓢ | [>](http://90.178.86.156:9981/stream/channelid/2008328081?ticket=39EE97CACCA68DECEEC4338554C526BD92D017C9&profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png"/> | tvnova.cz | not-working |
-| 9 | Nova Cinema | [>](https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/NOVACINEMA.cz.png"/> | NovaCinema.cz | unstable |
+| 8 | TV Nova Ⓢ | [>](http://90.183.52.46:4000/play/a058/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png"/> | tvnova.cz | unstable |
+| 9 | Nova Cinema | [>](http://90.183.52.46:4000/play/a057/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/NOVACINEMA.cz.png"/> | NovaCinema.cz | unstable |
 | 10 | Nova Action | [>](http://90.178.86.156:9981/stream/channelid/74203489?ticket=CCDB5256108C14E75BA8CAFECDB713B2589E0D63&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/NOVAACTION.cz.png"/> | NovaAction.cz | not-working |
 | 11 | Nova Fun | [>](http://90.178.86.156:9981/stream/channelid/149509414?ticket=C9B68E4DB8D55AA479829742E7A57A63AD543A8F&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/NOVAFUN.cz.png"/> | NovaFun.cz | not-working |
 | 12 | Nova Gold | [>](https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold) | <img height="20" src="https://cdn.iptvboss.pro/logos/Czech_Republic/NOVAGOLD.cz.png"/> | NovaGold.cz | unstable |
