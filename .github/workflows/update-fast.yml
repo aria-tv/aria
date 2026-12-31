@@ -1,0 +1,50 @@
+
+name: ARIA FAST - Playlist Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aria-fast-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-playlist:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout ARIA repository
+        uses: actions/checkout@v4
+
+      - name: Download M3U4U playlist
+        env:
+          M3U4U_URL: ${{ secrets.M3U4U_FAST_URL }}
+        run: |
+          curl --fail --silent --show-error \
+            --location --retry 3 \
+            "$M3U4U_URL" -o playlist.tmp
+
+          grep -q '^#EXTM3U' playlist.tmp
+          grep -q '^#EXTINF:' playlist.tmp
+
+          mkdir -p playlists
+          mv playlist.tmp playlists/fast.m3u
+
+      - name: Commit and push playlist
+        run: |
+          git config user.name "ARIA Automation"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add playlists/fast.m3u
+
+          if git diff --cached --quiet; then
+            echo "No playlist changes detected."
+          else
+            git commit -m "ARIA FAST: Automatic playlist update"
+            git push origin main
+          fi
