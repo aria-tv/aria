@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARIA | IPTV, FAST & On Demand</title>
-    <meta name="description" content="Browse ARIA IPTV and FAST playlists. On Demand is coming soon.">
+    <title>ARIA | IPTV & FAST</title>
+    <meta name="description" content="Browse ARIA IPTV and FAST playlists.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aria">
-    <meta property="og:title" content="ARIA | IPTV, FAST & On Demand">
-    <meta property="og:description" content="Browse ARIA IPTV and FAST playlists. On Demand is coming soon.">
+    <meta property="og:title" content="ARIA | IPTV & FAST">
+    <meta property="og:description" content="Browse ARIA IPTV and FAST playlists.">
     <meta property="og:url" content="https://aria.5x0.org/">
     <meta property="og:image" content="https://aria.5x0.org/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
     <meta property="og:image:alt" content="Aria — curated IPTV channels from around the world">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ARIA | IPTV, FAST & On Demand">
+    <meta name="twitter:title" content="ARIA | IPTV & FAST">
     <meta name="twitter:description" content="Browse live IPTV and FAST channels from ARIA.">
     <meta name="twitter:image" content="https://aria.5x0.org/og-image.png">
     <meta name="twitter:image:alt" content="Aria — curated IPTV channels from around the world">
@@ -439,7 +439,7 @@
         header h1 { margin-bottom:.75rem; }
         header p { margin:0; }
         .stats-bar { justify-content:flex-start; margin-top:1.75rem; }
-        .service-nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; margin-bottom:1.5rem; }
+        .service-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; margin-bottom:1.5rem; }
         .service-tab { display:flex; flex-direction:column; text-align:left; align-items:flex-start; gap:.2rem; padding:1rem 1.2rem; background:var(--header-bg); color:var(--text-color); border:1px solid var(--border-color); border-radius:14px; cursor:pointer; font:inherit; font-weight:700; }
         .service-tab small { font-weight:500; color:var(--muted-text-color); font-size:.8rem; }
         .service-tab[aria-pressed="true"] { border-color:var(--accent-color); box-shadow:inset 0 -3px var(--accent-color); }
@@ -457,7 +457,6 @@
         .status-dot.unknown { background:var(--muted-text-color); }
         .load-warning { margin-bottom:1rem; border:1px solid var(--border-color); border-radius:12px; padding:.85rem 1rem; color:var(--muted-text-color); background:var(--header-bg); }
         .load-warning button { margin-left:.5rem; }
-        .vod-panel { padding:3rem 2rem; }
         .footer { border-top:1px solid var(--border-color); margin-top:2rem; padding-top:1rem; display:flex; justify-content:space-between; gap:.75rem; color:var(--muted-text-color); font-size:.83rem; flex-wrap:wrap; }
         .footer a { color:var(--accent-color); }
         :focus-visible { outline:2px solid var(--accent-color); outline-offset:3px; }
@@ -693,7 +692,7 @@
             );
         };
 
-        const getService = () => ['iptv','fast','vod'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
+        const getService = () => ['iptv','fast'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
         const App = () => {
             const [service, setService] = useState(getService);
             const [allData, setAllData] = useState([]);
@@ -705,7 +704,6 @@
             const [view, setView] = useState('list');
             const [expand, setExpand] = useState({open:false, tick:0});
             const isFast = service === 'fast';
-            const vod = service === 'vod';
             useEffect(() => {
                 const update = () => setService(getService());
                 window.addEventListener('hashchange', update);
@@ -722,8 +720,7 @@
                 setAllData([]);
                 setFailed([]);
                 setExpand({open:false,tick:0});
-                setLoading(!vod);
-                if (vod) return () => controller.abort();
+                setLoading(true);
                 const sources = PLAYLISTS[service];
                 Promise.allSettled(sources.map(source => loadPlaylist(source, controller.signal))).then(results => {
                     if (controller.signal.aborted) return;
@@ -754,7 +751,7 @@
                 const q = debouncedSearch.trim().toLowerCase();
                 return allData.map(c => ({...c, channels:c.channels.filter(ch => ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q))})).filter(c => c.channels.length);
             },[allData,debouncedSearch]);
-            const serviceNames = {iptv:'IPTV',fast:'FAST',vod:'VOD'};
+            const serviceNames = {iptv:'IPTV',fast:'FAST'};
             return (
                 <div className="container">
                     <nav className="site-nav" aria-label="Main navigation">
@@ -766,26 +763,19 @@
                     </nav>
                     <header>
                         <h1>ARIA {serviceNames[service]}</h1>
-                        <p>{vod ? 'On-demand entertainment is coming soon.' : isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
-                        {!vod && <div className="stats-bar" aria-live="polite">
+                        <p>{isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
+                        <div className="stats-bar" aria-live="polite">
                             <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.total}</div><div className="stat-label">Channels</div></div>
                             {!isFast && <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.stable}</div><div className="stat-label">Stable streams</div></div>}
                             <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.groups}</div><div className="stat-label">{isFast ? 'Groups' : 'Regions'}</div></div>
-                        </div>}
+                        </div>
                     </header>
                     <div className="service-nav" role="group" aria-label="ARIA services">
-                        {[['iptv','IPTV','Live television'],['fast','FAST','Free streaming'],['vod','VOD','Coming soon']].map(([id,name,desc]) => (
+                        {[['iptv','IPTV','Live television'],['fast','FAST','Free streaming']].map(([id,name,desc]) => (
                             <button key={id} className="service-tab" aria-pressed={service === id} onClick={() => navigate(id)}>{name}<small>{desc}</small></button>
                         ))}
                     </div>
                     <main>
-                        {vod ? (
-                            <section className="project-info vod-panel">
-                                <h2>On Demand is coming soon</h2>
-                                <p>Our VOD collection isn't available yet. In the meantime, browse the IPTV and FAST collections.</p>
-                                <button className="action-button" onClick={() => navigate('fast')}>Explore FAST</button>
-                            </section>
-                        ) : <>
                             <section className="project-info">
                                 <h2>{isFast ? 'FAST playlist' : 'IPTV playlists'}</h2>
                                 <p>{isFast ? 'The FAST playlist is synchronized from M3U4U through GitHub Actions. Stream availability may vary.' : 'Download a playlist for your compatible IPTV player, or browse the channels below.'}</p>
@@ -816,9 +806,8 @@
                             ) : <div className={view==='grid'?'grid-view':''}>
                                 {filtered.map(c => <Category key={service+'-'+c.country+'-'+expand.tick} country={c.country} channels={c.channels} forceOpen={debouncedSearch.trim().length>0 || expand.open} viewMode={view} />)}
                             </div>}
-                        </>}
                     </main>
-                    <footer className="footer"><span>ARIA · IPTV / FAST / VOD</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
+                    <footer className="footer"><span>ARIA · IPTV / FAST</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
                 </div>
             );
         };
