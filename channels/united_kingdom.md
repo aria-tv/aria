@@ -70,7 +70,7 @@
 | 66 | Sky Arts | [>](http://81.78.186.155:7000/stream/channelid/301482187?ticket=625A11AF533FBBE70619A9862B5648FA7146E2C4&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyArts.uk.png"/> | &nbsp; | not-working |
 | 67 | Together TV | [>](http://185.99.136.50:9981/stream/channelid/944647027?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/TogetherTV.uk.png"/> | Together.TV.uk | not-working |
 | 68 | PBS America | [>](https://biptv.s.gy/pbsamericauk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/PBSAmerica.uk.png"/> | &nbsp; | not-working |
-| 69 | Sky News | [>]([https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png"/> | Sky.News.HD.uk | unstable |
+| 69 | Sky News | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png"/> | Sky.News.HD.uk | unstable |
 | 70 | BBC News | [>](http://86.180.115.121:1990/stream/channelid/396948315?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/BBCNews.uk.png"/> | BBC.NEWS.HD.uk | not-working |
 | 71 | GB News | [>](http://86.180.115.121:1990/stream/channelid/1566175602?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GBNews.uk.png"/> | GB.News.HD.uk | not-working |
 | 72 | CNBC | [>](https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/CNBC.uk.png"/> | CNBC.uk | stable |
@@ -80,7 +80,7 @@
 | 76 | ITV2 +1 | [>](http://86.180.115.121:1990/stream/channelid/214743974?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/ITV2%2B1.uk.png"/> | ITV2.+1.uk | not-working |
 | 77 | Channel 4 +1 | [>](http://86.180.115.121:1990/stream/channelid/549388043?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Channel4%2B1.uk.png"/> | Channel.4.+1.uk | not-working |
 | 78 | Channel 5 +1 | [>](http://86.180.115.121:1990/stream/channelid/986844643?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Channel5%2B1.uk.png"/> | Channel.5.+1.uk | not-working |
-| 79 | U&DaveJaVu | [>](http:\\82.68.56.43:9981\stream\channelid\1021226135?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png"/> | U&Davejavu.uk | not-working |
+| 79 | U&DaveJaVu | [>](http://82.68.56.43:9981\stream\channelid\1021226135?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png"/> | U&Davejavu.uk | not-working |
 | 80 | U&Eden | [>](https://biptv.s.gy/uandedenuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/U%26Eden.uk.png"/> | U.and.Eden.uk | not-working |
 | 81 | E4 +1 | [>](http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png"/> | E4.+1.uk | not-working |
 | 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
