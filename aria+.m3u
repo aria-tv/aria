@@ -1141,7 +1141,7 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779504&e
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779498&extension=ts&play_token=Uf1f6CAnHc
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/44/Plus_Channel_02_-_Grey.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Cyprus 🇨🇾" tvg-status="unstable",Plus
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779499&extension=ts&play_token=eLLwuLxI6q
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/44/Plus_Channel_02_-_Grey.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Cyprus 🇨🇾" tvg-status="unstable",Capital TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://lakatamia.tv/media/images/articles/capital.jpg" group-title="Cyprus 🇨🇾" tvg-status="unstable",Capital TV
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=244167&extension=ts&play_token=lYIgyUGWf7
 #EXTINF:-1 tvg-id="CT1.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct1-cz.png" group-title="Czechia 🇨🇿" tvg-status="unstable",ČT1
 http://90.183.52.46:4000/play/a07o/index.m3u8
