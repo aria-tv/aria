@@ -177,6 +177,14 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/rtl-de.png" group-title="Germany 🇩🇪" tvg-status="stable",RTL
 https://ma.anixa.tv/clips/stream/rtl/playlist.php
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Neo_von_ARD_und_ZDF_Logo_11.2026.svg/1280px-Neo_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",neo FHD
+http://90.183.52.46:4000/play/a05l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Info_von_ARD_und_ZDF_Logo_11.2026.svg/1280px-Info_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",info FHD
+http://90.183.52.46:4000/play/a05k/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Germany/SWRBW.de.png" group-title="Germany 🇩🇪" tvg-status="stable",SWR BR HD
+https://dash2.antik.sk/live/test_swr_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Phoenix_von_ARD_und_ZDF_Logo_11.2026.svg/1920px-Phoenix_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",Phoenix FHD
+http://90.183.52.46:4000/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/xplore-de.png" group-title="Germany 🇩🇪" tvg-status="stable",Xplore
 http://149.249.198.5:9981/stream/channelid/40846484?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2014/05/14121747/RiC-Logo-NEU.jpg" group-title="Germany 🇩🇪" tvg-status="stable",RiC

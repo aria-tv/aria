@@ -1553,18 +1553,18 @@ http://191.96.100.245:1234/stream/joyn/kabeleinsdoku/master.m3u8
 http://191.96.100.245:1234/stream/joyn/kabeleinsclassicshd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/1200px-Tele_5_Logo_2021.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",TELE 5
 https://wer.hopslan.com/tele5X/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-neo-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",neo
-http://191.96.100.245:1234/stream/joyn/zdfneo/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-info-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",info
-http://191.96.100.245:1234/stream/amazontv/zdfinfohd/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Neo_von_ARD_und_ZDF_Logo_11.2026.svg/1280px-Neo_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",neo FHD
+http://90.183.52.46:4000/play/a05l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Info_von_ARD_und_ZDF_Logo_11.2026.svg/1280px-Info_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",info FHD
+http://90.183.52.46:4000/play/a05k/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/250px-MDR_Logo_2017.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",MDR
 http://191.96.100.245:1234/stream/amazontv/mdrhd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Rbb_Logo_2017.08.svg/1200px-Rbb_Logo_2017.08.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",RBB
 http://191.96.100.245:1234/stream/amazontv/rbbhd/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.ardmediathek.de/img?imwidth=1280&url=https%3A%2F%2Fapi.ardmediathek.de%2Fimage-service%2Fimages%2Furn%3Aard%3Aimage%3Ad0ae198af3ebfbd0%3Fw%3D%7Bwidth%7D%26ch%3D8a9ce656d7e67626" group-title="Germany 🇩🇪" tvg-status="not-working",SWR BR
-https://viamotionhsi.netplus.ch/live/eds/swrbr/browser-dash/swrbw.mpd
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/1200px-Phoenix-logo-2018.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",Phoenix
-http://191.96.100.245:1234/stream/amazontv/phoenixhd/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Germany/SWRBW.de.png" group-title="Germany 🇩🇪" tvg-status="stable",SWR BR HD
+https://dash2.antik.sk/live/test_swr_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Phoenix_von_ARD_und_ZDF_Logo_11.2026.svg/1920px-Phoenix_von_ARD_und_ZDF_Logo_11.2026.svg.png?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Germany 🇩🇪" tvg-status="stable",Phoenix FHD
+http://90.183.52.46:4000/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Kika_2012.svg" group-title="Germany 🇩🇪" tvg-status="not-working",KIKA
 http://178.27.12.3:9981/stream/channelid/1001824370?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/15/Eurosport_Logo_2015.png" group-title="Germany 🇩🇪" tvg-status="not-working",Eurosport Deutschland
