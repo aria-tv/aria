@@ -2,7 +2,7 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | VRT 1 | [>](http://83.85.109.250:9981/stream/channelid/624552086?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vrt-1-be.png"/> | &nbsp; | not-working |
+| 1 | VRT 1 | [>]( http://93.92.17.139:9981/stream/channelid/352172948?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vrt-1-be.png"/> | &nbsp; | unstable |
 | 2 | VRT Canvas | [>](http://83.85.109.250:9981/stream/channelid/1344431183?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Belgium/VRTCANVAS.be.png"/> | &nbsp; | not-working |
 | 3 | Ketnet | [>](http://192.145.57.85:9981/stream/channelid/1372631070?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Belgium/Ketnet.be.png"/> | &nbsp; | unstable |
 | 4 | La Une | [>](https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L22/6d35e26e/1bffdaaf.isml/.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Belgium/LaUne.be.png"/> | &nbsp; | stable |
