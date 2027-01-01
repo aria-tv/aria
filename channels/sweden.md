@@ -2,18 +2,17 @@
 
 | # | Channel | Link | Logo | EPG id | Type |
 |:-:|:-------:|:----:|:----:|:------:|:----:|
-| 1 | SVT 1 | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/SVT1_logo_2016.svg"/> | &nbsp; | stable |
-| 2 | SVT 2 | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/a/a6/SVT2_logo_2016.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"/> | &nbsp; | unstable |
-| 3 | TV3 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv3-se.png"/> | &nbsp; | unstable |
-| 4 | TV4 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv4-se.png"/> | &nbsp; | stable |
-| 5 | Kanal 5 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-5-se.png"/> | &nbsp; | unstable |
-| 6 | TV6 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv6-se.png"/> | &nbsp; | unstable |
-| 7 | Sjuan | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/sjuan-se.png"/> | &nbsp; | unstable |
-| 8 | TV8 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv8-se.png"/> | &nbsp; | unstable |
-| 9 | Kanal 9 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-9-se.png"/> | &nbsp; | unstable |
-| 10 | TV10 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv10-se.png"/> | &nbsp; | unstable |
-| 11 | Kanal 11 | [>]( | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-11-se.png"/> | &nbsp; | unstable |
-| 12 | TV 12 | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv12-se.png"/> | &nbsp; | unstable |
-| 13 | SVT 24/SVT Barn | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/SVT24_logotyp.png"/> | &nbsp; | stable |
-| 14 | Kunskapskanalen | [>]() | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kubskapskanalen-se.png"/> | &nbsp; | unstable |
-| 15 | TV Finland | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/TV_Finland_logo.png"/> | &nbsp; | not-working |
+| 1 | SVT 1 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/2966?play_token=UK382gzbim) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/SVT1_logo_2016.svg"/> | &nbsp; | unstable |
+| 2 | SVT 2 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/2965?play_token=zYsI4P07CY) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/a/a6/SVT2_logo_2016.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"/> | &nbsp; | unstable |
+| 3 | TV3 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/2963?play_token=FJvX6FYLA7) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv3-se.png"/> | &nbsp; | unstable |
+| 4 | TV4 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6490?play_token=Npdt7MWwtB) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv4-se.png"/> | &nbsp; | unstable |
+| 5 | Kanal 5 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6496?play_token=0P2YLn6iaF) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-5-se.png"/> | &nbsp; | unstable |
+| 6 | TV6 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6499?play_token=3HsTwTnNfv) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv6-se.png"/> | &nbsp; | unstable |
+| 7 | Sjuan | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/2941?play_token=wUzh9h7yqT) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/sjuan-se.png"/> | &nbsp; | unstable |
+| 8 | TV8 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/2953?play_token=eIC7t6acwD) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv8-se.png"/> | &nbsp; | unstable |
+| 9 | Kanal 9 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6137?play_token=YYbAL20Llq) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-9-se.png"/> | &nbsp; | unstable |
+| 10 | TV10 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/3000?play_token=2utugYqJLI) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv10-se.png"/> | &nbsp; | unstable |
+| 11 | Kanal 11 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6497?play_token=RFVUFyObMZ) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-11-se.png"/> | &nbsp; | unstable |
+| 12 | TV 12 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6498?play_token=3GxbJbI2DD) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv12-se.png"/> | &nbsp; | unstable |
+| 13 | SVT 24/SVT Barn | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6509?play_token=KVF1IwiOmn) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/SVT24_logotyp.png"/> | &nbsp; | unstable |
+| 14 | TV Finland | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/TV_Finland_logo.png"/> | &nbsp; | not-working |
