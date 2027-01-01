@@ -31,7 +31,7 @@
 | 27 | CTV Drama Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2595) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVDramaChannel.ca.png"/> | ctv.drama.ca | unstable |
 | 28 | CTV Life Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2604) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVLifeChannel.ca.png"/> | CTV.Life.ca | unstable |
 | 29 | CTV Nature Channel | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1338.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVNature.ca.png"/> | CTV.Nature.ca | unstable |
-| 30 | CTV Speed Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2692) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVSpeed.ca.png"/> | CTV.Speed.ca | not-working |
+| 30 | CTV Speed Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2692) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVSpeed.ca.png"/> | CTV.Speed.ca | unstable |
 | 31 | CTV Sci Fi Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2606) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVSciFiChannel.ca.png"/> | CTV.Sci-Fi.ca | unstable |
 | 32 | CTV Wild Channel | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2696) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTVWild.ca.png"/> | CTV.Wild.ca | unstable |
 | 33 | CTV East | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907256&extension=ts&play_token=MieI7tgHmi) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CTV.png"/> | CTV.(CFTO).Toronto,.ON.ca | unstable |
