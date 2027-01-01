@@ -19,7 +19,6 @@
 | 15 | BBC News | [>](http://fl1.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8) | BBC News | &nbsp; | not-working |
 | 16 | BBC Arabic | [>](https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv14/b=5070016/main.m3u8) | BBC Arabic | &nbsp; | stable |
 | 17 | BBC Persian | [>](https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv14/b=5070016/main.m3u8) | BBC Persian | &nbsp; | stable |
-| 18 | BVN | [>](https://viamotionhsi.netplus.ch/live/eds/bvn/browser-dash/bvn.mpd) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/BVN_logo.svg/1200px-BVN_logo.svg.png"/> | &nbsp; | not-working |
 | 19 | CCTV-4 | [>](http://58.19.180.108:9981/stream/channelid/1411564127?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/he/f/f6/1920px-CCTV-4_Logo.svg.png"/> | &nbsp; | not-working |
 | 20 | Duna World/M4 Sport+ | [>](http://77.234.85.235:9981/stream/channelid/195242986?profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Duna_World_HD_2012.svg.png"/> | &nbsp; | not-working |
 | 21 | Cubavision Internacional | [>](https://dvrfl06.bozztv.com/astv-cubavisionint/index.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/logopedia/images/b/b2/Cubavisi%25_3FnIntl2022.webp/revision/latest?cb=20230723155246"/> | &nbsp; | unstable |
