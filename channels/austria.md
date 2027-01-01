@@ -4,7 +4,7 @@
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | ATV | [>](http://193.154.67.174:9981/stream/channelid/58006784?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ATV.at.png"/> | &nbsp; | not-working |
 | 2 | ATV 2 | [>](http://212.186.45.34:9981/stream/channelid/577097005?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ATV2.at.png"/> | &nbsp; | not-working |
-| 3 | ORF 1 | [>](http://5.175.174.49:1234/stream/maxtvhr/orf1/master.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ORF1.at.png"/> | &nbsp; | not-working |
+| 3 | ORF 1 | [>](https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ORF1.at.png"/> | &nbsp; | stable |
 | 4 | ORF 2 | [>](http://5.175.174.49:1234/stream/maxtvhr/orf2/master.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ORF2EUROPE.at.png"/> | &nbsp; | not-working |
 | 5 | ORF III | [>](http://5.175.174.49:1234/stream/maxtvhr/orf3/master.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ORFIII.at.png"/> | &nbsp; | not-working |
 | 6 | ORF Sport+ | [>](http://5.175.174.49:1234/stream/maxtvhr/orfsport/master.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Austria/ORFSport%2B.at.png"/> | &nbsp; | not-working |
