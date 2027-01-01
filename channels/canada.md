@@ -41,8 +41,8 @@
 | 37 | Discovery Channel | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1339.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/DiscoveryChannel.ca.png"/> | Discovery.Channel.ca | unstable |
 | 38 | Disney Channel | [>]() | <img height="20" src="https://cdn.iptvboss.pro/lhttps://359.tangi.st/live/richardbryan/jEVQ3xBPRP/27949.m3u8ogos/Canada/DisneyChannel.ca.png"/> | Disney.Channel.Canada.-.East.ca | unstable |
 | 39 | DTOUR | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/DTOUR.ca.png"/> | dtour.ca | unstable |
-| 41 | Fairchild TV 1 | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1309911.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png"/> | Fairchild.TV.ca | not-working |
-| 42 | Fairchild TV 2 | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1041497.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png"/> | Fairchild.TV.2.ca | not-working |
+| 41 | Fairchild TV 1 | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1309911.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png"/> | Fairchild.TV.ca | unstable |
+| 42 | Fairchild TV 2 | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1041497.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png"/> | Fairchild.TV.2.ca | unstable |
 | 43 | FAITH TV | [>](http://theariatv.github.io/channeldead.mp4) | FAITH TV | &nbsp; | not-working |
 | 44 | Fight Network | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29398.ts) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Fight_network_logo.svg/1200px-Fight_network_logo.svg.png"/> | Fight.Network.ca | unstable |
 | 45 | Flavour Network | [>](https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/27824.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FlavourNetwork.ca.png"/> | Flavour.Network.Canada.ca | unstable |
