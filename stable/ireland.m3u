@@ -1,3 +1,15 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/RTEOne.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",RTÉ One
+http://41.180.140.146:4200/bysid/2101
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/TG4.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",TG4
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/VirginThree.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",Virgin Media Three
+http://41.180.140.146:4200/bysid/2103
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/VirginMediaFour.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",Virgin Media Four
+http://41.180.140.146:4200/bysid/2107
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/RTEOne%2B1.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",RTÉ One +1
+http://41.180.140.146:4200/bysid/2111
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/RTE2%2B1.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",RTÉ2 +1
+http://41.180.140.146:4200/bysid/2102
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/Cula4.ie.png" group-title="Ireland 🇮🇪" tvg-status="stable",Cúla4
+http://41.180.140.146:4200/bysid/2106
