@@ -667,9 +667,9 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907625&e
 http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1339.m3u8
 #EXTINF:-1 tvg-id="dtour.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/DTOUR.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",DTOUR
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg
-#EXTINF:-1 tvg-id="Fairchild.TV.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fairchild TV 1
+#EXTINF:-1 tvg-id="Fairchild.TV.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Fairchild TV 1
 http://vca.easy747.com/live/IptvConek007/Y82CTH1/1309911.m3u8
-#EXTINF:-1 tvg-id="Fairchild.TV.2.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fairchild TV 2
+#EXTINF:-1 tvg-id="Fairchild.TV.2.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Fairchild TV 2
 http://vca.easy747.com/live/IptvConek007/Y82CTH1/1041497.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Canada 🇨🇦" tvg-status="not-working",FAITH TV
 http://theariatv.github.io/channeldead.mp4
