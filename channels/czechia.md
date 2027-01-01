@@ -71,4 +71,4 @@
 | 67 | NICKELODEON | [>](http://185.236.230.212:9981/play/a0co) | NICKELODEON | Nickelodeon.cz | not-working |
 | 68 | NICKTOONS | [>](http://185.236.230.212:9981/play/a0b9) | NICKTOONS | Nicktoons.cz | not-working |
 | 69 | NOVA LADY | [>](http://185.236.230.212:9981/play/a0bl) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_Nova_Lady_2021.png/1200px-Logo_Nova_Lady_2021.png"/> | &nbsp; | not-working |
-| 70 | NOVA Krimi | [>](http:\\90.178.86.156:9981\stream\channelid\931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png"/> | &nbsp; | not-working |
+| 70 | NOVA Krimi | [>](http://90.178.86.156:9981\stream\channelid\931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png"/> | &nbsp; | not-working |
