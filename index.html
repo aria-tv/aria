@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aria | Curated IPTV Channels</title>
-    <meta name="description" content="A curated, high-quality collection of IPTV channels from around the world. Free, frequently updated, organized by country.">
+    <title>ARIA | IPTV, FAST & On Demand</title>
+    <meta name="description" content="Browse ARIA IPTV and FAST playlists. On Demand is coming soon.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aria">
-    <meta property="og:title" content="Aria | Curated IPTV Channels">
-    <meta property="og:description" content="A curated, high-quality collection of IPTV channels from around the world. Free, frequently updated, organized by country.">
+    <meta property="og:title" content="ARIA | IPTV, FAST & On Demand">
+    <meta property="og:description" content="Browse ARIA IPTV and FAST playlists. On Demand is coming soon.">
     <meta property="og:url" content="https://aria.5x0.org/">
     <meta property="og:image" content="https://aria.5x0.org/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -16,8 +16,8 @@
     <meta property="og:image:alt" content="Aria — curated IPTV channels from around the world">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aria | Curated IPTV Channels">
-    <meta name="twitter:description" content="A curated, high-quality collection of IPTV channels from around the world.">
+    <meta name="twitter:title" content="ARIA | IPTV, FAST & On Demand">
+    <meta name="twitter:description" content="Browse live IPTV and FAST channels from ARIA.">
     <meta name="twitter:image" content="https://aria.5x0.org/og-image.png">
     <meta name="twitter:image:alt" content="Aria — curated IPTV channels from around the world">
     <meta name="theme-color" content="#09090b">
@@ -428,6 +428,63 @@
             .stats-bar { gap: 1rem; }
         }
         
+        [hidden] { display: none !important; }
+        html { scroll-behavior: smooth; }
+        .site-nav { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; flex-wrap:wrap; }
+        .brand { font-size:2.15rem; font-weight:800; letter-spacing:-.085em; color:var(--text-color); text-decoration:none; line-height:1; }
+        .nav-links { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
+        .nav-links a { font-size:.9rem; color:var(--muted-text-color); text-decoration:none; font-weight:600; }
+        .nav-links a:hover { color:var(--accent-color); }
+        header { padding:3rem 2rem; margin-bottom:1.5rem; text-align:left; }
+        header h1 { margin-bottom:.75rem; }
+        header p { margin:0; }
+        .stats-bar { justify-content:flex-start; margin-top:1.75rem; }
+        .service-nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; margin-bottom:1.5rem; }
+        .service-tab { display:flex; flex-direction:column; text-align:left; align-items:flex-start; gap:.2rem; padding:1rem 1.2rem; background:var(--header-bg); color:var(--text-color); border:1px solid var(--border-color); border-radius:14px; cursor:pointer; font:inherit; font-weight:700; }
+        .service-tab small { font-weight:500; color:var(--muted-text-color); font-size:.8rem; }
+        .service-tab[aria-pressed="true"] { border-color:var(--accent-color); box-shadow:inset 0 -3px var(--accent-color); }
+        .service-tab:hover { border-color:var(--accent-color); }
+        .project-info { padding:1.75rem; margin-bottom:1.5rem; }
+        .playlist-links { grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1rem; margin:1.25rem 0; }
+        .section-heading { margin:1.5rem 0 .75rem; font-size:1.3rem; }
+        .section-heading small { font-size:.8rem; color:var(--muted-text-color); font-weight:500; }
+        .category-header { width:100%; border:0; color:var(--text-color); font-family:inherit; text-align:left; }
+        .category-title, .grid-channel-info, .channel-name { min-width:0; overflow-wrap:anywhere; }
+        .grid-channel-info, .grid-channel { min-width:0; }
+        .grid-view { grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr)); }
+        .link-group { flex-shrink:0; }
+        .more-btn { width:100%; margin-top:.25rem; }
+        .status-dot.unknown { background:var(--muted-text-color); }
+        .load-warning { margin-bottom:1rem; border:1px solid var(--border-color); border-radius:12px; padding:.85rem 1rem; color:var(--muted-text-color); background:var(--header-bg); }
+        .load-warning button { margin-left:.5rem; }
+        .vod-panel { padding:3rem 2rem; }
+        .footer { border-top:1px solid var(--border-color); margin-top:2rem; padding-top:1rem; display:flex; justify-content:space-between; gap:.75rem; color:var(--muted-text-color); font-size:.83rem; flex-wrap:wrap; }
+        .footer a { color:var(--accent-color); }
+        :focus-visible { outline:2px solid var(--accent-color); outline-offset:3px; }
+        @media(max-width:600px) {
+            .container { padding:1rem; }
+            header { padding:1.75rem 1.2rem; }
+            .service-tab { padding:.85rem .65rem; font-size:.92rem; }
+            .service-tab small { font-size:.72rem; }
+            .stat-item { flex:1; min-width:0; padding:.75rem .5rem; }
+            .stat-number { font-size:1.3rem; }
+            .stat-label { font-size:.65rem; letter-spacing:0; }
+            .project-info { padding:1.2rem; }
+            .controls-bar { position:static; }
+            .search-container { min-width:0; }
+            .channel-table, .channel-table tbody { display:block; width:100%; }
+            .channel-table thead { display:none; }
+            .channel-table tr { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:0 .5rem; padding:.7rem; border-top:1px solid var(--border-color); }
+            .channel-table th,.channel-table td { border:0; padding:.25rem 0; display:block; }
+            .channel-table td:first-child { grid-column:1 / -1; }
+            .channel-table td:nth-child(n+3) { display:block; }
+            .channel-name { gap:.5rem; }
+            .channel-table .play-btn { padding:0 .45rem; }
+            .report-btn { padding:0 .35rem; font-size:.7rem; white-space:normal; }
+            .channel-logo { width:32px; flex-shrink:0; }
+            .no-results { padding:2rem 1rem; }
+        }
+        @media(prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
         .fallback-ui { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; padding: 2rem; }
         .fallback-card { background: var(--header-bg); border: 1px solid var(--border-color); padding: 2.5rem; border-radius: 20px; max-width: 500px; box-shadow: var(--card-shadow); }
     </style>
@@ -468,43 +525,54 @@
             return debouncedValue;
         };
 
+        const PLAYLISTS = {
+            iptv: [{ path: 'aria.m3u', stable: true }, { path: 'aria+.m3u', stable: false }],
+            fast: [{ path: 'playlists/fast.m3u', stable: null }]
+        };
+        const ISSUES = 'https://github.com/aria-tv/aria/issues';
+        const cleanUrl = (value) => {
+            try {
+                const url = new URL(value);
+                return ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password ? value : null;
+            } catch { return null; }
+        };
         const parseM3U = (m3uContent, isStable) => {
-            const lines = m3uContent.split('\n');
-            const channels = {};
-            const regex = /group-title="([^"]+)"/;
-            
-            for (let i = 0; i < lines.length; i++) {
-                const line = lines[i];
-                if (line.startsWith('#EXTINF:-1')) {
-                    try {
-                        const nextLine = lines[i + 1];
-                        if (!nextLine || nextLine.startsWith('#')) continue;
-                        
-                        const countryMatch = line.match(regex);
-                        if (!countryMatch) continue;
-                        
-                        const country = countryMatch[1].trim();
-                        const channelName = line.split(',').pop().trim();
-                        const streamUrl = nextLine.trim();
-                        const logoMatch = line.match(/tvg-logo="([^"]+)"/);
-                        const statusMatch = line.match(/tvg-status="([^"]+)"/);
-                        const status = statusMatch ? statusMatch[1] : (isStable ? 'stable' : 'unstable');
-                        
-                        if (!channels[country]) channels[country] = {};
-                        if (!channels[country][channelName]) { 
-                             channels[country][channelName] = {
-                                  name: channelName,
-                                  stable: isStable,
-                                  status: status,
-                                  url: streamUrl,
-                                  country: country,
-                                  logo: logoMatch ? logoMatch[1] : null
-                             };
-                        }
-                    } catch (e) { console.error("Parse error:", e); }
+            if (!/^\s*#EXTM3U(?:\s|$)/.test(m3uContent)) throw new Error('Invalid playlist format');
+            const channels = Object.create(null);
+            let pending = null;
+            for (const raw of m3uContent.split(/\r?\n/)) {
+                const line = raw.trim();
+                if (line.startsWith('#EXTINF:')) { pending = line; continue; }
+                if (!line || line.startsWith('#') || !pending) continue;
+                const meta = pending;
+                pending = null;
+                const streamUrl = cleanUrl(line);
+                if (!streamUrl) continue;
+                const attr = (key) => meta.match(new RegExp('(?:^|\\s)' + key + '="([^"]*)"','i'))?.[1]?.trim();
+                let quoted = false, comma = -1;
+                for (let i=0; i<meta.length; i++) {
+                    if (meta[i] === '"') quoted = !quoted;
+                    if (!quoted && meta[i] === ',') { comma = i; break; }
                 }
+                const name = (comma >= 0 ? meta.slice(comma + 1).trim() : '') || attr('tvg-name') || 'Unnamed channel';
+                const country = attr('group-title') || (isStable === null ? 'Other FAST channels' : 'Other regions');
+                const status = attr('tvg-status') || (isStable === null ? 'unknown' : isStable ? 'stable' : 'unstable');
+                if (!channels[country]) channels[country] = Object.create(null);
+                if (!channels[country][name]) channels[country][name] = {
+                    name, country, url: streamUrl, stable: isStable, status, logo: cleanUrl(attr('tvg-logo')), service: isStable === null ? 'FAST' : 'IPTV'
+                };
             }
             return channels;
+        };
+        const statusInfo = (ch, grid = false) => ch.status === 'not-working'
+            ? ['not-working', 'Not Working']
+            : ch.stable === null ? ['unknown', 'Not checked']
+            : ch.stable ? ['stable', grid ? 'Stable' : 'Official Stream']
+            : ['unstable', grid ? 'Unstable' : 'Community Stream'];
+        const loadPlaylist = async ({path, stable}, signal) => {
+            const response = await fetch(path, {signal, cache: 'no-cache'});
+            if (!response.ok) throw new Error('Playlist unavailable');
+            return parseM3U(await response.text(), stable);
         };
 
         const ChannelLogo = ({ channel, className = "channel-logo" }) => {
@@ -519,18 +587,21 @@
         const Category = ({ country, channels, forceOpen, viewMode }) => {
             const [isOpen, setIsOpen] = useState(false);
             const [copiedUrl, setCopiedUrl] = useState(null);
+            const [showAll, setShowAll] = useState(false);
             
             useEffect(() => setIsOpen(forceOpen), [forceOpen]);
 
-            const handleCopy = (url) => {
-                navigator.clipboard.writeText(url);
-                setCopiedUrl(url);
-                setTimeout(() => setCopiedUrl(null), 2000);
+            const handleCopy = async (url) => {
+                try {
+                    await navigator.clipboard.writeText(url);
+                    setCopiedUrl(url);
+                    setTimeout(() => setCopiedUrl(null), 2000);
+                } catch { window.prompt('Copy this stream URL:', url); }
             };
 
             const reportUrl = (channel) => {
-                const body = `**Channel:** ${channel.name}\n**URL:** \`${channel.url}\`\n**Problem:** `;
-                return `https://github.com/theariatv/theariatv.github.io/issues/new?title=${encodeURIComponent(`Broken Stream: ${channel.name}`)}&body=${encodeURIComponent(body)}`;
+                const body = `**Channel:** ${channel.name}\n**Service:** ${channel.service}\n**Problem:** `;
+                return `https://github.com/aria-tv/aria/issues/new?title=${encodeURIComponent(`Broken Stream: ${channel.name}`)}&body=${encodeURIComponent(body)}`;
             };
 
             if (viewMode === 'grid') {
@@ -541,15 +612,15 @@
                             <span className="channel-count">{channels.length}</span>
                         </h3>
                         <div className="grid-channels">
-                            {channels.slice(0, 6).map(ch => (
+                            {(showAll ? channels : channels.slice(0, 6)).map(ch => (
                                 <div key={ch.name} className="grid-channel">
                                     <div className="grid-channel-info">
                                         <ChannelLogo channel={ch} className="grid-channel-logo" />
                                         <div style={{display:'flex', flexDirection:'column'}}>
                                             <span style={{lineHeight: 1.2}}>{ch.name}</span>
                                             <span style={{fontSize: '0.7rem', color: 'var(--muted-text-color)', display:'flex', alignItems:'center', gap:'4px'}}>
-                                                <div className={`status-dot ${ch.status === 'not-working' ? 'not-working' : (ch.stable ? 'stable' : 'unstable')}`}></div>
-                                                {ch.status === 'not-working' ? 'Not Working' : (ch.stable ? 'Stable' : 'Unstable')}
+                                                <div className={`status-dot ${statusInfo(ch)[0]}`}></div>
+                                                {statusInfo(ch, true)[1]}
                                             </span>
                                         </div>
                                     </div>
@@ -557,16 +628,14 @@
                                         <button className={`icon-btn ${copiedUrl === ch.url ? 'success' : ''}`} onClick={() => handleCopy(ch.url)} title="Copy URL">
                                             {copiedUrl === ch.url ? <Icons.Check /> : <Icons.Copy />}
                                         </button>
-                                        <a href={ch.url} target="_blank" className="icon-btn play-btn" style={{padding:0, width:'36px'}}>
+                                        <a aria-label={`Open ${ch.name} stream`} href={ch.url} target="_blank" rel="noopener noreferrer" className="icon-btn play-btn" style={{padding:0, width:'36px'}}>
                                             <Icons.Play />
                                         </a>
                                     </div>
                                 </div>
                             ))}
                             {channels.length > 6 && (
-                                <div style={{textAlign: 'center', color: 'var(--muted-text-color)', fontSize: '0.85rem', padding:'0.5rem'}}>
-                                    +{channels.length - 6} more channels
-                                </div>
+                                <button className="action-button more-btn" onClick={() => setShowAll(!showAll)}>{showAll ? 'Show fewer' : `Show all ${channels.length} channels`}</button>
                             )}
                         </div>
                     </div>
@@ -575,13 +644,13 @@
 
             return (
                 <div className="category-folder">
-                    <div className="category-header" onClick={() => setIsOpen(!isOpen)}>
+                    <button type="button" className="category-header" aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
                         <div className="category-title">
                             <span>{country}</span>
                             <span className="channel-count">{channels.length}</span>
                         </div>
                         <Icons.ChevronDown className={`expand-icon ${isOpen ? 'expanded' : ''}`} />
-                    </div>
+                    </button>
                     
                     {isOpen && (
                         <table className="channel-table">
@@ -595,16 +664,16 @@
                                                 <div>
                                                     <div style={{fontWeight: '600', color:'var(--text-color)'}}>{ch.name}</div>
                                                     <div className="status-badge" style={{marginTop:'4px'}}>
-                                                        <div className={`status-dot ${ch.status === 'not-working' ? 'not-working' : (ch.stable ? 'stable' : 'unstable')}`}></div>
-                                                        {ch.status === 'not-working' ? 'Not Working' : (ch.stable ? 'Official Stream' : 'Community Stream')}
-                                                        {(!ch.stable || ch.status === 'not-working') && <Icons.Warning />}
+                                                        <div className={`status-dot ${statusInfo(ch)[0]}`}></div>
+                                                        {statusInfo(ch)[1]}
+                                                        {(ch.stable === false || ch.status === 'not-working') && <Icons.Warning />}
                                                     </div>
                                                 </div>
                                             </div>
                                         </td>
                                         <td>
                                             <div className="link-group">
-                                                <a href={ch.url} target="_blank" className="play-btn">
+                                                <a href={ch.url} target="_blank" rel="noopener noreferrer" className="play-btn">
                                                     <Icons.Play /> Play
                                                 </a>
                                                 <button className={`icon-btn ${copiedUrl === ch.url ? 'success' : ''}`} onClick={() => handleCopy(ch.url)} title="Copy M3U8 URL">
@@ -613,7 +682,7 @@
                                             </div>
                                         </td>
                                         <td>
-                                            <a href={reportUrl(ch)} target="_blank" className="report-btn">Report Broken</a>
+                                            <a href={reportUrl(ch)} target="_blank" rel="noopener noreferrer" className="report-btn">Report Broken</a>
                                         </td>
                                     </tr>
                                 ))}
@@ -624,137 +693,132 @@
             );
         };
 
+        const getService = () => ['iptv','fast','vod'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
         const App = () => {
+            const [service, setService] = useState(getService);
             const [allData, setAllData] = useState([]);
-            const [filtered, setFiltered] = useState([]);
             const [search, setSearch] = useState('');
-            const debouncedSearch = useDebounce(search, 300);
+            const debouncedSearch = useDebounce(search, 250);
             const [loading, setLoading] = useState(true);
+            const [failed, setFailed] = useState([]);
+            const [retry, setRetry] = useState(0);
             const [view, setView] = useState('list');
-            const [expandAll, setExpandAll] = useState(false);
-
-            const stats = useMemo(() => {
-                return {
-                    total: allData.reduce((s, c) => s + c.channels.length, 0),
-                    stable: allData.reduce((s, c) => s + c.channels.filter(ch => ch.stable).length, 0),
-                    countries: allData.length
-                };
-            }, [allData]);
-
+            const [expand, setExpand] = useState({open:false, tick:0});
+            const isFast = service === 'fast';
+            const vod = service === 'vod';
             useEffect(() => {
-                Promise.all([fetch('aria.m3u').then(r=>r.text()).catch(()=>''), fetch('aria+.m3u').then(r=>r.text()).catch(()=>'')])
-                    .then(([stable, unstable]) => {
-                        const parsed1 = parseM3U(stable, true);
-                        const parsed2 = parseM3U(unstable, false);
-                        const merged = { ...parsed1 };
-                        
-                        for (const c in parsed2) {
-                            if (!merged[c]) merged[c] = {};
-                            for (const ch in parsed2[c]) {
-                                if (!merged[c][ch]) merged[c][ch] = parsed2[c][ch];
-                            }
-                        }
-                        
-                        const formatted = Object.keys(merged).sort().map(c => ({
-                            country: c,
-                            channels: Object.values(merged[c]).sort((a, b) => a.name.localeCompare(b.name))
-                        }));
-                        
-                        setAllData(formatted);
-                        setFiltered(formatted);
-                        setLoading(false);
-                    });
+                const update = () => setService(getService());
+                window.addEventListener('hashchange', update);
+                return () => window.removeEventListener('hashchange', update);
             }, []);
-
+            const navigate = (next) => {
+                if (next === service) return;
+                setService(next);
+                location.hash = next;
+            };
             useEffect(() => {
-                if (!debouncedSearch) return setFiltered(allData);
-                const q = debouncedSearch.toLowerCase();
-                setFiltered(allData.map(c => ({
-                    ...c, channels: c.channels.filter(ch => ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q))
-                })).filter(c => c.channels.length > 0));
-            }, [debouncedSearch, allData]);
-
+                const controller = new AbortController();
+                setSearch('');
+                setAllData([]);
+                setFailed([]);
+                setExpand({open:false,tick:0});
+                setLoading(!vod);
+                if (vod) return () => controller.abort();
+                const sources = PLAYLISTS[service];
+                Promise.allSettled(sources.map(source => loadPlaylist(source, controller.signal))).then(results => {
+                    if (controller.signal.aborted) return;
+                    const merged = Object.create(null);
+                    results.forEach(result => {
+                        if (result.status !== 'fulfilled') return;
+                        Object.entries(result.value).forEach(([group, entries]) => {
+                            if (!merged[group]) merged[group] = Object.create(null);
+                            Object.entries(entries).forEach(([name, channel]) => {
+                                if (!merged[group][name]) merged[group][name] = channel;
+                            });
+                        });
+                    });
+                    setAllData(Object.keys(merged).sort().map(country => ({
+                        country, channels: Object.values(merged[country]).sort((a,b) => a.name.localeCompare(b.name))
+                    })));
+                    setFailed(sources.filter((_,i) => results[i].status === 'rejected').map(source => source.path));
+                    setLoading(false);
+                });
+                return () => controller.abort();
+            }, [service,retry]);
+            const stats = useMemo(() => ({
+                total: allData.reduce((s,c) => s + c.channels.length,0),
+                stable: allData.reduce((s,c) => s + c.channels.filter(ch => ch.stable === true && ch.status !== 'not-working').length,0),
+                groups: allData.length
+            }),[allData]);
+            const filtered = useMemo(() => {
+                const q = debouncedSearch.trim().toLowerCase();
+                return allData.map(c => ({...c, channels:c.channels.filter(ch => ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q))})).filter(c => c.channels.length);
+            },[allData,debouncedSearch]);
+            const serviceNames = {iptv:'IPTV',fast:'FAST',vod:'VOD'};
             return (
                 <div className="container">
+                    <nav className="site-nav" aria-label="Main navigation">
+                        <a className="brand" href="#iptv" aria-label="ARIA home">aria</a>
+                        <div className="nav-links">
+                            <a href="https://github.com/aria-tv/aria" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href={ISSUES} target="_blank" rel="noopener noreferrer">Support &amp; issues</a>
+                        </div>
+                    </nav>
                     <header>
-                        <h1>Aria</h1>
-                        <p>A curated, high-quality collection of IPTV channels from around the world.</p>
-                        <div className="stats-bar">
-                            <div className="stat-item">
-                                <div className="stat-number">{stats.total || '-'}</div>
-                                <div className="stat-label">Total Channels</div>
-                            </div>
-                            <div className="stat-item">
-                                <div className="stat-number">{stats.stable || '-'}</div>
-                                <div className="stat-label">Stable Streams</div>
-                            </div>
-                            <div className="stat-item">
-                                <div className="stat-number">{stats.countries || '-'}</div>
-                                <div className="stat-label">Regions</div>
-                            </div>
-                        </div>
+                        <h1>ARIA {serviceNames[service]}</h1>
+                        <p>{vod ? 'On-demand entertainment is coming soon.' : isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
+                        {!vod && <div className="stats-bar" aria-live="polite">
+                            <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.total}</div><div className="stat-label">Channels</div></div>
+                            {!isFast && <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.stable}</div><div className="stat-label">Stable streams</div></div>}
+                            <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.groups}</div><div className="stat-label">{isFast ? 'Groups' : 'Regions'}</div></div>
+                        </div>}
                     </header>
-
+                    <div className="service-nav" role="group" aria-label="ARIA services">
+                        {[['iptv','IPTV','Live television'],['fast','FAST','Free streaming'],['vod','VOD','Coming soon']].map(([id,name,desc]) => (
+                            <button key={id} className="service-tab" aria-pressed={service === id} onClick={() => navigate(id)}>{name}<small>{desc}</small></button>
+                        ))}
+                    </div>
                     <main>
-                        <div className="project-info">
-                            <h2>About The Project</h2>
-                            <p style={{color: 'var(--muted-text-color)', fontSize: '1.05rem'}}>
-                                Aria provides a curated collection of IPTV channels organized by country. Unlike our predecessor Mystique, this git strictly focuses on official streams, tvheadends, and astra control panels for higher reliability.
-                            </p>
-                            
-                            <div className="playlist-links">
-                                <a href="./aria.m3u" download className="playlist-link">
-                                    <strong><Icons.Download /> aria.m3u</strong>
-                                    <small>Official & Stable Streams Only</small>
-                                </a>
-                                <a href="./aria+.m3u" download className="playlist-link">
-                                    <strong><Icons.Download /> aria+.m3u</strong>
-                                    <small>Includes Community/Unstable Streams</small>
-                                </a>
-                            </div>
-
-                            <p style={{fontSize: '0.9rem', color: 'var(--muted-text-color)', marginTop: '2rem'}}>
-                                Found a broken stream? Request an update in our <a href="https://github.com/theariatv/theariatv.github.io/issues" target="_blank" className="text-link">GitHub Issues</a>.
-                            </p>
-                        </div>
-                        
-                        <div className="controls-bar">
-                            <div className="search-container">
-                                <span className="search-icon"><Icons.Search /></span>
-                                <input
-                                    id="search-input"
-                                    type="search"
-                                    placeholder="Search channels or regions..."
-                                    value={search}
-                                    onChange={e => setSearch(e.target.value)}
-                                />
-                            </div>
-                            <div className="view-toggle">
-                                <button className={`view-button ${view === 'list' ? 'active' : ''}`} onClick={() => setView('list')}>List</button>
-                                <button className={`view-button ${view === 'grid' ? 'active' : ''}`} onClick={() => setView('grid')}>Grid</button>
-                            </div>
-                            {view === 'list' && (
-                                <div style={{display:'flex', gap:'0.5rem'}}>
-                                    <button className="action-button" onClick={() => setExpandAll(true)}>Expand All</button>
-                                    <button className="action-button" onClick={() => setExpandAll(false)}>Collapse</button>
+                        {vod ? (
+                            <section className="project-info vod-panel">
+                                <h2>On Demand is coming soon</h2>
+                                <p>Our VOD collection isn't available yet. In the meantime, browse the IPTV and FAST collections.</p>
+                                <button className="action-button" onClick={() => navigate('fast')}>Explore FAST</button>
+                            </section>
+                        ) : <>
+                            <section className="project-info">
+                                <h2>{isFast ? 'FAST playlist' : 'IPTV playlists'}</h2>
+                                <p>{isFast ? 'The FAST playlist is synchronized from M3U4U through GitHub Actions. Stream availability may vary.' : 'Download a playlist for your compatible IPTV player, or browse the channels below.'}</p>
+                                <div className="playlist-links">
+                                    {isFast ? <a href="./playlists/fast.m3u" download className="playlist-link"><strong><Icons.Download /> fast.m3u</strong><small>ARIA FAST collection</small></a> : <>
+                                        <a href="./aria.m3u" download className="playlist-link"><strong><Icons.Download /> aria.m3u</strong><small>Official &amp; stable streams</small></a>
+                                        <a href="./aria+.m3u" download className="playlist-link"><strong><Icons.Download /> aria+.m3u</strong><small>Community / unstable streams</small></a>
+                                    </>}
                                 </div>
-                            )}
-                        </div>
-                        
-                        {loading ? <div className="spinner"></div> : 
-                         filtered.length === 0 ? (
-                            <div className="no-results">
-                                <h3>No channels found</h3>
-                                <p>We couldn't find any streams matching "{search}".</p>
+                                <p style={{fontSize:'.9rem',color:'var(--muted-text-color)'}}>Found a broken stream? <a href={ISSUES} target="_blank" rel="noopener noreferrer" className="text-link">Report it on GitHub.</a></p>
+                            </section>
+                            <h2 className="section-heading">Browse {isFast ? 'FAST' : 'IPTV'} channels</h2>
+                            <div className="controls-bar">
+                                <div className="search-container"><span className="search-icon"><Icons.Search /></span>
+                                    <input id="search-input" aria-label="Search channels" type="search" placeholder={isFast ? 'Search channels or groups...' : 'Search channels or regions...'} value={search} onChange={e=>setSearch(e.target.value)} />
+                                </div>
+                                <div className="view-toggle">
+                                    {['list','grid'].map(mode => <button key={mode} aria-pressed={view===mode} className={`view-button ${view===mode?'active':''}`} onClick={()=>setView(mode)}>{mode==='list'?'List':'Grid'}</button>)}
+                                </div>
+                                {view==='list' && <div style={{display:'flex',gap:'.5rem'}}>
+                                    <button className="action-button" onClick={()=>setExpand(x=>({open:true,tick:x.tick+1}))}>Expand All</button>
+                                    <button className="action-button" onClick={()=>setExpand(x=>({open:false,tick:x.tick+1}))}>Collapse</button>
+                                </div>}
                             </div>
-                        ) : (
-                            <div className={view === 'grid' ? 'grid-view' : ''}>
-                                {filtered.map(c => (
-                                    <Category key={c.country} country={c.country} channels={c.channels} forceOpen={debouncedSearch.length > 0 || expandAll} viewMode={view} />
-                                ))}
-                            </div>
-                        )}
+                            {failed.length>0 && <div className="load-warning" role="status">Could not load {failed.join(', ')}. <button className="action-button" onClick={()=>setRetry(n=>n+1)}>Retry</button></div>}
+                            {loading ? <div role="status" aria-label="Loading channels" className="spinner"></div> : filtered.length===0 ? (
+                                <div className="no-results"><h3>{failed.length && !allData.length ? 'Playlist unavailable' : 'No channels found'}</h3><p>{search ? 'Try a different search.' : 'No channels are listed right now.'}</p></div>
+                            ) : <div className={view==='grid'?'grid-view':''}>
+                                {filtered.map(c => <Category key={service+'-'+c.country+'-'+expand.tick} country={c.country} channels={c.channels} forceOpen={debouncedSearch.trim().length>0 || expand.open} viewMode={view} />)}
+                            </div>}
+                        </>}
                     </main>
+                    <footer className="footer"><span>ARIA · IPTV / FAST / VOD</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
                 </div>
             );
         };
