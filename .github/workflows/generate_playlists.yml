@@ -2,45 +2,63 @@ name: Generate M3U Playlists
 
 on:
   push:
-    branches:
-      - main
-      - master
-    paths:
-      - 'channels/**'
-      - 'generator.py'
-      - '.github/workflows/**'
-  pull_request:
-    branches:
-      - main
-      - master
+    branches: [main, master]
     paths:
       - 'channels/**'
       - 'channels.py'
+      - '.github/workflows/generate_playlists.yml'
+      - 'tools/validate_playlist.py'
+      - 'tools/push_playlist.sh'
+  pull_request:
+    branches: [main, master]
+    paths:
+      - 'channels/**'
+      - 'channels.py'
+      - '.github/workflows/generate_playlists.yml'
+      - 'tools/validate_playlist.py'
+      - 'tools/push_playlist.sh'
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  generate-playlists:
+  validate-pr:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    
-    # Required permissions to allow GitHub Actions to push changes back to the repository
-    permissions:
-      contents: write
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Generate and validate without publishing
+        run: |
+          python channels.py
+          python tools/validate_playlist.py aria.m3u aria+.m3u
 
-      - name: Run playlist generator
-        run: python channels.py
-
-      - name: Commit and push generated M3U files (Push events only)
-        if: github.event_name == 'push'
-        uses: stefanzweifel/git-auto-commit-action@v5
+  generate-playlists:
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
         with:
-          commit_message: "chore: auto-update m3u playlists [skip ci]"
-          file_pattern: 'aria.m3u aria+.m3u stable/ aria+/' 
-          branch: ${{ github.head_ref || github.ref_name }}
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run and validate playlist generator
+        run: |
+          python channels.py
+          python tools/validate_playlist.py aria.m3u aria+.m3u
+      - name: Commit and push generated M3U files
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          git add -A -- aria.m3u aria+.m3u stable/ aria+/
+          bash tools/push_playlist.sh "$TARGET_BRANCH" "chore: auto-update m3u playlists [skip ci]" \
+            channels/ channels.py aria.m3u aria+.m3u stable/ aria+/ .github/workflows/generate_playlists.yml tools/validate_playlist.py tools/push_playlist.sh

@@ -21,30 +21,28 @@ jobs:
   update-channels:
     runs-on: ubuntu-latest
     # DŮLEŽITÉ: Ochrana proti nekonečné smyčce
-    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    if: github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[skip ci]')
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      - name: Validate source playlists
+        run: python tools/validate_playlist.py aria.m3u aria+.m3u
+
       - name: Run the conversion script
         run: python updater.py
 
-      - name: Commit and Push generated Markdown files
+      - name: Commit and push generated Markdown
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          
-          # The -A parameter ensures new files are added, existing ones are updated,
-          # and any deleted states are correctly removed from the channels folder.
-          git add -A channels/
-          
-          # If there are no changes, git commit will fail. 
-          # Přidal jsem [skip ci] do zprávy, aby to nespouštělo další zbytečné akce!
-          git commit -m "chore: auto-update markdowns from m3u [skip ci]" || echo "No changes to commit"
-          git push
+          git add -A -- channels/
+          bash tools/push_playlist.sh main "chore: auto-update markdowns from m3u [skip ci]" \
+            aria.m3u aria+.m3u channels/ updater.py .github/workflows/update_playlist.yml tools/validate_playlist.py tools/push_playlist.sh
