@@ -1264,7 +1264,7 @@ http://185.236.230.212:9981/play/a0b9
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_Nova_Lady_2021.png/1200px-Logo_Nova_Lady_2021.png" group-title="Czechia 🇨🇿" tvg-status="not-working",NOVA LADY
 http://185.236.230.212:9981/play/a0bl
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png" group-title="Czechia 🇨🇿" tvg-status="not-working",NOVA Krimi
-http:\\90.178.86.156:9981\stream\channelid\931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass
+http://90.178.86.156:9981\stream\channelid\931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/DisneyChannel.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",Disney Channel
 http://212.10.107.47:9981/stream/channelid/875419046?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/DR1.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",DR 1
@@ -1364,7 +1364,7 @@ https://live-fi.tvkaista.net/tlc/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/star-channel-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Star Channel
 https://live-fi.tvkaista.net/star-channel/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv-ava-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",MTV Ava
-(https://live-fi.tvkaista.net/ava/live.m3u8?hd=true
+https://live-fi.tvkaista.net/ava/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/hero-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/frii-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Frii
@@ -3680,7 +3680,7 @@ http://185.99.136.50:9981/stream/channelid/944647027?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/UK/PBSAmerica.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",PBS America
 https://biptv.s.gy/pbsamericauk
 #EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="unstable",Sky News
-[https://aria.5x0.org/channeldead.mp4
+https://aria.5x0.org/channeldead.mp4
 #EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/BBCNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",BBC News
 http://86.180.115.121:1990/stream/channelid/396948315?profile=pass
 #EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/GBNews.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",GB News
@@ -3700,7 +3700,7 @@ http://86.180.115.121:1990/stream/channelid/549388043?profile=pass
 #EXTINF:-1 tvg-id="Channel.5.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/Channel5%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",Channel 5 +1
 http://86.180.115.121:1990/stream/channelid/986844643?profile=pass
 #EXTINF:-1 tvg-id="U&Davejavu.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&DaveJaVu
-http:\\82.68.56.43:9981\stream\channelid\1021226135?profile=pass
+http://82.68.56.43:9981\stream\channelid\1021226135?profile=pass
 #EXTINF:-1 tvg-id="U.and.Eden.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/U%26Eden.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",U&Eden
 https://biptv.s.gy/uandedenuk
 #EXTINF:-1 tvg-id="E4.+1.uk" tvg-logo="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png" group-title="United Kingdom 🇬🇧" tvg-status="not-working",E4 +1
