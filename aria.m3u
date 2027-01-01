@@ -481,7 +481,7 @@ http://103.86.132.58:9981/stream/channelid/1933780354?ticket=1198B81D92E3FA069F3
 http://103.86.132.58:9981/stream/channelid/662570916?ticket=A86410C7BBA9A5FB23CA469DDA7C103F43A06D96&profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/A-Plus_TV_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Pakistan" tvg-status="stable",A-Plus TV
 http://103.86.132.58:9981/stream/channelid/1804265102?ticket=80F2D96562CB6AB9B3529389786AFFB6A5732F41&profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0d/TVI_Fic%C3%A7%C3%A3o_%282017%29.png" group-title="Portugal 🇵🇹" tvg-status="stable",TVI Ficção
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.woo.pt/content/dam/woo/assets/images/tv/entretenimento_canal%20base_v+%20tvi.jpg" group-title="Portugal 🇵🇹" tvg-status="stable",V+ TVI
 https://video-auth2.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/TVI_Reality_%282017%29.png" group-title="Portugal 🇵🇹" tvg-status="stable",TVI Reality
 https://video-auth4.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8
