@@ -446,6 +446,12 @@
         .service-tab:hover { border-color:var(--accent-color); }
         .project-info { padding:1.75rem; margin-bottom:1.5rem; }
         .playlist-links { grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1rem; margin:1.25rem 0; }
+        .freshness { background:var(--bg-color); border:1px solid var(--border-color); border-radius:12px; padding:1rem; margin:1rem 0; }
+        .freshness h3 { font-size:.9rem; margin:0 0 .65rem; }
+        .freshness-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.8rem 1.2rem; margin:0; }
+        .freshness-grid dt { font-size:.78rem; font-weight:600; color:var(--muted-text-color); }
+        .freshness-grid dd { margin:.2rem 0 0; font-size:.87rem; font-weight:600; overflow-wrap:anywhere; }
+        .freshness small { display:block; color:var(--muted-text-color); margin-top:.8rem; font-size:.78rem; }
         .section-heading { margin:1.5rem 0 .75rem; font-size:1.3rem; }
         .section-heading small { font-size:.8rem; color:var(--muted-text-color); font-weight:500; }
         .category-header { width:100%; border:0; color:var(--text-color); font-family:inherit; text-align:left; }
@@ -692,6 +698,71 @@
             );
         };
 
+        // Public GitHub metadata only; no tokens or stream URLs are sent to the API.
+        const GITHUB_API = 'https://api.github.com/repos/aria-tv/aria';
+        const REPO = 'https://github.com/aria-tv/aria';
+        const freshnessCache = new Map();
+        const metadataRequest = async (path) => {
+            const saved = freshnessCache.get(path);
+            if (saved && Date.now() - saved.at < 5 * 60 * 1000) return saved.promise;
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), 8000);
+            const promise = fetch(GITHUB_API + path, {signal:controller.signal, headers:{Accept:'application/vnd.github+json'}})
+                .then(r => {
+                    if (!r.ok) throw new Error('Metadata unavailable');
+                    return r.json();
+                })
+                .catch(() => null)
+                .finally(() => clearTimeout(timer));
+            freshnessCache.set(path,{at:Date.now(),promise});
+            return promise;
+        };
+        const validDate = value => typeof value === 'string' && Number.isFinite(Date.parse(value)) ? value : null;
+        const commitDate = async (path) => {
+            const data = await metadataRequest('/commits?sha=main&path='+encodeURIComponent(path)+'&per_page=1');
+            return validDate(data?.[0]?.commit?.committer?.date);
+        };
+        const workflowDate = async (file) => {
+            const data = await metadataRequest('/actions/workflows/'+file+'/runs?branch=main&status=success&per_page=1');
+            const run = data?.workflow_runs?.[0];
+            return run?.conclusion === 'success' ? validDate(run.updated_at) : null;
+        };
+        const nextSlot = (now, hours) => {
+            const interval = hours * 60 * 60 * 1000;
+            return new Date((Math.floor(now/interval)+1)*interval).toISOString();
+        };
+        const displayDate = value => new Intl.DateTimeFormat(undefined,{
+            year:'numeric',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'
+        }).format(new Date(value));
+        const Freshness = ({service}) => {
+            const fast = service === 'fast';
+            const workflow = fast ? 'update-fast.yml' : 'check-streams.yml';
+            const sources = fast ? ['playlists/fast.m3u'] : ['aria.m3u','aria+.m3u'];
+            const [metadata,setMetadata] = useState(null);
+            const [now,setNow] = useState(Date.now);
+            useEffect(() => {
+                let active = true;
+                Promise.all([...sources.map(commitDate),workflowDate(workflow)]).then(values => {
+                    if (active) setMetadata(values);
+                });
+                const interval = setInterval(() => setNow(Date.now()),60000);
+                return () => {active=false;clearInterval(interval);};
+            },[]);
+            const stamp = value => metadata === null ? 'Checking…' : value ? <time dateTime={value}>{displayDate(value)}</time> : 'Unavailable';
+            return <section className="freshness" aria-label="Playlist update information" aria-live="polite">
+                <h3>Playlist updates</h3>
+                <dl className="freshness-grid">
+                    {sources.map((source,i)=><div key={source}>
+                        <dt>{source.split('/').pop()} · last source change</dt>
+                        <dd>{stamp(metadata?.[i])}</dd>
+                    </div>)}
+                    <div><dt>{fast ? 'Last successful FAST sync' : 'Last successful IPTV health check'}</dt><dd>{stamp(metadata?.[sources.length])}</dd></div>
+                    <div><dt>{fast ? 'Next scheduled FAST refresh' : 'Next scheduled IPTV health check'}</dt><dd><time dateTime={nextSlot(now,fast?6:24)}>{displayDate(nextSlot(now,fast?6:24))}</time></dd></div>
+                </dl>
+                <small>GitHub source history and successful workflow runs. Scheduled times are estimates in your local time zone; the website deployment may lag. <a className="text-link" href={REPO+'/actions/workflows/'+workflow} target="_blank" rel="noopener noreferrer">View workflow history</a>.</small>
+            </section>;
+        };
+
         const getService = () => ['iptv','fast'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
         const App = () => {
             const [service, setService] = useState(getService);
@@ -785,6 +856,7 @@
                                         <a href="./aria+.m3u" download className="playlist-link"><strong><Icons.Download /> aria+.m3u</strong><small>Community / unstable streams</small></a>
                                     </>}
                                 </div>
+                                <Freshness key={service} service={service} />
                                 <p style={{fontSize:'.9rem',color:'var(--muted-text-color)'}}>Found a broken stream? <a href={ISSUES} target="_blank" rel="noopener noreferrer" className="text-link">Report it on GitHub.</a></p>
                             </section>
                             <h2 className="section-heading">Browse {isFast ? 'FAST' : 'IPTV'} channels</h2>
