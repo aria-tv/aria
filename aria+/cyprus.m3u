@@ -1,15 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Logo_RIK_1_2017.svg/1200px-Logo_RIK_1_2017.svg.png" group-title="Cyprus 🇨🇾" tvg-status="not-working",RIK 1
-http://213.7.216.229:8888/udp/239.23.0.1:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Logo_RIK_2_2017.svg/2560px-Logo_RIK_2_2017.svg.png" group-title="Cyprus 🇨🇾" tvg-status="not-working",RIK 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Logo_RIK_1_2017.svg/1200px-Logo_RIK_1_2017.svg.png" group-title="Cyprus 🇨🇾" tvg-status="unstable",RIK 1
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=244175&extension=ts&play_token=1JUIOpBlXE
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Logo_RIK_2_2017.svg/2560px-Logo_RIK_2_2017.svg.png" group-title="Cyprus 🇨🇾" tvg-status="unstable",RIK 2
 http://213.7.216.229:8888/udp/239.23.0.2:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/9f/RIK_HD_%282023-.n.v.%29.png/revision/latest?cb=20250117013511" group-title="Cyprus 🇨🇾" tvg-status="not-working",RIK HD
-http://213.7.216.229:8888/udp/239.23.0.5:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-0KxuK-jH1Bv6kxXCx8lajLuCS8k9S0b6Ag&s" group-title="Cyprus 🇨🇾" tvg-status="not-working",ANT1
-http://213.7.216.229:8888/udp/239.23.6.1:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Omega_Transparent.png" group-title="Cyprus 🇨🇾" tvg-status="not-working",Omega
-http://213.7.216.229:8888/udp/239.23.6.2:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.diasmedia.com/sites/default/files/styles/scale-logo-inner/public/410x180_sigma_c.png?itok=EO24OIzT" group-title="Cyprus 🇨🇾" tvg-status="not-working",TV Sigma
-http://213.7.216.229:8888/udp/239.23.6.3:1234
-#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/eLkJ8Kw29bL6OiZlFPEWYRukNrhEDJL0oTi5t1Lg76Jj2N5S_nyC6mb1T1KjZLth-heWaChFDA=s900-c-k-c0x00ffffff-no-rj" group-title="Cyprus 🇨🇾" tvg-status="not-working",Vergina TV
-http://213.7.216.229:8888/udp/239.23.5.1:1234
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/9/9f/RIK_HD_%282023-.n.v.%29.png/revision/latest?cb=20250117013511" group-title="Cyprus 🇨🇾" tvg-status="unstable",RIK HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779491&extension=ts&play_token=X3xMzQTCme
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-0KxuK-jH1Bv6kxXCx8lajLuCS8k9S0b6Ag&s" group-title="Cyprus 🇨🇾" tvg-status="unstable",ANT1
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=244171&extension=ts&play_token=vVEN0i8MRI
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Omega_Transparent.png" group-title="Cyprus 🇨🇾" tvg-status="unstable",Omega
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779494&extension=ts&play_token=9yNt94t5kd
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.diasmedia.com/sites/default/files/styles/scale-logo-inner/public/410x180_sigma_c.png?itok=EO24OIzT" group-title="Cyprus 🇨🇾" tvg-status="unstable",TV Sigma
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779497&extension=ts&play_token=jlDEE2Ju9h
+#EXTINF:-1 tvg-id="" tvg-logo="https://yt3.googleusercontent.com/eLkJ8Kw29bL6OiZlFPEWYRukNrhEDJL0oTi5t1Lg76Jj2N5S_nyC6mb1T1KjZLth-heWaChFDA=s900-c-k-c0x00ffffff-no-rj" group-title="Cyprus 🇨🇾" tvg-status="unstable",Vergina TV
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779504&extension=ts&play_token=wIEQBHiIfg
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Alpha_Cyprus_Logo.jpg/250px-Alpha_Cyprus_Logo.jpg" group-title="Cyprus 🇨🇾" tvg-status="unstable",Alpha
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779498&extension=ts&play_token=Uf1f6CAnHc
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/44/Plus_Channel_02_-_Grey.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Cyprus 🇨🇾" tvg-status="unstable",Plus
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=779499&extension=ts&play_token=eLLwuLxI6q
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/44/Plus_Channel_02_-_Grey.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Cyprus 🇨🇾" tvg-status="unstable",Capital TV
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=244167&extension=ts&play_token=lYIgyUGWf7
