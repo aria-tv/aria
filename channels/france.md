@@ -13,7 +13,7 @@
 | 9 | Mangas | [>](http://45.90.106.7:9790/play/TbZ4097U5@F5L) | <img height="20" src="https://upload.wikimedia.org/wikipedia/fr/9/96/Logo-mangaschaine2022.png"/> | &nbsp; | not-working |
 | 10 | SYFY | [>](http://45.90.106.7:9790/play/BsXA5294N2@R1E) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/syfy-uk.png"/> | &nbsp; | not-working |
 | 11 | TF1 | [>](http://5.180.164.197:8080/TF1/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/tf1-fr.png"/> | TF1.fr | not-working |
-| 12 | France 2 | [>](http://5.180.164.197:8080/FRANCE2/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-2-fr.png"/> | France.2.fr | not-working |
+| 12 | France 2 | [>](https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-2-fr.png"/> | France.2.fr | stable |
 | 13 | France 3 | [>](http://5.180.164.197:8080/FRANCE3/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-3-fr.png"/> | France.3.fr | not-working |
 | 14 | France 4 | [>](http://5.180.164.197:8080/FRANCE4/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-4-fr.png"/> | France.4.fr | not-working |
 | 15 | France 5 | [>](http://5.180.164.197:8080/FRANCE5/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-5-fr.png"/> | France.5.fr | not-working |
