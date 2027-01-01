@@ -16,7 +16,7 @@
 | 12 | CBC News Network | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/42967.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CBCNewsNetwork.ca.png"/> | CBC.News.Network.ca | unstable |
 | 13 | CHCH (CHCH-DT) | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907406&extension=ts&play_token=Xs7KJWLbHg) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CHCH.ca.png"/> | CHCH.Hamilton.ON.ca | unstable |
 | 14 | NTV (CJON-DT) | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2666) | <img height="20" src="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"/> | &nbsp; | unstable |
-| 15 | CHEK (CHEK-DT) | [>](http://restream-live.realiptv.to:8080/live/ZpxV0yGw0V/U8oTAXxY9I/1423681.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CHEK.ca.png"/> | CHEK.Victoria.BC.ca | unstable |
+| 15 | CHEK (CHEK-DT) | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1278952.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CHEK.ca.png"/> | CHEK.Victoria.BC.ca | unstable |
 | 16 | CityTV East | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/30512.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CityTv.ca.png"/> | CITY.Toronto.ON.ca | unstable |
 | 17 | CMT | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2587) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CMT.ca.png"/> | CMT.Canada.ca | unstable |
 | 18 | Cottage Life | [>](http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29418.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/CottageLife.ca.png"/> | Cottage.Life.ca | unstable |
