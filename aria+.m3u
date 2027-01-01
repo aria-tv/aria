@@ -397,8 +397,8 @@ https://playontv.online/btvlive/index.m3u8
 https://playontv.online/riddhinetworklive/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/poland/belsat-pl.png" group-title="Belarus 🇧🇾" tvg-status="not-working",Belsat
 http://78.56.193.170:9981/stream/channelid/358696833?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vrt-1-be.png" group-title="Belgium 🇧🇪" tvg-status="not-working",VRT 1
-http://83.85.109.250:9981/stream/channelid/624552086?profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/belgium/vrt-1-be.png" group-title="Belgium 🇧🇪" tvg-status="unstable",VRT 1
+ http://93.92.17.139:9981/stream/channelid/352172948?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Belgium/VRTCANVAS.be.png" group-title="Belgium 🇧🇪" tvg-status="not-working",VRT Canvas
 http://83.85.109.250:9981/stream/channelid/1344431183?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Belgium/Ketnet.be.png" group-title="Belgium 🇧🇪" tvg-status="unstable",Ketnet
