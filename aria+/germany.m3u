@@ -93,9 +93,9 @@ http://191.96.100.245:1234/stream/joyn/kabeleinsdoku/master.m3u8
 http://191.96.100.245:1234/stream/joyn/kabeleinsclassicshd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/1200px-Tele_5_Logo_2021.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",TELE 5
 https://wer.hopslan.com/tele5X/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-neo-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",neo (coming January 2027)
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-neo-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",neo
 http://191.96.100.245:1234/stream/joyn/zdfneo/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-info-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",info (coming January 2027)
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/zdf-info-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",info
 http://191.96.100.245:1234/stream/amazontv/zdfinfohd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/250px-MDR_Logo_2017.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",MDR
 http://191.96.100.245:1234/stream/amazontv/mdrhd/master.m3u8
@@ -111,14 +111,10 @@ http://178.27.12.3:9981/stream/channelid/1001824370?profile=pass
 https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-dash/eurosportde.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Sport1_2023.svg" group-title="Germany 🇩🇪" tvg-status="not-working",Sport 1
 http://191.96.100.245:1234/stream/joyn/sport1hd/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/ARD-alpha_logo_2019-01-07.svg/2560px-ARD-alpha_logo_2019-01-07.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",ARD Alpha (leaves on December 31)
-http://191.96.100.245:1234/stream/amazontv/ardalphahd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/1200px-N-tv_logo-september2017.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",n-tv
 http://94.130.204.43:1234/stream/rtlplusgermany/ntv/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/WDR_Dachmarke.svg" group-title="Germany 🇩🇪" tvg-status="not-working",WDR
 http://191.96.100.245:1234/stream/amazontv/wdrhd/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/One_TV_Logo.svg/1280px-One_TV_Logo.svg.png" group-title="Germany 🇩🇪" tvg-status="not-working",One (leaves on December 31)
-http://191.96.100.245:1234/stream/amazontv/onehd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/HR_Logo.svg" group-title="Germany 🇩🇪" tvg-status="not-working",HR
 http://191.96.100.245:1234/stream/amazontv/hrhd/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/dmax-de.png" group-title="Germany 🇩🇪" tvg-status="not-working",DMAX
