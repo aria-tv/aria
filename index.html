@@ -528,6 +528,44 @@
             .channel-logo { width:32px; flex-shrink:0; }
             .no-results { padding:2rem 1rem; }
         }
+        .directory-controls { display:grid; grid-template-columns:minmax(0,1fr); gap:.75rem; align-items:stretch; }
+        .directory-topline,.directory-filters { display:flex; flex-wrap:wrap; gap:.65rem; align-items:center; }
+        .directory-topline .search-container { flex:1; min-width:180px; }
+        .directory-filters label { display:flex; flex:1; min-width:140px; flex-direction:column; gap:.2rem; color:var(--muted-text-color); font-size:.75rem; font-weight:600; }
+        .directory-filters select { width:100%; min-height:40px; max-width:100%; padding:.5rem .65rem; border:1px solid var(--border-color); border-radius:8px; background:var(--bg-color); color:var(--text-color); font:inherit; font-size:.85rem; }
+        .favorite-filter { min-height:44px; white-space:nowrap; background:var(--bg-color); }
+        .favorite-filter[aria-pressed="true"] { border-color:var(--accent-color); color:var(--accent-color); font-weight:700; }
+        .favorite-btn { font-size:1.2rem; line-height:1; font-family:inherit; flex-shrink:0; }
+        .favorite-btn[aria-pressed="true"] { color:var(--warning-color); background:var(--secondary-bg); border-color:var(--warning-color); }
+        .directory-summary { display:flex; align-items:center; justify-content:space-between; gap:.75rem; margin:0 0 1rem; color:var(--muted-text-color); font-size:.85rem; flex-wrap:wrap; }
+        .channel-logo { width:64px; height:44px; flex-shrink:0; padding:4px; }
+        .logo-fallback { width:64px; height:44px; flex-shrink:0; }
+        .directory-grid { display:flex; flex-direction:column; gap:1.6rem; }
+        .directory-grid .grid-category { padding:1.15rem; }
+        .directory-grid .grid-category h3 { margin-bottom:1rem; gap:.6rem; overflow-wrap:anywhere; }
+        .directory-grid .grid-channels { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr)); gap:.75rem; }
+        .directory-grid .grid-channel { display:flex; flex-direction:column; align-items:stretch; padding:.75rem; gap:.65rem; }
+        .channel-card-art { position:relative; display:flex; align-items:center; justify-content:center; height:90px; border-radius:9px; background:var(--header-bg); border:1px solid var(--border-color); overflow:hidden; }
+        .channel-card-art .favorite-btn { position:absolute; top:5px; right:5px; z-index:1; width:32px; height:32px; }
+        .directory-grid .grid-channel-logo { width:86%; height:78px; padding:8px 20px; object-fit:contain; background:transparent; }
+        .directory-grid .grid-logo-fallback { width:62px; height:50px; font-size:1.2rem; border-radius:8px; }
+        .channel-card-title { min-width:0; font-weight:600; line-height:1.35; overflow-wrap:anywhere; }
+        .channel-card-meta { display:flex; align-items:center; gap:.35rem; color:var(--muted-text-color); font-size:.75rem; }
+        .channel-card-actions { display:flex; gap:.45rem; flex-wrap:wrap; align-items:center; margin-top:auto; }
+        .channel-card-actions .play-btn { align-items:center; justify-content:center; flex:1; min-width:70px; padding:0 .5rem; }
+        .channel-card-actions .report-btn { width:100%; }
+        .directory-grid .more-btn { margin-top:.85rem; }
+        @media(max-width:600px) {
+            .directory-topline .search-container { flex-basis:100%; min-width:0; }
+            .directory-filters label { min-width:120px; }
+            .directory-grid .grid-category { padding:.75rem; }
+            .directory-grid .grid-channels { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem; }
+            .directory-grid .grid-channel { padding:.5rem; }
+            .channel-card-art { height:76px; }
+            .directory-grid .grid-channel-logo { height:66px; }
+            .channel-logo,.logo-fallback { width:48px; height:36px; }
+        }
+        @media(max-width:350px) { .directory-grid .grid-channels { grid-template-columns:1fr; } }
         @media(prefers-reduced-motion:reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
         .fallback-ui { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; padding: 2rem; }
         .fallback-card { background: var(--header-bg); border: 1px solid var(--border-color); padding: 2.5rem; border-radius: 20px; max-width: 500px; box-shadow: var(--card-shadow); }
@@ -625,13 +663,28 @@
                 const init = channel.name.split(' ').map(w => w[0]).join('').substring(0, 2);
                 return <div className={className.includes('grid') ? 'grid-logo-fallback' : 'logo-fallback'}>{init}</div>;
             }
-            return <img src={channel.logo} alt="" className={className} onError={() => setError(true)} />;
+            return <img src={channel.logo} alt="" loading="lazy" decoding="async" className={className} onError={() => setError(true)} />;
         };
 
-        const Category = ({ country, channels, forceOpen, viewMode }) => {
+        const FAVORITES_KEY = 'aria:favorites:v1';
+        const favoriteId = ch => JSON.stringify([ch.service,ch.country,ch.name]);
+        const readFavorites = () => {
+            try {
+                const value = JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]');
+                return new Set(Array.isArray(value) ? value.filter(v=>typeof v==='string') : []);
+            } catch { return new Set(); }
+        };
+        const FavoriteButton = ({channel,favorites,onToggle}) => {
+            const active = favorites.has(favoriteId(channel));
+            const label = active ? 'Remove '+channel.name+' from favorites' : 'Add '+channel.name+' to favorites';
+            return <button type="button" className="icon-btn favorite-btn" aria-label={label} title={label} aria-pressed={active} onClick={()=>onToggle(channel)}>{active?'★':'☆'}</button>;
+        };
+
+        const Category = ({ country, channels, forceOpen, viewMode, favorites, onToggle }) => {
             const [isOpen, setIsOpen] = useState(false);
             const [copiedUrl, setCopiedUrl] = useState(null);
-            const [showAll, setShowAll] = useState(false);
+            const [visibleCount, setVisibleCount] = useState(8);
+            useEffect(()=>setVisibleCount(8),[channels.length]);
             
             useEffect(() => setIsOpen(forceOpen), [forceOpen]);
 
@@ -649,41 +702,28 @@
             };
 
             if (viewMode === 'grid') {
-                return (
-                    <div className="grid-category">
-                        <h3>
-                            {country}
-                            <span className="channel-count">{channels.length}</span>
-                        </h3>
-                        <div className="grid-channels">
-                            {(showAll ? channels : channels.slice(0, 6)).map(ch => (
-                                <div key={ch.name} className="grid-channel">
-                                    <div className="grid-channel-info">
-                                        <ChannelLogo channel={ch} className="grid-channel-logo" />
-                                        <div style={{display:'flex', flexDirection:'column'}}>
-                                            <span style={{lineHeight: 1.2}}>{ch.name}</span>
-                                            <span style={{fontSize: '0.7rem', color: 'var(--muted-text-color)', display:'flex', alignItems:'center', gap:'4px'}}>
-                                                <div className={`status-dot ${statusInfo(ch)[0]}`}></div>
-                                                {statusInfo(ch, true)[1]}
-                                            </span>
-                                        </div>
-                                    </div>
-                                    <div className="link-group">
-                                        <button className={`icon-btn ${copiedUrl === ch.url ? 'success' : ''}`} onClick={() => handleCopy(ch.url)} title="Copy URL">
-                                            {copiedUrl === ch.url ? <Icons.Check /> : <Icons.Copy />}
-                                        </button>
-                                        <a aria-label={`Open ${ch.name} stream`} href={ch.url} target="_blank" rel="noopener noreferrer" className="icon-btn play-btn" style={{padding:0, width:'36px'}}>
-                                            <Icons.Play />
-                                        </a>
-                                    </div>
+                return <section className="grid-category">
+                    <h3>{country}<span className="channel-count">{channels.length}</span></h3>
+                    <div className="grid-channels">
+                        {channels.slice(0,visibleCount).map(ch => (
+                            <article key={ch.name} className="grid-channel">
+                                <div className="channel-card-art">
+                                    <ChannelLogo channel={ch} className="grid-channel-logo" />
+                                    <FavoriteButton channel={ch} favorites={favorites} onToggle={onToggle} />
                                 </div>
-                            ))}
-                            {channels.length > 6 && (
-                                <button className="action-button more-btn" onClick={() => setShowAll(!showAll)}>{showAll ? 'Show fewer' : `Show all ${channels.length} channels`}</button>
-                            )}
-                        </div>
+                                <div className="channel-card-title">{ch.name}</div>
+                                <div className="channel-card-meta"><span className={`status-dot ${statusInfo(ch)[0]}`}></span>{statusInfo(ch,true)[1]}</div>
+                                <div className="channel-card-actions">
+                                    <a href={ch.url} target="_blank" rel="noopener noreferrer" className="play-btn" aria-label={`Open ${ch.name} stream`}><Icons.Play /> Play</a>
+                                    <button className={`icon-btn ${copiedUrl === ch.url ? 'success' : ''}`} onClick={()=>handleCopy(ch.url)} title="Copy stream URL" aria-label={`Copy ${ch.name} URL`}>{copiedUrl===ch.url?<Icons.Check />:<Icons.Copy />}</button>
+                                    <a href={reportUrl(ch)} target="_blank" rel="noopener noreferrer" className="report-btn">Report broken</a>
+                                </div>
+                            </article>
+                        ))}
                     </div>
-                );
+                    {channels.length>visibleCount && <button className="action-button more-btn" onClick={()=>setVisibleCount(n=>n+24)}>Show more ({channels.length-visibleCount} remaining)</button>}
+                    {visibleCount>8 && <button className="action-button more-btn" onClick={()=>setVisibleCount(8)}>Show fewer</button>}
+                </section>;
             }
 
             return (
@@ -720,6 +760,7 @@
                                                 <a href={ch.url} target="_blank" rel="noopener noreferrer" className="play-btn">
                                                     <Icons.Play /> Play
                                                 </a>
+                                                <FavoriteButton channel={ch} favorites={favorites} onToggle={onToggle} />
                                                 <button className={`icon-btn ${copiedUrl === ch.url ? 'success' : ''}`} onClick={() => handleCopy(ch.url)} title="Copy M3U8 URL">
                                                     {copiedUrl === ch.url ? <Icons.Check /> : <Icons.Copy />}
                                                 </button>
@@ -825,6 +866,23 @@
             const [failed, setFailed] = useState([]);
             const [retry, setRetry] = useState(0);
             const [view, setView] = useState('list');
+            const [favorites,setFavorites] = useState(readFavorites);
+            const [storageAvailable,setStorageAvailable] = useState(true);
+            const [favoritesOnly,setFavoritesOnly] = useState(false);
+            const [groupFilter,setGroupFilter] = useState('');
+            const [statusFilter,setStatusFilter] = useState('all');
+            const [sortOrder,setSortOrder] = useState('az');
+            useEffect(()=>{
+                try { localStorage.setItem(FAVORITES_KEY,JSON.stringify([...favorites])); setStorageAvailable(true); }
+                catch { setStorageAvailable(false); }
+            },[favorites]);
+            const toggleFavorite = (channel) => setFavorites(previous=>{
+                const next = new Set(previous), id=favoriteId(channel);
+                if(next.has(id)) next.delete(id); else next.add(id);
+                return next;
+            });
+            const resetFilters = () => {setSearch('');setGroupFilter('');setStatusFilter('all');setFavoritesOnly(false);setSortOrder('az');};
+
             const [expand, setExpand] = useState({open:false, tick:0});
             const isFast = service === 'fast';
             useEffect(() => {
@@ -839,7 +897,7 @@
             };
             useEffect(() => {
                 const controller = new AbortController();
-                setSearch('');
+                resetFilters();
                 setAllData([]);
                 setFailed([]);
                 setExpand({open:false,tick:0});
@@ -870,10 +928,20 @@
                 stable: allData.reduce((s,c) => s + c.channels.filter(ch => ch.stable === true && ch.status !== 'not-working').length,0),
                 groups: allData.length
             }),[allData]);
+            const favoriteCount = useMemo(()=>allData.reduce((sum,c)=>sum+c.channels.filter(ch=>favorites.has(favoriteId(ch))).length,0),[allData,favorites]);
             const filtered = useMemo(() => {
                 const q = debouncedSearch.trim().toLowerCase();
-                return allData.map(c => ({...c, channels:c.channels.filter(ch => ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q))})).filter(c => c.channels.length);
-            },[allData,debouncedSearch]);
+                const direction = sortOrder==='za'?-1:1;
+                return allData.filter(c=>!groupFilter||c.country===groupFilter).map(c=>({
+                    ...c, channels:c.channels.filter(ch=>
+                        (!q || ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q)) &&
+                        (!favoritesOnly || favorites.has(favoriteId(ch))) &&
+                        (statusFilter==='all' || statusInfo(ch)[0]===statusFilter)
+                    ).sort((a,b)=>direction*a.name.localeCompare(b.name))
+                })).filter(c=>c.channels.length).sort((a,b)=>direction*a.country.localeCompare(b.country));
+            },[allData,debouncedSearch,groupFilter,favoritesOnly,favorites,statusFilter,sortOrder]);
+            const resultCount=filtered.reduce((sum,c)=>sum+c.channels.length,0);
+            const filtersActive=Boolean(search||groupFilter||statusFilter!=='all'||favoritesOnly||sortOrder!=='az');
             return (
                 <div className="container" data-service={service}>
                     <nav className="site-nav" aria-label="Main navigation">
@@ -916,23 +984,34 @@
                                 <p style={{fontSize:'.9rem',color:'var(--muted-text-color)'}}>Found a broken stream? <a href={ISSUES} target="_blank" rel="noopener noreferrer" className="text-link">Report it on GitHub.</a></p>
                             </section>
                             <h2 className="section-heading">Browse {isFast ? 'FAST' : 'IPTV'} channels</h2>
-                            <div className="controls-bar">
-                                <div className="search-container"><span className="search-icon"><Icons.Search /></span>
-                                    <input id="search-input" aria-label="Search channels" type="search" placeholder={isFast ? 'Search channels or groups...' : 'Search channels or regions...'} value={search} onChange={e=>setSearch(e.target.value)} />
+                            <div className="controls-bar directory-controls">
+                                <div className="directory-topline">
+                                    <div className="search-container"><span className="search-icon"><Icons.Search /></span>
+                                        <input id="search-input" aria-label="Search channels" type="search" placeholder={isFast ? 'Search channels or groups...' : 'Search channels or regions...'} value={search} onChange={e=>setSearch(e.target.value)} />
+                                    </div>
+                                    <button type="button" className="action-button favorite-filter" aria-pressed={favoritesOnly} onClick={()=>setFavoritesOnly(v=>!v)}>★ Favorites ({favoriteCount})</button>
+                                    <div className="view-toggle">
+                                        {['list','grid'].map(mode => <button key={mode} aria-pressed={view===mode} className={`view-button ${view===mode?'active':''}`} onClick={()=>setView(mode)}>{mode==='list'?'List':'Grid'}</button>)}
+                                    </div>
                                 </div>
-                                <div className="view-toggle">
-                                    {['list','grid'].map(mode => <button key={mode} aria-pressed={view===mode} className={`view-button ${view===mode?'active':''}`} onClick={()=>setView(mode)}>{mode==='list'?'List':'Grid'}</button>)}
+                                <div className="directory-filters">
+                                    <label>{isFast?'Group':'Region'}<select aria-label={isFast?'Filter by group':'Filter by region'} value={groupFilter} onChange={e=>setGroupFilter(e.target.value)}>
+                                        <option value="">All {isFast?'groups':'regions'}</option>{allData.map(c=><option key={c.country} value={c.country}>{c.country}</option>)}
+                                    </select></label>
+                                    <label>Stream status<select aria-label="Filter by stream status" value={statusFilter} onChange={e=>setStatusFilter(e.target.value)}>
+                                        <option value="all">All statuses</option>{isFast?<option value="unknown">Not checked</option>:<><option value="stable">Official / stable</option><option value="unstable">Community / unstable</option></>}<option value="not-working">Not working</option>
+                                    </select></label>
+                                    <label>Sort<select aria-label="Sort channels" value={sortOrder} onChange={e=>setSortOrder(e.target.value)}><option value="az">A to Z</option><option value="za">Z to A</option></select></label>
+                                    {view==='list' && <div style={{display:'flex',alignSelf:'flex-end',gap:'.4rem'}}><button className="action-button" onClick={()=>setExpand(x=>({open:true,tick:x.tick+1}))}>Expand All</button><button className="action-button" onClick={()=>setExpand(x=>({open:false,tick:x.tick+1}))}>Collapse</button></div>}
                                 </div>
-                                {view==='list' && <div style={{display:'flex',gap:'.5rem'}}>
-                                    <button className="action-button" onClick={()=>setExpand(x=>({open:true,tick:x.tick+1}))}>Expand All</button>
-                                    <button className="action-button" onClick={()=>setExpand(x=>({open:false,tick:x.tick+1}))}>Collapse</button>
-                                </div>}
                             </div>
+                            <div className="directory-summary" aria-live="polite"><span>{loading?'Loading channels…':`${resultCount.toLocaleString()} of ${stats.total.toLocaleString()} channels · ${filtered.length} ${isFast?'groups':'regions'}`}{favoritesOnly?' · Favorites only':''}</span>{filtersActive&&<button className="action-button" onClick={resetFilters}>Clear filters</button>}</div>
+                            {!storageAvailable&&<div className="load-warning" role="status">Browser storage is unavailable. Favorites will only be kept for this session.</div>}
                             {failed.length>0 && <div className="load-warning" role="status">Could not load {failed.join(', ')}. <button className="action-button" onClick={()=>setRetry(n=>n+1)}>Retry</button></div>}
                             {loading ? <div role="status" aria-label="Loading channels" className="spinner"></div> : filtered.length===0 ? (
-                                <div className="no-results"><h3>{failed.length && !allData.length ? 'Playlist unavailable' : 'No channels found'}</h3><p>{search ? 'Try a different search.' : 'No channels are listed right now.'}</p></div>
-                            ) : <div className={view==='grid'?'grid-view':''}>
-                                {filtered.map(c => <Category key={service+'-'+c.country+'-'+expand.tick} country={c.country} channels={c.channels} forceOpen={debouncedSearch.trim().length>0 || expand.open} viewMode={view} />)}
+                                <div className="no-results"><h3>{failed.length && !allData.length ? 'Playlist unavailable' : 'No channels found'}</h3><p>{favoritesOnly?'Star a channel to add it to your favorites, or clear the filters.':filtersActive?'Try a different search or filter.':'No channels are listed right now.'}</p></div>
+                            ) : <div className={view==='grid'?'directory-grid':''}>
+                                {filtered.map(c => <Category key={service+'-'+c.country+'-'+expand.tick} country={c.country} channels={c.channels} forceOpen={debouncedSearch.trim().length>0 || favoritesOnly || Boolean(groupFilter) || statusFilter!=='all' || expand.open} viewMode={view} favorites={favorites} onToggle={toggleFavorite} />)}
                             </div>}
                     </main>
                     <footer className="footer"><span>ARIA · IPTV / FAST</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
