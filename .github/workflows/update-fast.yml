@@ -40,7 +40,6 @@ jobs:
           if curl --fail --silent --location --retry 3 \
             --connect-timeout 15 --max-time 90 \
             --max-filesize 33554432 \
-            --proto '=https' --proto-redir '=https' \
             --write-out 'HTTP status: %{http_code}\n' \
             "$M3U4U_URL" -o "$export_path"; then
             echo "Download completed."
