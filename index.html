@@ -446,6 +446,45 @@
         .service-tab:hover { border-color:var(--accent-color); }
         .project-info { padding:1.75rem; margin-bottom:1.5rem; }
         .playlist-links { grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1rem; margin:1.25rem 0; }
+        /* ARIA's existing brand artwork; retain both light and dark themes. */
+        .container[data-service="fast"] { --accent-color:#a44c08; --accent-hover:#783600; }
+        @media(prefers-color-scheme:dark) {
+            .container[data-service="fast"] { --accent-color:#ffc766; --accent-hover:#ffb441; }
+        }
+        header { padding:2.25rem; }
+        .container[data-service="iptv"] header::before {
+            background:linear-gradient(90deg,#ff585d 0 25%,#e5ff28 25% 50%,#ffd44b 50% 75%,#f52c80 75%);
+        }
+        .container[data-service="fast"] header::before {
+            background:linear-gradient(90deg,#ff785e,#ffce68);
+        }
+        .hero-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); align-items:center; gap:1.75rem; }
+        .hero-layout h1 { font-size:clamp(2.25rem,4.8vw,3.8rem); margin:0 0 .65rem; }
+        .hero-layout p { font-size:1rem; }
+        .hero-art { display:flex; align-items:center; justify-content:center; overflow:hidden; border:1px solid var(--border-color); border-radius:14px; background:#09090b; aspect-ratio:3 / 1; }
+        .hero-art img { width:100%; height:100%; object-fit:contain; display:block; }
+        .hero-art.fast-art { padding:1rem; background:linear-gradient(120deg,#0b0b0d,#242019); }
+        .hero-art.fast-art img { height:auto; max-width:100%; max-height:100%; }
+        .hero-art.fallback { display:none; }
+        .hero-copy { min-width:0; }
+        .service-tab { transition:border-color .2s ease,background-color .2s ease; }
+        .service-tab[aria-pressed="true"] { background:var(--hover-bg); }
+        @media(max-width:680px) {
+            header { padding:1.3rem; }
+            .hero-layout { grid-template-columns:1fr; gap:1rem; }
+            .hero-layout h1 { font-size:2rem; }
+            .hero-art { width:100%; }
+        }
+        /* Original saved wordmarks. The existing hero artwork stays unchanged. */
+        .brand-logo { display:inline-flex; align-items:center; gap:.35rem; color:var(--text-color); }
+        .brand-logo img { display:block; width:104px; height:auto; object-fit:contain; }
+        .hero-layout h1.logo-heading { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; margin-bottom:.8rem; color:var(--text-color); background:none; -webkit-text-fill-color:initial; }
+        .logo-heading .heading-logo { display:block; width:clamp(145px,22vw,260px); max-width:100%; height:auto; object-fit:contain; }
+        .logo-heading .heading-logo.fast-wordmark { width:clamp(200px,29vw,340px); }
+        .logo-heading .iptv-label { color:var(--text-color); font-size:clamp(1.3rem,2.7vw,2rem); font-weight:700; letter-spacing:-.03em; }
+        @media(prefers-color-scheme:light) {
+            .brand-logo img,.logo-heading .heading-logo { background:#111114; border-radius:6px; padding:.3rem; }
+        }
         .freshness { background:var(--bg-color); border:1px solid var(--border-color); border-radius:12px; padding:1rem; margin:1rem 0; }
         .freshness h3 { font-size:.9rem; margin:0 0 .65rem; }
         .freshness-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.8rem 1.2rem; margin:0; }
@@ -763,6 +802,19 @@
             </section>;
         };
 
+        const Wordmark = ({fast = false, compact = false}) => {
+            const [failed,setFailed] = useState(false);
+            if (failed) return <span>{fast?'ARIA FAST':'Aria'}</span>;
+            return <img className={compact?'':'heading-logo'+(fast?' fast-wordmark':'')} src={fast?'./aria-fast-wordmark.png':'./aria-wordmark.png'} width="2172" height="724" alt={fast?'ARIA FAST':'ARIA'} onError={()=>setFailed(true)} />;
+        };
+        const BrandArt = ({fast}) => {
+            const [failed,setFailed] = useState(false);
+            if (failed) return null;
+            const source = fast ? './ARIA_FAST_Large.png' : './Aria%20abstract%20waves%20GitHub%20banner.png';
+            return <div className={`hero-art ${fast?'fast-art':''}`}>
+                <img src={source} alt={fast?'ARIA FAST logo':'ARIA brand banner'} width={fast?1200:2172} height={fast?400:724} onError={()=>setFailed(true)} />
+            </div>;
+        };
         const getService = () => ['iptv','fast'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
         const App = () => {
             const [service, setService] = useState(getService);
@@ -822,19 +874,23 @@
                 const q = debouncedSearch.trim().toLowerCase();
                 return allData.map(c => ({...c, channels:c.channels.filter(ch => ch.name.toLowerCase().includes(q) || ch.country.toLowerCase().includes(q))})).filter(c => c.channels.length);
             },[allData,debouncedSearch]);
-            const serviceNames = {iptv:'IPTV',fast:'FAST'};
             return (
-                <div className="container">
+                <div className="container" data-service={service}>
                     <nav className="site-nav" aria-label="Main navigation">
-                        <a className="brand" href="#iptv" aria-label="ARIA home">aria</a>
+                        <a className="brand brand-logo" href="#iptv" aria-label="ARIA home"><Wordmark compact /></a>
                         <div className="nav-links">
                             <a href="https://github.com/aria-tv/aria" target="_blank" rel="noopener noreferrer">GitHub</a>
                             <a href={ISSUES} target="_blank" rel="noopener noreferrer">Support &amp; issues</a>
                         </div>
                     </nav>
                     <header>
-                        <h1>ARIA {serviceNames[service]}</h1>
-                        <p>{isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
+                        <div className="hero-layout">
+                            <div className="hero-copy">
+                                <h1 className="logo-heading"><Wordmark key={service} fast={isFast} />{!isFast && <span className="iptv-label">IPTV</span>}</h1>
+                                <p>{isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
+                            </div>
+                            <BrandArt key={service} fast={isFast} />
+                        </div>
                         <div className="stats-bar" aria-live="polite">
                             <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.total}</div><div className="stat-label">Channels</div></div>
                             {!isFast && <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.stable}</div><div className="stat-label">Stable streams</div></div>}
