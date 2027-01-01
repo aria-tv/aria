@@ -1,3 +1,4 @@
+
 name: ARIA FAST - Playlist Sync
 
 on:
@@ -20,7 +21,6 @@ jobs:
     steps:
       - name: Checkout ARIA repository
         uses: actions/checkout@v4
-
         with:
           fetch-depth: 0
           ref: main
@@ -36,12 +36,20 @@ jobs:
         run: |
           set -euo pipefail
           export_path="$RUNNER_TEMP/aria-fast.m3u"
-          if ! curl --fail --silent --location --retry 3 --connect-timeout 15 --max-time 90 \
-            --max-filesize 33554432 --proto '=https' --proto-redir '=https' \
+
+          if curl --fail --silent --location --retry 3 \
+            --connect-timeout 15 --max-time 90 \
+            --max-filesize 33554432 \
+            --proto '=https' --proto-redir '=https' \
+            --write-out 'HTTP status: %{http_code}\n' \
             "$M3U4U_URL" -o "$export_path"; then
-            echo "M3U4U download failed. Existing playlist was not modified."
+            echo "Download completed."
+          else
+            code=$?
+            echo "Download failed. Curl error code: $code"
             exit 1
           fi
+
           python tools/validate_playlist.py --fast "$export_path"
           mkdir -p playlists
           mv "$export_path" playlists/fast.m3u
@@ -49,5 +57,9 @@ jobs:
       - name: Commit and push validated playlist
         run: |
           git add -- playlists/fast.m3u
-          bash tools/push_playlist.sh main "ARIA FAST: Automatic playlist update" \
-            playlists/fast.m3u .github/workflows/update-fast.yml tools/validate_playlist.py tools/push_playlist.sh
+          bash tools/push_playlist.sh main \
+            "ARIA FAST: Automatic playlist update" \
+            playlists/fast.m3u \
+            .github/workflows/update-fast.yml \
+            tools/validate_playlist.py \
+            tools/push_playlist.sh
