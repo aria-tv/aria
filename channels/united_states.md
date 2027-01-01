@@ -27,7 +27,7 @@
 | 23 | HLN | [>](https://turnerlive.warnermediacdn.com/hls/live/586496/cnngo/hln/VIDEO_0_3564000.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/HLN.us.png"/> | &nbsp; | stable |
 | 24 | Adult Swim (5 PM-6 AM ONLY) | [>](https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/AdultSwim.us.png"/> | &nbsp; | stable |
 | 25 | Adult Swim West (8 PM-9 AM ONLY) | [>](https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/AdultSwim.us.png"/> | &nbsp; | stable |
-| 26 | CNN | [>](https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/CNN.us.png"/> | &nbsp; | stable |
+| 26 | CNN | [>](https://m3usmart4k.gojo45749.workers.dev/?id=2701) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/CNN.us.png"/> | &nbsp; | unstable |
 | 27 | AMC | [>](http://41.205.93.154/AMC/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/AMC.us.png"/> | &nbsp; | not-working |
 | 28 | USA Network | [>](https://streamer.fibernet-tv.com/USA-1521/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/USANetwork.us.png"/> | &nbsp; | unstable |
 | 29 | BET | [>](http://95.143.42.59:1234/stream/fubochannels/bet/master.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/BET.us.png"/> | &nbsp; | unstable |
