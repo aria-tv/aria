@@ -41,7 +41,6 @@
 | 37 | Discovery Channel | [>](http://platinumxmedia.xyz/live/Tagtech2873/RwCXuUgkg8g5/1339.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/DiscoveryChannel.ca.png"/> | Discovery.Channel.ca | unstable |
 | 38 | Disney Channel | [>]() | <img height="20" src="https://cdn.iptvboss.pro/lhttps://359.tangi.st/live/richardbryan/jEVQ3xBPRP/27949.m3u8ogos/Canada/DisneyChannel.ca.png"/> | Disney.Channel.Canada.-.East.ca | unstable |
 | 39 | DTOUR | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907723&extension=ts&play_token=ItTiEbGFzg) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/DTOUR.ca.png"/> | dtour.ca | unstable |
-| 40 | E! (Leaves on December 31st) | [>](http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=907715&extension=ts&play_token=wXLfghOT2v) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/EEntertainmentTelevision.ca.png"/> | E!.Canada.ca | unstable |
 | 41 | Fairchild TV 1 | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildToronto.ca.png"/> | Fairchild.TV.ca | not-working |
 | 42 | Fairchild TV 2 | [>](http://theariatv.github.io/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/Canada/FairchildTV2.ca.png"/> | Fairchild.TV.2.ca | not-working |
 | 43 | FAITH TV | [>](http://theariatv.github.io/channeldead.mp4) | FAITH TV | &nbsp; | not-working |
