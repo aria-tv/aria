@@ -1,8 +1,0 @@
-blank_issues_enabled: true
-contact_links:
-  - name: ARIA website
-    url: https://aria.5x0.org/
-    about: Browse the official ARIA IPTV and FAST directory.
-  - name: Contribution guidelines
-    url: https://github.com/aria-tv/aria/blob/main/contributing.md
-    about: Read the guidelines before suggesting channels or reporting issues.
