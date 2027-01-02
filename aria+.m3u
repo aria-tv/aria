@@ -3917,8 +3917,8 @@ http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8i8pDKWYEK3Dls4V5wd26y4/ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/DiscoveryFamilyChannel.us.png" group-title="United States 🇺🇸" tvg-status="not-working",Discovery Family (DFC)
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/57347
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BYUtv.us.png" group-title="United States 🇺🇸" tvg-status="not-working",BYU TV
-http://128.230.54.128:5004/auto/v64.1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/BYUtv.us.png" group-title="United States 🇺🇸" tvg-status="unstable",BYU TV
+https://sxcce.dpdns.org/live/1523907.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/NickJr.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Nick Jr.
 https://cms.futuretvnow.com:443/play/GtESHmVI5cl7mXG7iLuUxCRqqVOwYCOC0elzH49T3aI/ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/DisneyXD.us.png" group-title="United States 🇺🇸" tvg-status="stable",Disney XD
@@ -4183,10 +4183,24 @@ http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235422.m3u8
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235505.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png" group-title="United States 🇺🇸" tvg-status="unstable",MTV Classics
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235503.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Animal Planet
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/animal-planet-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Animal Planet
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Pop.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Pop
+#EXTINF:-1 tvg-id="" tvg-logo="tps://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pop-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Pop
 https://sxcce.dpdns.org/live/2211.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.infinitydish.com/wp-content/uploads/2021/03/TR3S.png" group-title="United States 🇺🇸" tvg-status="unstable",Tr3s
+https://sxcce.dpdns.org/live/4136.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://hd-report.com/wp-content/uploads/2020/11/axs-tv-app-logo.png" group-title="United States 🇺🇸" tvg-status="unstable",Axs TV
+https://sxcce.dpdns.org/live/2205.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-network-us.png" group-title="United States 🇺🇸" tvg-status="unstable",NFL Network
+https://sxcce.dpdns.org/live/32110.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-redzone-us.png" group-title="United States 🇺🇸" tvg-status="unstable",NFL Redzone (Regular season from September 13th -January 10th)
+https://sxcce.dpdns.org/live/879247.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/golf-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Golf Channel
+https://sxcce.dpdns.org/live/32108.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tennis-channel-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Tennis Channel
+https://sxcce.dpdns.org/live/32128.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/rfd-tv-us.png" group-title="United States 🇺🇸" tvg-status="unstable",RFD-TV
+https://sxcce.dpdns.org/live/32103.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/5ltnu.svg/250px-5ltnu.svg.png" group-title="Uruguay" tvg-status="unstable",Canal 5
 https://tinyurl.com/canal5uy
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/5/5e/Bolajon_-_logo_%28old%29.jpg/revision/latest?cb=20191220103151" group-title="Uzbekistan" tvg-status="stable",Bolajon
