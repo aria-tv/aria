@@ -127,7 +127,7 @@ https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 https://joy.nx-pc.edge-apps.net/hls/o5b6i-gacle-23i3p-oef1_1080p/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://gentvoficial.com/wp-content/uploads/2025/08/logo-footer.png" group-title="Argentina 🇦🇷" tvg-status="unstable",GEN TV
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Argentina/Pakapaka.ar.png" group-title="Argentina 🇦🇷" tvg-status="not-working",Paka Paka
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Argentina/Pakapaka.ar.png" group-title="Argentina 🇦🇷" tvg-status="unstable",Paka Paka
 http://207.191.165.237:8000/play/a033/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Canal7Ar_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261018020135" group-title="Argentina 🇦🇷" tvg-status="unstable",Canal Siete
 http://207.191.165.237:8000/play/a01r/index.m3u8
