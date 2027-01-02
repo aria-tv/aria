@@ -12,6 +12,27 @@ SENSITIVE_KEYS = {
 }
 MAX_BYTES = 32 * 1024 * 1024
 
+def url_syntax_error(value):
+    """Return a redacted syntax diagnostic, or None. Never open the URL."""
+    if not value:
+        return "missing URL"
+    if chr(92) in value:
+        return "URL contains a backslash"
+    if any(ord(char) < 32 or ord(char) == 127 or char.isspace() for char in value):
+        return "URL contains whitespace or a control character"
+    try:
+        parsed = urlsplit(value)
+        if not parsed.scheme or not parsed.netloc or not parsed.hostname:
+            return "missing scheme or host"
+        # Accessing .port is essential: urlsplit alone accepts invalid port strings.
+        _ = parsed.port
+        if parsed.netloc.endswith(":"):
+            return "empty port"
+    except (ValueError, UnicodeError):
+        return "invalid host or port"
+    return None
+
+
 def validate(path, fast=False):
     path = Path(path)
     if path.stat().st_size > MAX_BYTES:
@@ -40,10 +61,10 @@ def validate(path, fast=False):
             continue
         if not pending:
             raise ValueError(f'line {number}: URL has no channel metadata')
+        if url_syntax_error(line):
+            raise ValueError(f'line {number}: {url_syntax_error(line)}')
         try:
             parsed = urlsplit(line)
-            if not parsed.scheme or not parsed.netloc:
-                raise ValueError
             if fast:
                 if parsed.scheme not in ('http', 'https') or not parsed.hostname:
                     raise ValueError
