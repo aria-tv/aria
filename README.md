@@ -30,10 +30,10 @@ Regional IPTV playlists are stored in [stable/](./stable/) and [aria+/](./aria%2
 <!-- ARIA-STATS:START -->
 | Collection | Listed entries | Regions / groups |
 |---|---:|---:|
-| IPTV — combined unique listings | 2,097 | 87 |
-| IPTV — official, not marked offline | 340 | 51 |
-| IPTV — extended playlist | 2,097 | 87 |
-| VOD — on-demand listings | 134 | 6 |
+| IPTV — combined unique listings | 2,098 | 87 |
+| IPTV — official, not marked offline | 333 | 51 |
+| IPTV — extended playlist | 2,098 | 87 |
+| VOD — on-demand listings | 150 | 5 |
 <!-- ARIA-STATS:END -->
 
 Counts describe listed entries from the repository, not verified playback or individual movie/series counts. They are updated by GitHub Actions every six hours and can also be refreshed manually.
