@@ -1,11 +1,269 @@
-#EXTM3U url-tvg="http://m3u4u.com/epg/v158yxvzwvs95dzvy9mw" x-generator="https://m3u4u.com/"
-#EXTINF:-1 group-title="A-Z Films 🍿" tvg-logo="https://image.tmdb.org/t/p/w500/wpycgWLoj6EuRBxHAM37qTEaMUC.png" tvg-id="",Abigail (2024)
-https://v.tung.download/v/j1eYlvka2oJaIVxTRqsuuiqFXzlrMhS2/Abigail.2024.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4
-#EXTINF:-1 group-title="A-Z Films 🍿" tvg-logo="https://image.tmdb.org/t/p/w500/f97tpp18xbjz5KSspAebjFWPF9y.png" tvg-id="",Abduction (2011)
-https://v.tung.download/v/SpCunkMV_7QTQlQB_Vr-O2Me_ysyNpEq/A.I.Artificial.Intelligence.2001.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265.mkv?qk=3&p=3.m4s&c=1
-#EXTINF:-1 group-title="A-Z Films 🍿" tvg-logo="https://image.tmdb.org/t/p/w500/xBtDksUd6ez4NQ04RWyaqUWYIwM.png" tvg-id="",A.I. Artificial Intelligence (2001)
+#EXTM3U url-tvg="http://m3u4u.com/epg/3wk1y2ek32t6g8kwngz7" x-generator="https://m3u4u.com/"
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/bwdKa4eSyTj7OlzRIzrbxBscz6t.png" tvg-id="dummy.10-cloverfield-lane.89fefaf699d4aeb5fa44d42ce2b038d68034bcf7a0b30f7045d29ab3befca50a (m3u4u)",10 Cloverfield Lane (2016)
+https://v.tung.download/v/RjmQbRNjIvIWAcqU7hSvkNM_QPCFDwoE/10.Cloverfield.Lane.2016.1080p.BluRay.x264-.YTS.AG..mp4?dl=10%20Cloverfield%20Lane%20(2016).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/enXPPsvOsjSlTGph8cYQYz2FRuD.png" tvg-id="dummy.2-guns.9e515afefa1c02c10debf3b37acc7ec49410934fdda5e9faddbc3f5917341a98 (m3u4u)",2 Guns (2013)
+https://v.tung.download/v/MRWDOYFRP8_-p3aVS5NhysddO7BVMx4Z/2.Guns.2013.1080p.BluRay.x264.YIFY.mp4?dl=2%20Guns%20(2013).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/2KQ8K6tqGrPa0VQtJelClHiIbQi.png" tvg-id="",28 Days Later (2002)
+https://v.tung.download/v/8ejXrca97XPCUYUyoMQq8OXYHO9LnyBq/28.Days.Later.2002.FHD.x264.1080p.BluRay.English-CZ.PHDTeam..mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/oFqoSbOxTkLj6fAhehmbqRx0IFS.png" tvg-id="",28 Weeks Later (2007)
+https://v.tung.download/v/z6RGS_tX9LkG4BlBvPgO3fTMspSJTgN9/28.Weeks.Later.2007.720p.BrRip.264.YIFY.mp4?dl=28%20Weeks%20Later%20(2007).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/iZI7ECC3V7w22e15gAHAocxgC7h.png" tvg-id="",28 Years Later (2025)
+https://v.tung.download/v/7U3hwtiBUK9hLdjbkMKAomqBqsal_ptr/28.Years.Later.2025.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4?dl=28%20Years%20Later%20(2025).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/dFKs0gqgRlxAhjwW73jtTF9M7qA.png" tvg-id="",47 Ronin (2013)
+https://v.tung.download/v/hbXLo6T9ypg8I-f6Qfiv89O5Zkm4Ob5b/47.Ronin.2013.1080p.BluRay.x264.YIFY.mp4?dl=47%20Ronin%20(2013).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/6QQSgIPrLaz7Jzka28E7xY6rMNM.png" tvg-id="",A Civil Action (1998)
+https://v.tung.download/v/vn6DCVMu3w7AkARorFe5caNrn0Ghr5Lz/A.Civil.Action.1998.1080p.DSNP.WEB-DL.DD.5.1.H.264-playWEB.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/xBtDksUd6ez4NQ04RWyaqUWYIwM.png" tvg-id="dummy.ai-artificial-intelligence.967ce3dea6444e0a63f0605437b35067d69cdcb79efd78239664c2f3d4ab786a (m3u4u)",A.I. Artificial Intelligence (2001)
 https://v.tung.download/v/SpCunkMV_7QTQlQB_Vr-O2Me_ysyNpEq/A.I.Artificial.Intelligence.2001.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265.mkv
-#EXTINF:-1 group-title="A-Z Films 🍿" tvg-logo="https://image.tmdb.org/t/p/w500/2dlYmvmQ3qOV23BtWlHswQv5H7u.png" tvg-id="",The A-Team (2010)
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/f97tpp18xbjz5KSspAebjFWPF9y.png" tvg-id="",Abduction (2011)
+https://v.tung.download/v/lC8mWc4Oqn8ZuzjaoxCxIYmmPSC-EVg4/Abduction.2011.BluRay.720p.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wpycgWLoj6EuRBxHAM37qTEaMUC.png" tvg-id="",Abigail (2024)
+https://v.tung.download/v/j1eYlvka2oJaIVxTRqsuuiqFXzlrMhS2/Abigail.2024.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wIEfbyyepuMQu3SIb4iMvo4hVlA.png" tvg-id="",About a Boy (2002)
+https://v.tung.download/v/6BcjCw579FZT68tAJCOqIWby2e-APMBD/About.a.Boy.2002.1080p.MY5.WEB-DL.AAC.2.0.H.264-PiRaTeS.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/F27tTM2VAFcX9E98TCWDwwnvn0.png" tvg-id="",About Schmidt (2002)
+https://v.tung.download/v/zIxl-L10r_pGiHD_1pp27oX2B9Vz4IcI/About.Schmidt.2002.1080p.BluRay.x264-.YTS.LT..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/mHozi3OlnznzgY6KZhJAT6L2ekq.png" tvg-id="",About Time (2013)
+https://v.tung.download/v/E9TgKB3-1P0q1qdYIbR_-MzPP6JqrL3-/About.Time.2013.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/cdcfCnGoihLMDoCs1THViAQiXU.png" tvg-id="",Above the Law (1988)
+https://v.tung.download/v/6Q2-LdgeADY-yq7WAkAlMiQzngmrXMRv/Above.the.Law.1988.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/e64oT5RESEzY3a7mmJ2gyAkZqbP.png" tvg-id="",Abraham Lincoln: Vampire Hunter (2012)
+https://v.tung.download/v/nwiR7OgvUljhPDeFWHnpowa7gLwgzKS5/Abraham.Lincoln.Vampire.Hunter.2012.1080p.BrRip.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/dHGs5Uxny9cO5MuojFqWRjltEIN.png" tvg-id="",Absolute Power (1997)
+https://v.tung.download/v/lDRS1YSjFe7RiFywVVV_djwwXD2mo0TN/Absolute.Power.1997.1080p.BluRay.x264-.YTS.AM..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/dm3fhxeuLYTChiZzHsdOuBVBqtQ.png" tvg-id="",Absolutely Anything (2015)
+https://v.tung.download/v/YpmY2HFzuAmGwY1D4twkkEEvCBp75aOG/Absolutely.Anything.2015.1080p.BluRay.x264..YTS.AG..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/v7YdfEoWJRbpk5BNVwzjPyGUhD0.png" tvg-id="",Accepted (2006)
+https://v.tung.download/v/whgVAtdv0OOHH6hg72PuPxHWlYd4p-8t/Accepted.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/p3I5t39NzMehPrLzsDwrTHtgQ32.png" tvg-id="",Ace Ventura: Pet Detective (1994)
+https://v.tung.download/v/umSQEw1PkoTeQFLixI2rvy2y4lSNj-5a/Ace.Ventura.Pet.Detective.1994.REMASTERED.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/sUuCN1A0yRgjQr3x79gGZeANk8G.png" tvg-id="",Ace Ventura: When Nature Calls (1995)
+https://v.tung.download/v/0vaFuaZyl3IN0tQQpr7L-O_O1g7d-uSx/Ace.Ventura..When.Nature.Calls.1995.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/oICv5PK0SbyjkfKMqmIRHlkHYcg.png" tvg-id="",Across the Universe (2007)
+https://v.tung.download/v/Lg0iQXtRBAhSzxrEQTPScGZ9yyd-T4Hv/Across.the.Universe.2007.1080p.BrRip.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wAslzawNAazwmcSG6ShqcvJHjWG.png" tvg-id="",Act of Valor (2012)
+https://v.tung.download/v/fX4eijftAsc5b7YhTsSWVqWPHHTyzHLs/Act.of.Valor.2012.1080p.BrRip.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/2rlgjvJvSbx4gvPhBj75BidpDAF.png" tvg-id="",Ad Astra (2019)
+https://v.tung.download/v/bWatYL7da9zy9tDC3d-jXNnsKYxP4Kr-/Ad.Astra.2019.1080p.x265.q22.FS87.Joy..mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/ck484XvmwfU6vIM8oPmqk7PRqPl.png" tvg-id="",Adaptation. (2002)
+https://v.tung.download/v/XVaCHcIsWpcZJYx5Dps0t60bzey0d-gk/Adaptation..2002.1080p.BluRay.x265.10bit.Tigole..mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/bbqW4eKS13eqYGhyoWZMnMq3kr0.png" tvg-id="",Addams Family Values (1993)
+https://v.tung.download/v/NtyYPFxisNjJHfNDd93iR1RPv37hIA75/The.Addams.Family.Values.1993.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/6cHK40FlTwFG5bcU33Oiwh6Vowg.png" tvg-id="",Adventureland (2009)
+https://v.tung.download/v/Fzz_oUFmYvhpmKCKw1UGb5SKzV1tfApO/Adventureland.2009.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/97TPmLSE90B5jrWikoe9o4vh16J.png" tvg-id="",After Earth (2013)
+https://v.tung.download/v/dGdmSPMCeiHX2G2CHQoGxGSNveLMr62H/After.Earth.2013.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/gLIhRcUJxHP9eJnaJN4n9SWDA8T.png" tvg-id="",After Hours (1985)
+https://v.tung.download/v/sGHm9MhFdwtIrbHM4tPcP4XdGPqrz7ab/After.Hours.1985.Criterion.1080p.BluRay.HEVC.x265.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/zfZhHhWDHNVxMvlxXszqbbihXlo.png" tvg-id="",After the Sunset (2004)
+https://v.tung.download/v/1EN9XiRh2VmPoEz4uIpcFjk5QIQVbfOP/After.The.Sunset.2004.1080p.BluRay.x264-.YTS.AM..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/oVEo3vuYtvUeyO0RTBz2ZMzrNW6.png" tvg-id="",After.Life (2009)
+https://v.tung.download/v/_mAcmzjTBkywfkq9pdvjNjUhN3tpeweA/After.Life.2009.1080p.BluRay.x264-.YTS.AG..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/rhbbEw5WtbUamLj3F8nhuidI3XT.png" tvg-id="",Aftermath (2017)
+https://v.tung.download/v/X0Yyt6RVg9i0nLGq75pPx9dLzU1kdFej/Aftermath.2017.VF2-ENG.AC3.BluRay.1080p.x264.GHT.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/hZCqSZbRUSUyWIXglKtwuoM0AiV.png" tvg-id="",Aftersun (2022)
+https://v.tung.download/v/_8zl7XVQp1YkCW0YgqZKu447ysYYmZsk/aftersun.2022.1080p.web.h264-naisu.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/v4YdOxxWizb3jxirqRMBPCJZvMg.png" tvg-id="",Agora (2009)
+https://v.tung.download/v/_-_kTIztsXqj_rnaqKq1RwGI1L-RVWQb/Agora.2009.720p.BrRip.x264.BOKUTOX.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/eGvPuZ3jn4zruhwMQRO7Ml4S9b5.png" tvg-id="",Air (2023)
+https://v.tung.download/v/2ZxnbIfLvbDptPfHVShPKR5KbJnw4jgO/Air.2023.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/eZ8lhYTmmUAihIpXlD1zfOtVpbq.png" tvg-id="",Air Force One (1997)
+https://v.tung.download/v/eee7-H0nxHpsz96AJQN9kOpe42wgPijR/Air.Force.One.1997.1080p.BRrip.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/1Qw96Za21RTaYHccTLFbaxbDooP.png" tvg-id="",Airheads (1994)
+https://v.tung.download/v/rb8lRVxbdw4cN2GFmlv9xShU-ae-WdnI/Airheads.1994.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/qwefOGpLZzP7gDWuXXK0uGqaOIP.png" tvg-id="",Airplane II: The Sequel (1982)
+https://v.tung.download/v/9CbA5x3N5TWiTOipu5ylpfDDs3bfSTeg/airplane.2.the.sequel.1982.1080p.bluray.x264-psychd.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/8ZHSWF6XRgLmybObWNiFbUCOzvx.png" tvg-id="",Airplane! (1980)
+https://v.tung.download/v/u8deoqoBTeiYdGt01uLufiLCLJWWN38z/Airplane.1980.REMASTERED.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/84bDrUlrxzawKGZvFBxjCAJOx0p.png" tvg-id="",Alex Cross (2012)
+https://v.tung.download/v/kkkgb_qq-Uk6Wn-fXrTIcNLS_9bzgSvz/Alex.Cross.2012.DUAL.1080p.BD-Rip.DDP5.1.10bit.HEVC.-.SP1EG3L..mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/hIbZk67Lmtfjs566DFZAwfnx58V.png" tvg-id="",Alexander (2004)
+https://v.tung.download/v/O6Ot7OUxPCnboYkGNNXqi8Yf_j6RCdWG/Alexander..Revisited.The.Final.Cut.2004..BrRip.720p.x264.YIFY.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/g0dM9AJlCXmNttrE6DtEkc1BQDq.png" tvg-id="",Allegiant (2016)
+https://v.tung.download/v/RDqTvadF6GOxNVLd1_u5OL3x2grbxVnv/Allegiant.2016.720p.BluRay.x264-.YTS.AG..mp4?dl=Allegiant%20(2016).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/iiFFPJduveJnb6D2TYKL4AFJIFn.png" tvg-id="",Avengers: Infinity War (2018)
+https://v.tung.download/v/5XKuvdmYnBq2vl8wq4sHhY_skvgWqRT5/Avengers.Infinity.War.2018.1080p.WEBRip.x264-.YTS.AM..mp4?dl=Avengers%20Infinity%20War%20(2018).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/voL4umyaczEWbKW5czAk93zxT6i.png" tvg-id="",Bad Boys (1995)
+https://v.tung.download/v/tlp8SnCvr9GltS6NASQ397iwReuhYeB_/BdBys.1995.BRRip.550mb.mkv?dl=Bad%20Boys%20(1995).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/l4POHqUmyRes9AfB2SVTD3MlL61.png" tvg-id="",Bad Boys II (2003)
+https://v.tung.download/v/3QdQOLq96jD5UjORUz03wc-DWfKnTGlU/Bad.Boys.II.2003.1080.BluRay.X264.YIFY.mp4?dl=Bad%20Boys%20II%20(2003).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wW1ZNNd1wrGErQ5bWmyxZymytDy.png" tvg-id="",Batman (1989)
+https://v.tung.download/v/Uq9m615OPHzE7mBL7973rGMvwkPu8JB3/Batman.1989.1080p.BluRay.x264.YIFY.mp4?dl=Batman%20(1989).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/kmqIeEVaVfbBCgV9WFPuLUl84uW.png" tvg-id="",Batman Begins (2005)
+https://v.tung.download/v/-c9Nk9IQ5UY3eXVfcFF9EIAj2mUx8iL0/Batman.Begins.2005.1080p.BluRay.x264.YIFY.mp4?dl=Batman%20Begins%20(2005).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/x7xe0iHRZ0zLVAIJPiBDDwixsuv.png" tvg-id="",Black Adam (2022)
+https://v.tung.download/v/7xWEUCcCaecuQQu-XDI2O1jPc-LFD4HU/Black.Adam.2022.REPACK.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4?dl=Black%20Adam%20(2022).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/lGtABiT66xVzxJHosPbq8caTBS5.png" tvg-id="",Black Panther (2018)
+https://v.tung.download/v/-hrYs0qFH3EiB6eMeLovvoPHfov6kluZ/Black.Panther.2018.1080p.BluRay.x264-.YTS.AM..mp4?dl=Black%20Panther%20(2018).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/oO88hSHNoiGwAeFEjroNsPCwafG.png" tvg-id="",Dark Waters (2019)
+https://v.tung.download/v/rvbYdcspz5RQC-1iWDUN1yyS_ibkT5j3/Dark.Waters.2019.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4?dl=Dark%20Waters%20(2019).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/yihRNwM4YjIaDHGd3K9pHCfJweo.png" tvg-id="",Digger (2026)
+https://v.tung.download/v/wQNlyXFh6S2Zs6qQgkqyd7jDHxmZLsWz/Digger.2026.1080p.WEBRip.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4?dl=Digger%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/v05SwcbdADZsf9I54w68i6OmYTR.png" tvg-id="",Disclosure Day (2026)
+https://v.tung.download/v/XHoYxCHv4fSA714rqTD_IoEE8U2G1_Aa/Disclosure.Day.2026.1080p.WEBRip.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4?dl=Disclosure%20Day%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/x5ugXdxdYxC559jk18wuz72fHWB.png" tvg-id="",Divergent (2014)
+https://v.tung.download/v/zJbxyTYAYsEfYXGXx-jyZHJhVEKdSo8B/Divergent.2014.720p.BluRay.x264.YIFY.mp4?dl=Divergent%20(2014).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/hlnyMaUxeFJTb3QL1hKpHwhWowC.png" tvg-id="",Dune (2021)
+https://v.tung.download/v/DBpUHM-SXgOdyeEVfm06wcEN03ev0DSk/Dune.2021.1080p.HDRip.X264-EVO.mkv?dl=Dune%20(2021).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/hWLa38bScpzdocm0ZTyywDbwV45.png" tvg-id="",Dune: Part Two (2024)
+https://v.tung.download/v/3aTG8WAPPNKOjTZJqrZnujMXI__oVIIT/Dune.Part.Two.2024.1080p.WEBRip.1600MB.DD5.1.x264-GalaxyRG.mkv?dl=Dune%20Part%20Two%20(2024).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/6h6lUgQ8XPWJXWCytbjyxlUXp6w.png" tvg-id="",Erin Brockovich (2000)
+https://v.tung.download/v/yV4Gae_2CHxdyfWeAI6sxdhtZ-AmxPgz/Erin.Brockovich.2000.BRRip.YIFY.mkv?dl=Erin%20Brockovich%20(2000).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wxGRKkxzdEntLkK5ulrw8co4T6.png" tvg-id="",Eternals (2021)
+https://v.tung.download/v/axkVd4apn0HnR6ZG7VtW1fWwwhudX1do/Eternals.2021.1080p.h264.Ac3.5.1.Ita.Eng.Sub.Ita.Eng-MIRCrew.mkv?dl=Eternals%20(2021).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/AsFDlONRL3fPH4w0DsjQ7rbtzh9.png" tvg-id="",Ghost Rider (2007)
+https://v.tung.download/v/Tba_DRp37P6k55kzwY5u6xk-wN-KGNYv/Ghost.Rider.2007.1080p.BluRay.x264.YIFY.mp4?dl=Ghost%20Rider%20(2007).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/tikZxXefORICSFaRxEJ01YEfOu1.png" tvg-id="",Guardians of the Galaxy (2014)
+https://v.tung.download/v/Cg8wOr1qh68nZ2T0BZiy9gbpb7uBOWAj/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264.YIFY.mp4?dl=Guardians%20of%20the%20Galaxy%20(2014).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/qammxyQhPXaXqEnPWMmnkllGrI7.png" tvg-id="",Havoc (2025)
+https://v.tung.download/v/9x7APm6ivR5H1VJdntSdf3Idbx2kyx5h/Havoc.2025.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4?dl=Havoc%20(2025).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/A6pUVs5WItvZ0c6zBdy63xo0yEY.png" tvg-id="",Hereafter (2010)
+https://v.tung.download/v/CIexn-Rd_7m2C4Yf-Tt6izsfxBpolE9m/Hereafter.2010.720p.BrRip.x264.YIFY.mp4?dl=Hereafter%20(2010).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/7cWM001WFA14GTOoiES83ZNnXCy.png" tvg-id="",Justice League (2017)
+https://v.tung.download/v/LtiTaQiwIKO_mVEOAybq97iExV7drWqM/Justice.League.2017.1080p.BluRay.x264-.YTS.AM..mp4?dl=Justice%20League%20(2017).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/qBtAryVKg11iEOmxeb31fxIHuvN.png" tvg-id="",Man of Steel (2013)
+https://v.tung.download/v/gvJ7E2qFTHuEkI-ZPTBAHJiYGMTQHS6g/Man.of.Steel.2013.1080p.BluRay.x264.YIFY.mp4?dl=Man%20of%20Steel%20(2013).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/14xhLGYXLjMW20dUvTBDynBrokp.png" tvg-id="",Mercy (2026)
+https://v.tung.download/v/kVA60ZaufAKdccQZ-5FNpv-6C7zvZQkX/Mercy.2026.1080p.WEBRip.x264.AAC5.1-.YTS.BZ..mp4?dl=Mercy%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/3bmbZtQJ50fLLF9dsrLPgGNXyfJ.png" tvg-id="",Minority Report (2002)
+https://v.tung.download/v/5968av_7uAvbI9nYsGThS5upZap3pb5k/Minority.Report.2002.720p.BluRay.x264.YIFY.mp4?dl=Minority%20Report%20(2002).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/2m7tssXcu9vF954U1xCWbhViqon.png" tvg-id="",No Sudden Move (2021)
+https://v.tung.download/v/JSydmbCcSBy-LwzgwDKHn1hAqiWiSX1w/No.Sudden.Move.2021.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4?dl=No%20Sudden%20Move%20(2021).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/dZmN2zjB1ehI6GxHs2DgXeSBeA6.png" tvg-id="",Oblivion (2013)
+https://v.tung.download/v/QqV3J90GqXtvhKjgBuSDIgZtBLmUHeVu/Oblivion.2013.1080p.BluRay.x264.YIFY.mp4?dl=Oblivion%20(2013).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/kpuNKsIzVbK3LDVo4iOJDAY0y7d.png" tvg-id="",Pulp Fiction (1994)
+https://v.tung.download/v/gtrv2b4lj4JPr-Oapeh4rwq0-UT8vfUG/Pulp.Fiction.1994.1080p.BrRip.x264.YIFY.mp4?dl=Pulp%20Fiction%20(1994).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/wq6CghGassDpvm13osEuENqrmz5.png" tvg-id="",Repo Men (2010)
+https://v.tung.download/v/k6M4D6Hk2gAlBHuX39a-mOt9CvqRxZHU/Repo.Men.2010.Unrated.1080p.BrRip.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/vMIJP6pOvzh6vZQ8SNSM4q4LlVA.png" tvg-id="",Resident Evil (2026)
+https://v.tung.download/v/7Yw3AVQJuvzCbN99qo_YYIOR_JD_InXX/Resident.Evil.2026.1080p.BluRay.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4?dl=Resident%20Evil%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/qMoKekvYqvnnN3WSMBUrnPXQOgq.png" tvg-id="",Spider-Man 3 (2007)
+https://v.tung.download/v/MSw2li6Givbi3nojScWSm911gHVkLlr0/Spider.Man.3.2007.1080p.BluRay.x264.YIFY.mp4?dl=Spider-Man%203%20(2007).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png" tvg-id="",Spider-Man: Brand New Day (2026)
+https://v.tung.download/v/hts2mQ1WxQLoK-NKokxZKHfuIKX3FDMj/Spider-Man.Brand.New.Day.2026.1080p.WEBRip.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/cuwSvMNJUV985tI8cfYAWt3OSkc.png" tvg-id="",Suburbicon (2017)
+https://v.tung.download/v/q6QbQRb_Nm4d5qk4iipn_TB9cA-8tJlI/Suburbicon.2017.1080p.BluRay.x264-.YTS.AG..mp4?dl=Suburbicon%20(2017).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/7gQc9y2EORn9pZhGtAEdlEbpcpz.png" tvg-id="",Superman (2025)
+https://v.tung.download/v/tPXrFHd0P03_sh6fFHKEzYGpOQMAKpnF/Superman.2025.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4?dl=Superman%20(2025).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/kLZbi3mLBsVmfGruJwEhB9anr8P.png" tvg-id="",Superman Returns (2006)
+https://v.tung.download/v/AjuRX2wYFGFLTX6sBvEw5X3SogUNudha/Superman.Returns.2006.1080p.MAX.WEB-DL.DDP5.1.H.264-GPRS.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/cYyXsXAR0meLfrT6Iv0M7zGJt75.png" tvg-id="",Terminator Salvation (2009)
+https://v.tung.download/v/xyUu-kf3-9J9_ePe1xzdopGYK_y8w0aK/Terminator.Salvation.DIRECTORS.CUT.2009.1080p.BrRip.x264.YIFY.mp4?dl=Terminator%20Salvation%20(2009).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/beVANyZAv6nwnGr079To5ODFos4.png" tvg-id="",The 5th Wave (2016)
+https://v.tung.download/v/3P2hL8sN0-XVtNyuo02Pg0PPczuYa6Bx/The.5th.Wave.2016.720p.BluRay.x264-.YTS.AG..mp4?dl=The%205th%20Wave%20(2016).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/2dlYmvmQ3qOV23BtWlHswQv5H7u.png" tvg-id="",The A-Team (2010)
 https://v.tung.download/v/3oHt4PUWeutvNJZO7VVffjteO7u3jYUh/The.A.Team.EXTENDED.2010.1080p.BrRip.x264.YIFY.mp4
-#EXTINF:-1 group-title="A-Z Kids Films 🧸" tvg-logo="https://image.tmdb.org/t/p/w500/d24UmuiXhAEkfQRvXce1Pr6U4K9.png" tvg-id="",Abominable (2019)
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/1vyNTKrptFXzcIomt6PvKMMrhWZ.png" tvg-id="",The Abyss (1989)
+https://media.tung.download/v/6NbPFT7qQfTx46Qvrj1ZPyOqNID4V99Z/The.Abyss.1989.Special.Cut.1080p.BluRay.HEVC.x265.5.1.BONE.mkv?qk=3&p=index.m3u8&early=1&c=1
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/uqsuusdP3JsvbSrylm7RqlHuqB2.png" tvg-id="",The Accountant (2016)
+https://v.tung.download/v/e0pYiewKc5cf4GwwrijDSJKXV3gbU7GY/The.Accountant.2016.2160p.4K.BluRay.x265.10bit.AAC5.1-.YTS.MX..mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/n4zshTv8HlHSzNrS1LS3a3Fz52p.png" tvg-id="",The Accountant² (2025)
+https://v.tung.download/v/BDpAjGJxCh7mDuR0xK3IfrK8hC0B_JxD/The.Accountant.2.2025.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/6TKX5iwwobqJu8F9OMwUGITY6H1.png" tvg-id="",The Adam Project (2022)
+https://v.tung.download/v/LDKpUsTo_0Zp5N-o0_oxOPkSq4L1L6qK/The.Adam.Project.2022.720p.WEBRip.x264.AAC-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/3Hp2HGSpEzpeiuG9wxWEGdISvW1.png" tvg-id="",The Addams Family (1991)
+https://v.tung.download/v/i88t4M9wiKN9tM-uo00KaUG-jmbAdJNv/The.Addams.Family.1991.Extended.1080P.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/9jvCiiG4tchxAYaX84MHZcvPDAT.png" tvg-id="",The Adjustment Bureau (2011)
+https://v.tung.download/v/6UUIOq0jUgY-elsZALPehiQZGi2YtS3T/The.Adjustment.Bureau.2011.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/54KlefGa3jzYgPPOXbGTY3OJXDn.png" tvg-id="",The Adventures of Priscilla Queen of the Desert (1994)
+https://v.tung.download/v/QnS0uXW2j2C0lRNu-iyFOogqxkz6MNqD/The.Adventures.Of.Priscilla.Queen.Of.The.Desert.1994.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/jhM1gO1CyqtIY6IvFMlQMdZH8ky.png" tvg-id="",The Aeronauts (2019)
+https://v.tung.download/v/5uDBJiw6ywkshZJwPjmJYaMSFx7p7i-h/The.Aeronauts.2019.1080p.WEBRip.x264-.YTS.LT..mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/t8uaVXoPYbRQjZoeHeC5AwPsB6C.png" tvg-id="",The Age of Adaline (2015)
+https://v.tung.download/v/6nke0B59aH7USlSQvCcgbNVo_igM0ncG/The.Age.of.Adaline.2015.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/5TMP5rrBequ9RTlXFbK8KeeW0j7.png" tvg-id="",The Age of Innocence (1993)
+https://v.tung.download/v/XJHA6N4cu6EqzgSrExJ4P3g3eCP0nXoj/The.Age.of.Innocence.1993.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/nO5Uix3Qr4WjOyU1BMPv0okyNWm.png" tvg-id="",The Dark Knight (2008)
+https://v.tung.download/v/uXpV_zGX47_fCLmDJcICfYlCx6mPRyHX/Batman.The.Dark.Knight.2008.1080p.BluRay.x264.YIFY.mp4?dl=The%20Dark%20Knight%20(2008).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/72ZnmaVExZ9FW2X7G7GuRoB3iw0.png" tvg-id="",The Dark Knight Rises (2012)
+https://v.tung.download/v/_DAUE7eef_DX9M4uNvUqHUgfY8r_c59B/The.Dark.Knight.Rises.2012.1080p.BluRay.x264.YIFY.mp4?dl=The%20Dark%20Knight%20Rises%20(2012).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/9DvA4oKaco5b0DlZOIkEXKAGinj.png" tvg-id="",The Flash (2023)
+https://v.tung.download/v/pJe4KGJtwN8vruqa7wa99pY3DXwl1waC/The.Flash.2023.1080p.WEBRip.DD5.1.x264-GalaxyRG.mkv?dl=The%20Flash%20(2023).mkv
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/kzuF8jo49x9a1dqQYPOqvfC9t1x.png" tvg-id="",The Further Mis-Adventures of Cliff Booth (2026)
+https://v.tung.download/v/d9BkcPOREvjfQA3bWiOSvQ-YL_fCQa5w/Untitled.Cliff.Booth.Movie.2026.1080p.WEBRip.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4?dl=THE%20FURTHER%20MIS-ADVENTURES%20OF%20CLIFF%20BOOTH%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/xm59EiW34gstON9KV3KldtSEBRn.png" tvg-id="",The Hummingbird Project (2019)
+https://v.tung.download/v/uoFAu9YbeYZ_X8bLPWRS9Q9CRJsXgkXW/The.Hummingbird.Project.2018.1080p.WEBRip.x264-.YTS.LT..mp4?dl=The%20Hummingbird%20Project%20(2019).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/fLiEU12qHCs2xP73OgLFVVObS1k.png" tvg-id="",The Marvels (2023)
+https://v.tung.download/v/UfzzrI3xnUosxuzU_n2nf8fRw49PS_wN/The.Marvels.2023.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4?dl=The%20Marvels%20(2023).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/kX6ZX4GL7km04332caiOVapR2lb.png" tvg-id="",The Odyssey (2026)
+https://v.tung.download/v/YgDTKDVCQb2jJOPdisob-9VkAfTvM95b/The.Odyssey.2026.1080p.WEBRip.x264.AAC5.1-.YTS.GG.-.YTS.BZ..mp4?dl=The%20Odyssey%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/bYEgKXNr6TtRK6rPGf5VmEhn2YP.png" tvg-id="",The Rip (2026)
+https://v.tung.download/v/5NSC5B_IrOdiAyL7kmKfFi8YUaRQ0jqq/The.Rip.2026.1080p.WEBRip.x264.AAC5.1-.YTS.BZ..mp4?dl=The%20Rip%20(2026).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/6hBVMofGYDOC20yYiQeOnuHmK9d.png" tvg-id="",The Terminator (1984)
+https://v.tung.download/v/vIfzT19V6IgaoXBAWfLMUHesZ8zGC2Fl/The.Terminator.1984.1080p.BRrip.x264.GAZ.YIFY.mp4?dl=The%20Terminator%20(1984).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/oYPujRHVpD8OB1D6sjcAQ3vXX4L.svg" tvg-id="",The Untouchables (1987)
+https://v.tung.download/v/4qccitVXI-RDFPwje2i7RA85_aX5-n1m/The.Untouchables.1987.720p.BrRip.x264.BOKUTOX.YIFY.mp4?dl=The%20Untouchables%20(1987).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/uoc6Y77GtrLNgYzAlZCPkAHrlvI.png" tvg-id="",War of the Worlds (2005)
+https://v.tung.download/v/aJx8f7uQa5D7KVHDuJ-AH-e0FoMMwx6u/War.of.the.Worlds.2005.1080p.BluRay.x264.YIFY.mp4?dl=War%20of%20the%20Worlds%20(2005).mp4
+#EXTINF:-1 group-title="🍿 A-Z Films" tvg-logo="https://image.tmdb.org/t/p/w500/gHfais4McGyqMXk0vNM5ki4MSyn.svg" tvg-id="",World War Z (2013)
+https://v.tung.download/v/hazzAl32162NDGanQEOqLOgmd8NYhzCy/World.War.Z.2013.Extended.1080p.AMZN.WEB-DL.DDP.5.1.H.264-PiRaTeS.mkv?dl=World%20War%20Z%20(2013).mkv
+#EXTINF:-1 group-title="📽️ A-Z Classic Cinema" tvg-logo="https://image.tmdb.org/t/p/w500/4Kk9174XOCji46GUgHL0qgUDEUa.png" tvg-id="",The African Queen (1952)
+https://v.tung.download/v/750EdE7n2g2EevrRaQlcGMdq9WXYKF0t/The.African.Queen.1951.720p.BluRay.x264-.YTS.AG..mp4
+#EXTINF:-1 group-title="📽️ A-Z Classic Cinema" tvg-logo="https://image.tmdb.org/t/p/w500/l87KEDNn0NHZ5CPlfBnYn4JVtl3.png" tvg-id="",The Adventures of Robin Hood (1938)
+https://v.tung.download/v/ltly8dzD_C_cESSUkw3ua9h16cuqn9GX/The.Adventures.Of.Robin.Hood.1938.1080p.BluRay.x264.AAC-.YTS.MX..mp4
+#EXTINF:-1 group-title="📽️ A-Z Classic Cinema" tvg-logo="https://image.tmdb.org/t/p/w500/wX2dujnYBL1FCyLwYvPSZMvLE76.png" tvg-id="",Ace in the Hole (1951)
+https://v.tung.download/v/1Ob1YZ-trPMDIJgqdk5s4XoV-AntbbK4/Ace.in.the.Hole.1951.1080p.BluRay.x264.YIFY.mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/d24UmuiXhAEkfQRvXce1Pr6U4K9.png" tvg-id="",Abominable (2019)
 https://v.tung.download/v/3nSxKsWM0lSd6uVyygXgvVo7GdRhQV9-/Abominable.2019.1080p.WEBRip.x264-.YTS.LT..mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/iMmXW6fRZBSXQ6kmoOWK5KksXpS.png" tvg-id="",Agent Cody Banks (2003)
+https://v.tung.download/v/bWTXNOAYCNIrbfrSqOEH9lH9JCe8AXey/Agent.Cody.Banks.2003.1080p.BluRay.x264-.YTS.AG..mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/nYWnPUdktgzxSXufNVE1JTH746m.png" tvg-id="",Aladdin (1992)
+https://v.tung.download/v/TNOwsmLtvCCABCJ6okc8ftkoMNIoiAb3/Aladdin.1992.AC3.5.1.ITA.ENG.1080p.H265.sub.ita.eng.Sp33dy94-MIRCrew.mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/1zxVrk9T2TZhWUfy8n00lOc2htB.png" tvg-id="",Aladdin (2019)
+https://v.tung.download/v/El_3Jy2ybST08JZ9k3IAPaNuv4hvie1d/Aladdin.2019.1080p.BluRay.10bit.HEVC.6CH-MkvCage.com.mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/zZr768PgVqcOQIIdSuX82LsmM9w.png" tvg-id="",Aladdin and the King of Thieves (1996)
+https://v.tung.download/v/awkTACTz04yF1Tz3wQMzXud8-aakYmgC/Aladdin.and.the.King.of.Thieves.1996.MULTI.1080p.DSNP.WEB-DL.AAC2.0.x264-AndreMor.mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/8pseoCdKLhQ2616RE9QbzD0NgYp.png" tvg-id="",Alexander and the Terrible, Horrible, No Good, Very Bad Day (2014)
+https://media.tung.download/v/O6Ot7OUxPCnboYkGNNXqi8Yf_j6RCdWG/Alexander..Revisited.The.Final.Cut.2004..BrRip.720p.x264.YIFY?qk=3&p=3.m4s&c=1
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/latw9ZuHTWEMAEU7sjg3Dopx3aZ.png" tvg-id="",Bolt (2008)
+https://v.tung.download/v/ymP1Pd73tBo2P57OGUYHmgvWzih2nm_9/Bolt.2008.1080p.BluRay.x264.YIFY.mp4?dl=Bolt%20(2008).mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/hrAeReyKsy89ue9bMWKuTJ57GGz.png" tvg-id="",Despicable Me (2010)
+https://v.tung.download/v/kyEC3E6Oq5K5Iu0Y0MLcaGTluMhg8eaQ/Despicable.Me.2010.1080p.BluRay.x264.YIFY.mp4?dl=Despicable%20Me%20(2010).mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/hR8WxgpL7rkC8VpNLqHdYYIWyW1.png" tvg-id="",Peter Rabbit (2018)
+https://v.tung.download/v/waYYjg3aWNOEVvbp-mOcF_oqzRqNjOsu/peter.rabbit.2018.720p.bluray.x264-nezu.mkv?dl=Peter%20Rabbit%20(2018).mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/rAzye8dwApe0sGoUFisrvMHgG3Y.png" tvg-id="",The Addams Family (2019)
+https://v.tung.download/v/4Fb7wv8H79sBachjGs4J5up2J2RFVY38/The.Addams.Family.2019.1080p.BluRay.x264-.YTS.LT..mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/dvqiFkHsaKILej9EpPlXfk6FHwO.png" tvg-id="",The Addams Family 2 (2021)
+https://v.tung.download/v/pJq1vQeieOaOMRrkCcBCvxZN3zEVvnrj/The.Addams.Family.2.2021.1080p.WEBRip.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/bXjcFJtG4ejGYXuzXj0mwdc5Sl9.png" tvg-id="",The Adventures of Baron Munchausen (1988)
+https://v.tung.download/v/l5c4_PSHCE11StyKsbIuDTg-UOe1z5li/The.Adventures.Of.Baron.Munchausen.1988.Remastered.1080p.BluRay.HEVC.x265.5.1.BONE.mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/50q9JiWCJDI62zF9CxxAZV3dAtV.png" tvg-id="",The Adventures of Sharkboy and Lavagirl (2005)
+https://v.tung.download/v/JPn-OqqrZ4G-7XOlstD3x5xegwiJPZHp/The.Adventures.of.Sharkboy.and.Lavagirl.2005.1080p.BluRay.DDP.5.1.H.265-EDGE2020.mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/kZ4CFusx1gy1bomvqIaZOXCTfiz.png" tvg-id="",The Adventures of Tintin (2011)
+https://v.tung.download/v/M2dZcDcJMWI1ATLBYxnHPCNzsf4fQ9L3/The.Adventures.of.Tintin.2011.1080p.BluRay.x264.YIFY.mp4?dl=The%20Adventures%20of%20Tintin%20(2011).mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/4ClQ9oVQzTIaOp0twxhXrrIGWap.png" tvg-id="",The Boss Baby (2017)
+https://v.tung.download/v/jy5R9TJz-dj3kETHjWNg-SQTS8kS7tl7/Sonic.The.Hedgehog.3.2024.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4?dl=Sonic%20the%20Hedgehog%203%20(2024).mp4
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/2kTDt0uOb4xQzvw1h8ZRufoXNCX.png" tvg-id="",The Lego Movie (2014)
+https://v.tung.download/v/o1C9WXCw0AXPMBERWA4VgaIvjfOcMs5j/The.Lego.Movie.2014.1080p.DUAL.DSNP.WEB-DL.x264.EAC3.5.1.-.HdT.mkv?dl=The%20Lego%20Movie%20(2014).mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/xvXJfGKjHHe1m4Usye198DCw7iJ.png" tvg-id="",The Wild Robot (2024)
+https://v.tung.download/v/dwjSvx60Vqeeh03Jvjz6kFU08RHNlPlo/The.Wild.Robot.2024.FullHD.1080p.H264.Ita.Eng.AC3.5.1.Multisub.realDMDJ.mkv?dl=The%20Wild%20Robot%20(2024).mkv
+#EXTINF:-1 group-title="🧸 A-Z Kids Films" tvg-logo="https://image.tmdb.org/t/p/w500/or2QKvglvmyl1e18Km6ngdHjNTJ.png" tvg-id="",Tom & Jerry (2021)
+https://v.tung.download/v/6U10w9AFwmDtPLtvjo_TICGDVxERBWd2/Tom.and.Jerry.2021.1080p.h264.Ac3.5.1.Ita.Eng.Sub.Ita.Eng-MIRCrew.mkv?dl=Tom%20%26%20Jerry%20(2021).mkv
+#EXTINF:-1 group-title="🎄 Christmas Films" tvg-logo="https://image.tmdb.org/t/p/w500/iBtfiGQXX1p52i2jzsYixKxZEyF.png" tvg-id="",Home Alone (1990)
+https://v.tung.download/v/gbxhQjh9oe3LWPG2hodO46BOV4_kgE3h/Home.Alone.1990.1080p.BluRay.1400MB.DD5.1.x264-GalaxyRG.mkv?dl=Home%20Alone%20(1990).mkv
+#EXTINF:-1 group-title="💥 Anime" tvg-logo="https://image.tmdb.org/t/p/w500/7AXu8WBqPJY9CqAk5o2EutLZA59.png" tvg-id="",Akira (1988)
+https://v.tung.download/v/HGYyhwjuRZ_UavHm8EKny8GiJsW3659Q/Akira.1988.JAPANESE.REPACK.1080p.BluRay.x264.AAC5.1-.YTS.MX..mp4
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E1 | The Sword (1)
+https://v.tung.download/v/jB3UsNa3p4mDe6nAgcpSAUAI3FZ0vHa9/She-Ra.and.the.Princesses.of.Power.2018.-.S01E01.-.The.Sword.Part.1.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E01.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E10 | The Beacon
+https://v.tung.download/v/tgmKHdXB4mjUXjrOdRCsBUTX0snWUb4l/She-Ra.and.the.Princesses.of.Power.2018.-.S01E10.-.The.Beacon.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E10.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E11 | Promise
+https://v.tung.download/v/zTrhKuQQO5mpY9BDzlv3XIo_V1SRDHDY/She-Ra.and.the.Princesses.of.Power.2018.-.S01E11.-.Promise.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E11.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E12 | The Battle of Bright Moon
+https://v.tung.download/v/owbM7bUS5NsqdOB6x4xINeDLrD_L7mUy/She-Ra.and.the.Princesses.of.Power.S01E13.720p.NF.WEBRip.x264-GalaxyTV.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E13.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E2 | The Sword (2)
+https://v.tung.download/v/w9KYj7bby6r7MUQRVj_PRojOFhG5IZDy/She-Ra.and.the.Princesses.of.Power.2018.-.S01E02.-.The.Sword.Part.2.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E02.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E3 | Razz
+https://v.tung.download/v/FETOYwQ8fDhxU352fgnQgZDNfQvPZOZo/She-Ra.and.the.Princesses.of.Power.S01E03.720p.NF.WEBRip.x264-GalaxyTV.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E03.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E4 | Flowers for She-Ra
+https://v.tung.download/v/6FnkDbNA-RIeMWGVE_FXI-U07ZvfdU_m/She-Ra.and.the.Princesses.of.Power.S01E04.720p.NF.WEBRip.x264-GalaxyTV.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E04.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E5 | The Sea Gate
+https://v.tung.download/v/P7inqE2to3VjMLF-i0FWIJSZ7x5jsBkK/She-Ra.and.the.Princesses.of.Power.S01E05.The.Sea.Gate.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E05.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E6 | System Failure
+https://v.tung.download/v/eDh71pzEnw1lGnV_EuijULiHFogZ2SU2/She-Ra.and.the.Princesses.of.Power.S01E06.720p.NF.WEBRip.x264-GalaxyTV.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E06.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E7 | In the Shadows of Mystacor
+https://v.tung.download/v/41qghxDxCNsF6iAweeaoOJ9P_mDBiHzW/She-Ra.and.the.Princesses.of.Power.S01E07.720p.NF.WEBRip.x264-GalaxyTV.mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E07.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E8 | Princess Prom
+https://v.tung.download/v/UmfwQpxAROyvYw0vzEsacbmQ3I40hQw4/She-Ra.and.the.Princesses.of.Power.2018.-.S01E08.-.Princess.Prom.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E08.mkv
+#EXTINF:-1 group-title="She-Ra and the Princess of Power (2018) | 📺" tvg-logo="https://image.tmdb.org/t/p/w500/8qjQegggemOjKJgtEofKZ6jwfxU.png" tvg-id="",S1 E9 | No Princess Left Behind
+https://v.tung.download/v/JGqACfj4CdfyZ1OgJ7zFvZnYJNTwePRj/She-Ra.and.the.Princesses.of.Power.2018.-.S01E09.-.No.Princess.Left.Behind.1080p.NF.WEB-DL.x265.t3nzin..mkv?dl=She-Ra%20and%20the%20Princesses%20of%20Power%20S01E09.mkv
