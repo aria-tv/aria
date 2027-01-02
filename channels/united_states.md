@@ -65,7 +65,7 @@
 | 61 | Nickelodeon | [>](http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/Nickelodeon.us.png"/> | &nbsp; | unstable |
 | 62 | Disney Channel | [>](https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8i8pDKWYEK3Dls4V5wd26y4/ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/DisneyChannel.us.png"/> | &nbsp; | unstable |
 | 63 | Discovery Family (DFC) | [>](http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/57347) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/DiscoveryFamilyChannel.us.png"/> | &nbsp; | not-working |
-| 64 | BYU TV | [>](http://128.230.54.128:5004/auto/v64.1) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/BYUtv.us.png"/> | &nbsp; | not-working |
+| 64 | BYU TV | [>](https://sxcce.dpdns.org/live/1523907.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/BYUtv.us.png"/> | &nbsp; | unstable |
 | 65 | Nick Jr. | [>](https://cms.futuretvnow.com:443/play/GtESHmVI5cl7mXG7iLuUxCRqqVOwYCOC0elzH49T3aI/ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/NickJr.us.png"/> | &nbsp; | unstable |
 | 66 | Disney XD | [>](https://cms.futuretvnow.com:443/play/juMIaHKnoxeCs6iM6-tl8ttZjD7Uw35ibFyG9u9o38w/ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/DisneyXD.us.png"/> | &nbsp; | stable |
 | 67 | Game Show Network | [>](https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/GameShowNetwork.us.png"/> | &nbsp; | unstable |
@@ -198,5 +198,12 @@
 | 194 | American Heroes Channel | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235422.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/american-heroes-channel-us.png"/> | &nbsp; | unstable |
 | 195 | MTV U | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235505.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-u-us.png"/> | &nbsp; | unstable |
 | 196 | MTV Classics | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235503.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png"/> | &nbsp; | unstable |
-| 197 | Animal Planet | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png"/> | &nbsp; | unstable |
-| 198 | Pop | [>](https://sxcce.dpdns.org/live/2211.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/Pop.us.png"/> | &nbsp; | unstable |
+| 197 | Animal Planet | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/animal-planet-us.png"/> | &nbsp; | unstable |
+| 198 | Pop | [>](https://sxcce.dpdns.org/live/2211.m3u8) | <img height="20" src="tps://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pop-us.png"/> | &nbsp; | unstable |
+| 199 | Tr3s | [>](https://sxcce.dpdns.org/live/4136.m3u8) | <img height="20" src="https://www.infinitydish.com/wp-content/uploads/2021/03/TR3S.png"/> | &nbsp; | unstable |
+| 200 | Axs TV | [>](https://sxcce.dpdns.org/live/2205.m3u8) | <img height="20" src="https://hd-report.com/wp-content/uploads/2020/11/axs-tv-app-logo.png"/> | &nbsp; | unstable |
+| 201 | NFL Network | [>](https://sxcce.dpdns.org/live/32110.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-network-us.png"/> | &nbsp; | unstable |
+| 202 | NFL Redzone (Regular season from September 13th -January 10th) | [>](https://sxcce.dpdns.org/live/879247.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-redzone-us.png"/> | &nbsp; | unstable |
+| 203 | Golf Channel | [>](https://sxcce.dpdns.org/live/32108.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/golf-channel-us.png"/> | &nbsp; | unstable |
+| 204 | Tennis Channel | [>](https://sxcce.dpdns.org/live/32128.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tennis-channel-us.png"/> | &nbsp; | unstable |
+| 204 | RFD-TV | [>](https://sxcce.dpdns.org/live/32103.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/rfd-tv-us.png"/> | &nbsp; | unstable |
