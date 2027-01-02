@@ -687,8 +687,8 @@ http://theariatv.github.io/channeldead.mp4
 https://m3usmart4k.gojo45749.workers.dev/?id=2642
 #EXTINF:-1 tvg-id="FXX.Networks.Canada.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FXX.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",FXX West
 http://theariatv.github.io/channeldead.mp4
-#EXTINF:-1 tvg-id="Fox.Sports.Racing.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FoxSportsRacing.ca.png" group-title="Canada 🇨🇦" tvg-status="not-working",Fox Sports Racing
-http://theariatv.github.io/channeldead.mp4
+#EXTINF:-1 tvg-id="Fox.Sports.Racing.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/FoxSportsRacing.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Fox Sports Racing
+https://sxcce.dpdns.org/live/984012.m3u8
 #EXTINF:-1 tvg-id="Game.TV.ca" tvg-logo="https://cdn.iptvboss.pro/logos/Canada/GameTVCanada.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Game TV
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/27818.m3u8
 #EXTINF:-1 tvg-id="Game.Plus.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/game-plus-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Game+
@@ -757,12 +757,12 @@ http://vca.easy747.com/live/IptvConek007/Y82CTH1/30406.m3u8
 http://dsaiiiilllliillsad.cdnip.online:8080/14022026/KioAAlYHfn/44257?play_token=w1FBEibE6k
 #EXTINF:-1 tvg-id="REV.TV.HDTV.(Canada).(REVHD).ca" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s106713_h15_ab.png" group-title="Canada 🇨🇦" tvg-status="not-working",Rev TV
 http://theariatv.github.io/channeldead.mp4
-#EXTINF:-1 tvg-id="Rewind.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Rewind_CA.svg/revision/latest?cb=20220218191050" group-title="Canada 🇨🇦" tvg-status="not-working",Rewind TV
-http://theariatv.github.io/channeldead.mp4
+#EXTINF:-1 tvg-id="Rewind.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e4/Rewind_CA.svg/revision/latest?cb=20220218191050" group-title="Canada 🇨🇦" tvg-status="unstable",Rewind TV
+https://sxcce.dpdns.org/live/92387.m3u8
 #EXTINF:-1 tvg-id="Showcase.Canada.ca" tvg-logo="https://media.starlite.best/showcase.canada.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Showcase
 https://m3usmart4k.gojo45749.workers.dev/?id=2561
 #EXTINF:-1 tvg-id="Silver.Screen.Classics.ca" tvg-logo="https://media.starlite.best/silver.screen.classics.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Silver Screen Classic
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29315.ts
+https://sxcce.dpdns.org/live/31833.m3u8
 #EXTINF:-1 tvg-id="slice.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/slice-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Slice
 https://m3usmart4k.gojo45749.workers.dev/?id=2680
 #EXTINF:-1 tvg-id="Smithsonian.Channel.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/smithsonian-channel-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Smithsonian Channel
@@ -820,7 +820,7 @@ http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=904212&extension=
 #EXTINF:-1 tvg-id="TVO.Toronto.ON.ca" tvg-logo="https://i.ibb.co/cXNyTPHW/TVOntario-2022.png" group-title="Canada 🇨🇦" tvg-status="unstable",TVO
 https://m3usmart4k.gojo45749.workers.dev/?id=2682
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/UC-LOGO-90px.png/revision/latest?cb=20231213194918" group-title="Canada 🇨🇦" tvg-status="unstable",Univision Canada
-http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=1423363&extension=ts&play_token=KTesRam0An
+https://sxcce.dpdns.org/live/31420.m3u8
 #EXTINF:-1 tvg-id="USA.Network.(CAN).ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/usa-network-ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",USA Network
 https://359.tangi.st/live/richardbryan/jEVQ3xBPRP/671953.m3u8
 #EXTINF:-1 tvg-id="Vision.TV.Eastern.ca" tvg-logo="https://media.starlite.best/vision.tv.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Vision TV
@@ -918,13 +918,13 @@ http://vca.easy747.com/live/IptvConek007/Y82CTH1/106704.m3u8
 #EXTINF:-1 tvg-id="bravo.canada.ca" tvg-logo="https://media.starlite.best/bravo.canada.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Bravo
 http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/29370.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://hollywoodsuite.ca/build/assets/70s-movies-logo-DlqznX7p.svg" group-title="Canada 🇨🇦" tvg-status="unstable",Hollywood Suite 70s+
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/50300.ts
+https://sxcce.dpdns.org/live/31700.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://hollywoodsuite.ca/build/assets/80s-90s-movies-D_e5Lu-3.svg" group-title="Canada 🇨🇦" tvg-status="unstable",Hollywood Suite 80s & 90s
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/50301.ts
+https://sxcce.dpdns.org/live/31699.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://hollywoodsuite.ca/build/assets/2000s-movies-Bml_nujT.svg" group-title="Canada 🇨🇦" tvg-status="unstable",Hollywood Suite 2000s
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/50302.ts
+https://sxcce.dpdns.org/live/31698.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://hollywoodsuite.ca/build/assets/2010s-movies-l1Uk349B.svg" group-title="Canada 🇨🇦" tvg-status="unstable",Hollywood Suite 2010s+
-http://etvserv.xyz:55337/live/x27dCAFFz/bhV0eTo972/50299.ts
+https://sxcce.dpdns.org/live/31697.m3u8
 #EXTINF:-1 tvg-id="Noovo.(CFJP).Montreal.QC.ca" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s15696_h15_ac.png" group-title="Canada 🇨🇦" tvg-status="unstable",Noovo
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:14:B4:DD&stream=900637&extension=ts&play_token=s4gzg8nuEQ
 #EXTINF:-1 tvg-id="tele.quebec.civq.quebec.ca" tvg-logo="https://media.starlite.best/tele.quebec.civq.quebec.ca.png" group-title="Canada 🇨🇦" tvg-status="unstable",Tele Québec
