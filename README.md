@@ -25,24 +25,34 @@ ARIA is a **website and playlist directory**, not a standalone streaming applica
 
 Regional IPTV playlists are stored in [stable/](./stable/) and [aria+/](./aria%2B/). Availability varies; an endpoint marked stable is not a guarantee of playback.
 
+## Playlist statistics
+
+<!-- ARIA-STATS:START -->
+Statistics will appear after the first successful **Update Playlist Statistics** workflow run.
+<!-- ARIA-STATS:END -->
+
+Counts describe listed entries from the repository, not verified playback or individual movie/series counts. They are updated by GitHub Actions every six hours and can also be refreshed manually.
+
 ## Website features
 
 - Browse separate IPTV and VOD collections in list or grid view.
 - Find channels and titles with search, region/group filters, status filters and alphabetical sorting.
 - Star entries to keep favorites on the current browser. No account or app installation is needed. Favorites do not sync across devices.
 - See playlist source-change dates, successful workflow history and estimated scheduled checks.
+- View the latest IPTV health-check and VOD sync results in the service-status panel.
 - Download playlists, copy stream URLs and report broken entries.
 
 ## Automation
 
-The VOD service uses the existing `playlists/fast.m3u` path, `update-fast.yml` workflow and `M3U4U_FAST_URL` secret for backward compatibility. The workflow still appears under its legacy name.
+The VOD service uses the existing `playlists/fast.m3u` path, `update-fast.yml` workflow and `M3U4U_FAST_URL` secret for backward compatibility. The workflow is displayed as **ARIA VOD - Playlist Sync**.
 
 | Workflow | Purpose |
 |---|---|
 | [Generate M3U Playlists](./.github/workflows/generate_playlists.yml) | Builds IPTV playlists from the channel directory. |
 | [Check IPTV Streams](./.github/workflows/check-streams.yml) | Daily endpoint checks and playlist regeneration when statuses change. |
 | [Sync M3U to Markdown](./.github/workflows/update_playlist.yml) | Synchronizes IPTV source records and playlists on its configured triggers. |
-| [ARIA FAST – Playlist Sync](./.github/workflows/update-fast.yml) | Refreshes the VOD playlist from M3U4U every six hours; manual runs are also available. |
+| [ARIA VOD – Playlist Sync](./.github/workflows/update-fast.yml) | Refreshes the VOD playlist from M3U4U every six hours; manual runs are also available. |
+| [Update Playlist Statistics](./.github/workflows/update-stats.yml) | Refreshes the README counts from the published playlist files every six hours, or on demand. |
 
 View recent jobs in [GitHub Actions](https://github.com/aria-tv/aria/actions). Scheduled jobs can be delayed. Endpoint checks do not guarantee that a channel plays.
 

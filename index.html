@@ -485,6 +485,19 @@
         @media(prefers-color-scheme:light) {
             .brand-logo img,.logo-heading .heading-logo { background:#111114; border-radius:6px; padding:.3rem; }
         }
+
+        .service-status-panel { margin: 1rem 0; background:var(--header-bg); border:1px solid var(--border-color); border-radius:14px; padding:1rem; }
+        .service-status-panel h2 { font-size:1.05rem; margin:0 0 .75rem; }
+        .service-status-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:.75rem; }
+        .service-status-card { background:var(--bg-color); border:1px solid var(--border-color); border-radius:10px; padding:.85rem; min-width:0; }
+        .service-status-title { display:flex; justify-content:space-between; gap:.5rem; align-items:center; flex-wrap:wrap; margin-bottom:.4rem; font-weight:700; }
+        .service-status-state { display:inline-flex; align-items:center; gap:.4rem; font-size:.78rem; font-weight:600; color:var(--text-color); }
+        .service-status-state::before { content:''; width:.6rem; height:.6rem; border-radius:50%; background:#9ca3af; }
+        .service-status-state[data-tone="success"]::before { background:#22c55e; }
+        .service-status-state[data-tone="warning"]::before { background:#eab308; }
+        .service-status-state[data-tone="failure"]::before { background:#ef4444; }
+        .service-status-detail { font-size:.82rem; color:var(--muted-text-color); line-height:1.5; margin:0; }
+        .service-status-panel > small { display:block; margin-top:.75rem; color:var(--muted-text-color); }
         .freshness { background:var(--bg-color); border:1px solid var(--border-color); border-radius:12px; padding:1rem; margin:1rem 0; }
         .freshness h3 { font-size:.9rem; margin:0 0 .65rem; }
         .freshness-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.8rem 1.2rem; margin:0; }
@@ -843,6 +856,57 @@
             </section>;
         };
 
+
+        // Only reports the latest public GitHub Actions run, not stream playback.
+        const SERVICE_JOBS = [
+            {id:'iptv', name:'ARIA IPTV', detail:'Stream checker', file:'check-streams.yml'},
+            {id:'vod', name:'ARIA VOD', detail:'Playlist sync', file:'update-fast.yml'}
+        ];
+        const describeRun = (run) => {
+            if (!run) return ['Unavailable','neutral'];
+            if (['in_progress','queued','requested','waiting','pending'].includes(run.status)) return ['Running / queued','warning'];
+            if (run.status !== 'completed') return ['Unknown status','neutral'];
+            if (run.conclusion === 'success') return ['Last run succeeded','success'];
+            if (['failure','timed_out','action_required','startup_failure'].includes(run.conclusion)) return ['Needs attention','failure'];
+            if (['cancelled','skipped','neutral','stale'].includes(run.conclusion)) return ['Run '+run.conclusion,'warning'];
+            return ['Unknown result','neutral'];
+        };
+        const ServiceStatus = () => {
+            const [runs,setRuns] = useState(null);
+            useEffect(() => {
+                let active = true;
+                const refresh = async () => {
+                    const result = await Promise.all(SERVICE_JOBS.map(async job => {
+                        const data = await metadataRequest('/actions/workflows/'+job.file+'/runs?branch=main&per_page=1');
+                        if (data && Array.isArray(data.workflow_runs) && data.workflow_runs.length === 0) return {noRuns:true};
+                        return data?.workflow_runs?.[0] || null;
+                    }));
+                    if (active) setRuns(result);
+                };
+                refresh();
+                const timer = setInterval(refresh, 5*60*1000);
+                return () => {active=false;clearInterval(timer);};
+            },[]);
+            return <section className="service-status-panel" aria-label="ARIA service status" aria-live="polite">
+                <h2>Service status</h2>
+                <div className="service-status-grid">
+                    {SERVICE_JOBS.map((job,i) => {
+                        const run = runs?.[i];
+                        const [label,tone] = runs===null ? ['Checking…','neutral'] : run?.noRuns ? ['No runs yet','neutral'] : describeRun(run);
+                        const when = validDate(run?.updated_at);
+                        const history = REPO+'/actions/workflows/'+job.file;
+                        const link = Number.isSafeInteger(run?.id) && run.id > 0 ? REPO+'/actions/runs/'+run.id : history;
+                        return <article className="service-status-card" key={job.id}>
+                            <div className="service-status-title"><span>{job.name}</span><span className="service-status-state" data-tone={tone}>{label}</span></div>
+                            <p className="service-status-detail">{job.detail}{when && <> · <time dateTime={when}>{displayDate(when)}</time></>}</p>
+                            <p className="service-status-detail"><a className="text-link" href={link} target="_blank" rel="noopener noreferrer">{run?.id ? 'View latest run' : 'View workflow history'}</a></p>
+                        </article>;
+                    })}
+                </div>
+                <small>Latest GitHub Actions results. A successful run does not guarantee every stream is available. Checks refresh approximately every five minutes while this page is open.</small>
+            </section>;
+        };
+
         const Wordmark = ({fast = false, compact = false}) => {
             const [failed,setFailed] = useState(false);
             if (failed) return <span>{fast?'ARIA VOD':'Aria'}</span>;
@@ -971,6 +1035,7 @@
                         ))}
                     </div>
                     <main>
+                            <ServiceStatus />
                             <section className="project-info">
                                 <h2>{isFast ? 'VOD playlist' : 'IPTV playlists'}</h2>
                                 <p>{isFast ? 'The VOD playlist is synchronized from M3U4U through GitHub Actions. Title availability may vary.' : 'Download a playlist for your compatible IPTV player, or browse the channels below.'}</p>
