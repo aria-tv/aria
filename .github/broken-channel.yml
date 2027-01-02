@@ -1,0 +1,60 @@
+name: Report a broken channel
+description: Report an unavailable channel or incorrect channel information.
+title: "[Broken channel]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping maintain ARIA. Check whether a similar issue is open first.
+        Issues are public. Do not include private playlist URLs, login details, tokens or subscription credentials.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options:
+        - ARIA IPTV (aria.m3u)
+        - ARIA IPTV (aria+.m3u)
+        - ARIA FAST
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: channel
+    attributes:
+      label: Channel name
+      placeholder: Enter the channel name exactly as listed.
+    validations:
+      required: true
+  - type: input
+    id: group
+    attributes:
+      label: Country, region or FAST group
+      placeholder: Region or group shown in ARIA
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Stream unavailable
+        - Incorrect channel or logo
+        - Duplicate listing
+        - Incorrect region or group
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain what happened, when you noticed it and which browser or player you used. Redact any private information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for an existing report and removed sensitive information.
+          required: true
