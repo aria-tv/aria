@@ -1,13 +1,13 @@
 # Contributing to ARIA
 
-Thank you for helping improve ARIA IPTV and FAST. ARIA is a community-maintained website and playlist directory.
+Thank you for helping improve ARIA IPTV and VOD. ARIA is a community-maintained website and playlist directory.
 
 ## Report or suggest an improvement
 
 Open the [issue chooser](https://github.com/aria-tv/aria/issues/new/choose) and select the appropriate form:
 
 - **Report a broken channel** — name, region or group, affected service and what went wrong.
-- **Suggest an authorized channel** — official source, redistribution permission, channel information and optional authorized public stream URL.
+- **Suggest an authorized channel** — official/unoffical source for said channel, redistribution permission, channel information and optional authorized public stream URL.
 - **Website or automation bug** — steps to reproduce, expected behavior, actual behavior and an optional public workflow run link.
 
 Please search existing issues before creating a new one.
