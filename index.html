@@ -3,23 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARIA | IPTV & FAST</title>
-    <meta name="description" content="Browse ARIA IPTV and FAST playlists.">
+    <title>ARIA | IPTV & VOD</title>
+    <meta name="description" content="Browse ARIA live television and on-demand playlists.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Aria">
-    <meta property="og:title" content="ARIA | IPTV & FAST">
-    <meta property="og:description" content="Browse ARIA IPTV and FAST playlists.">
+    <meta property="og:title" content="ARIA | IPTV & VOD">
+    <meta property="og:description" content="Browse ARIA live television and on-demand playlists.">
     <meta property="og:url" content="https://aria.5x0.org/">
     <meta property="og:image" content="https://aria.5x0.org/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Aria — curated IPTV channels from around the world">
+    <meta property="og:image:alt" content="ARIA — live television and on-demand directory">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ARIA | IPTV & FAST">
-    <meta name="twitter:description" content="Browse live IPTV and FAST channels from ARIA.">
+    <meta name="twitter:title" content="ARIA | IPTV & VOD">
+    <meta name="twitter:description" content="Browse live IPTV and on-demand titles from ARIA.">
     <meta name="twitter:image" content="https://aria.5x0.org/og-image.png">
-    <meta name="twitter:image:alt" content="Aria — curated IPTV channels from around the world">
+    <meta name="twitter:image:alt" content="ARIA — live television and on-demand directory">
     <meta name="theme-color" content="#09090b">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -480,7 +480,7 @@
         .brand-logo img { display:block; width:104px; height:auto; object-fit:contain; }
         .hero-layout h1.logo-heading { display:flex; align-items:center; flex-wrap:wrap; gap:.6rem; margin-bottom:.8rem; color:var(--text-color); background:none; -webkit-text-fill-color:initial; }
         .logo-heading .heading-logo { display:block; width:clamp(145px,22vw,260px); max-width:100%; height:auto; object-fit:contain; }
-        .logo-heading .heading-logo.fast-wordmark { width:clamp(200px,29vw,340px); }
+        .logo-heading .heading-logo.fast-wordmark { width:clamp(240px,36vw,420px); aspect-ratio: 4 / 1; height:auto; object-fit:cover; object-position:center; }
         .logo-heading .iptv-label { color:var(--text-color); font-size:clamp(1.3rem,2.7vw,2rem); font-weight:700; letter-spacing:-.03em; }
         @media(prefers-color-scheme:light) {
             .brand-logo img,.logo-heading .heading-logo { background:#111114; border-radius:6px; padding:.3rem; }
@@ -636,12 +636,12 @@
                     if (meta[i] === '"') quoted = !quoted;
                     if (!quoted && meta[i] === ',') { comma = i; break; }
                 }
-                const name = (comma >= 0 ? meta.slice(comma + 1).trim() : '') || attr('tvg-name') || 'Unnamed channel';
-                const country = attr('group-title') || (isStable === null ? 'Other FAST channels' : 'Other regions');
+                const name = (comma >= 0 ? meta.slice(comma + 1).trim() : '') || attr('tvg-name') || (isStable === null ? 'Unnamed title' : 'Unnamed channel');
+                const country = attr('group-title') || (isStable === null ? 'Other titles' : 'Other regions');
                 const status = attr('tvg-status') || (isStable === null ? 'unknown' : isStable ? 'stable' : 'unstable');
                 if (!channels[country]) channels[country] = Object.create(null);
                 if (!channels[country][name]) channels[country][name] = {
-                    name, country, url: streamUrl, stable: isStable, status, logo: cleanUrl(attr('tvg-logo')), service: isStable === null ? 'FAST' : 'IPTV'
+                    name, country, url: streamUrl, stable: isStable, status, logo: cleanUrl(attr('tvg-logo')), service: isStable === null ? 'VOD' : 'IPTV'
                 };
             }
             return channels;
@@ -667,7 +667,7 @@
         };
 
         const FAVORITES_KEY = 'aria:favorites:v1';
-        const favoriteId = ch => JSON.stringify([ch.service,ch.country,ch.name]);
+        const favoriteId = ch => JSON.stringify([ch.service === 'VOD' ? 'FAST' : ch.service, ch.country === 'Other titles' && ch.service === 'VOD' ? 'Other FAST channels' : ch.country,ch.name]);
         const readFavorites = () => {
             try {
                 const value = JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]');
@@ -697,7 +697,7 @@
             };
 
             const reportUrl = (channel) => {
-                const body = `**Channel:** ${channel.name}\n**Service:** ${channel.service}\n**Problem:** `;
+                const body = `**${channel.service === 'VOD' ? 'Title' : 'Channel'}:** ${channel.name}\n**Service:** ${channel.service}\n**Problem:** `;
                 return `https://github.com/aria-tv/aria/issues/new?title=${encodeURIComponent(`Broken Stream: ${channel.name}`)}&body=${encodeURIComponent(body)}`;
             };
 
@@ -833,11 +833,11 @@
                 <h3>Playlist updates</h3>
                 <dl className="freshness-grid">
                     {sources.map((source,i)=><div key={source}>
-                        <dt>{source.split('/').pop()} · last source change</dt>
+                        <dt>{fast ? 'VOD playlist' : source.split('/').pop()} · last source change</dt>
                         <dd>{stamp(metadata?.[i])}</dd>
                     </div>)}
-                    <div><dt>{fast ? 'Last successful FAST sync' : 'Last successful IPTV health check'}</dt><dd>{stamp(metadata?.[sources.length])}</dd></div>
-                    <div><dt>{fast ? 'Next scheduled FAST refresh' : 'Next scheduled IPTV health check'}</dt><dd><time dateTime={nextSlot(now,fast?6:24)}>{displayDate(nextSlot(now,fast?6:24))}</time></dd></div>
+                    <div><dt>{fast ? 'Last successful VOD sync' : 'Last successful IPTV health check'}</dt><dd>{stamp(metadata?.[sources.length])}</dd></div>
+                    <div><dt>{fast ? 'Next scheduled VOD refresh' : 'Next scheduled IPTV health check'}</dt><dd><time dateTime={nextSlot(now,fast?6:24)}>{displayDate(nextSlot(now,fast?6:24))}</time></dd></div>
                 </dl>
                 <small>GitHub source history and successful workflow runs. Scheduled times are estimates in your local time zone; the website deployment may lag. <a className="text-link" href={REPO+'/actions/workflows/'+workflow} target="_blank" rel="noopener noreferrer">View workflow history</a>.</small>
             </section>;
@@ -845,18 +845,18 @@
 
         const Wordmark = ({fast = false, compact = false}) => {
             const [failed,setFailed] = useState(false);
-            if (failed) return <span>{fast?'ARIA FAST':'Aria'}</span>;
-            return <img className={compact?'':'heading-logo'+(fast?' fast-wordmark':'')} src={fast?'./aria-fast-wordmark.png':'./aria-wordmark.png'} width="2172" height="724" alt={fast?'ARIA FAST':'ARIA'} onError={()=>setFailed(true)} />;
+            if (failed) return <span>{fast?'ARIA VOD':'Aria'}</span>;
+            return <img className={compact?'':'heading-logo'+(fast?' fast-wordmark':'')} src={fast?'./aria-vod-logo.webp':'./aria-wordmark.png'} width={fast?1280:2172} height={fast?960:724} alt={fast?'ARIA VOD — On Demand':'ARIA'} onError={()=>setFailed(true)} />;
         };
         const BrandArt = ({fast}) => {
             const [failed,setFailed] = useState(false);
             if (failed) return null;
-            const source = fast ? './ARIA_FAST_Large.png' : './Aria%20abstract%20waves%20GitHub%20banner.png';
-            return <div className={`hero-art ${fast?'fast-art':''}`}>
-                <img src={source} alt={fast?'ARIA FAST logo':'ARIA brand banner'} width={fast?1200:2172} height={fast?400:724} onError={()=>setFailed(true)} />
+            const source = './Aria%20abstract%20waves%20GitHub%20banner.png';
+            return <div className={"hero-art"}>
+                <img src={source} alt="ARIA brand banner" width="2172" height="724" onError={()=>setFailed(true)} />
             </div>;
         };
-        const getService = () => ['iptv','fast'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'iptv';
+        const getService = () => ['vod','fast'].includes(location.hash.slice(1)) ? 'fast' : 'iptv';
         const App = () => {
             const [service, setService] = useState(getService);
             const [allData, setAllData] = useState([]);
@@ -893,7 +893,7 @@
             const navigate = (next) => {
                 if (next === service) return;
                 setService(next);
-                location.hash = next;
+                location.hash = next === 'fast' ? 'vod' : next;
             };
             useEffect(() => {
                 const controller = new AbortController();
@@ -955,27 +955,27 @@
                         <div className="hero-layout">
                             <div className="hero-copy">
                                 <h1 className="logo-heading"><Wordmark key={service} fast={isFast} />{!isFast && <span className="iptv-label">IPTV</span>}</h1>
-                                <p>{isFast ? 'Explore free, ad-supported streaming channels from ARIA.' : 'A curated collection of live television channels, organized by region.'}</p>
+                                <p>{isFast ? 'Browse the ARIA On Demand collection and find titles to watch on your compatible media player.' : 'A curated collection of live television channels, organized by region.'}</p>
                             </div>
                             <BrandArt key={service} fast={isFast} />
                         </div>
                         <div className="stats-bar" aria-live="polite">
-                            <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.total}</div><div className="stat-label">Channels</div></div>
+                            <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.total}</div><div className="stat-label">{isFast ? 'Titles' : 'Channels'}</div></div>
                             {!isFast && <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.stable}</div><div className="stat-label">Stable streams</div></div>}
                             <div className="stat-item"><div className="stat-number">{loading ? '—' : stats.groups}</div><div className="stat-label">{isFast ? 'Groups' : 'Regions'}</div></div>
                         </div>
                     </header>
                     <div className="service-nav" role="group" aria-label="ARIA services">
-                        {[['iptv','IPTV','Live television'],['fast','FAST','Free streaming']].map(([id,name,desc]) => (
+                        {[['iptv','IPTV','Live television'],['fast','VOD','On demand']].map(([id,name,desc]) => (
                             <button key={id} className="service-tab" aria-pressed={service === id} onClick={() => navigate(id)}>{name}<small>{desc}</small></button>
                         ))}
                     </div>
                     <main>
                             <section className="project-info">
-                                <h2>{isFast ? 'FAST playlist' : 'IPTV playlists'}</h2>
-                                <p>{isFast ? 'The FAST playlist is synchronized from M3U4U through GitHub Actions. Stream availability may vary.' : 'Download a playlist for your compatible IPTV player, or browse the channels below.'}</p>
+                                <h2>{isFast ? 'VOD playlist' : 'IPTV playlists'}</h2>
+                                <p>{isFast ? 'The VOD playlist is synchronized from M3U4U through GitHub Actions. Title availability may vary.' : 'Download a playlist for your compatible IPTV player, or browse the channels below.'}</p>
                                 <div className="playlist-links">
-                                    {isFast ? <a href="./playlists/fast.m3u" download className="playlist-link"><strong><Icons.Download /> fast.m3u</strong><small>ARIA FAST collection</small></a> : <>
+                                    {isFast ? <a href="./playlists/fast.m3u" download="vod.m3u" className="playlist-link"><strong><Icons.Download /> vod.m3u</strong><small>ARIA On Demand collection</small></a> : <>
                                         <a href="./aria.m3u" download className="playlist-link"><strong><Icons.Download /> aria.m3u</strong><small>Official &amp; stable streams</small></a>
                                         <a href="./aria+.m3u" download className="playlist-link"><strong><Icons.Download /> aria+.m3u</strong><small>Community / unstable streams</small></a>
                                     </>}
@@ -983,11 +983,11 @@
                                 <Freshness key={service} service={service} />
                                 <p style={{fontSize:'.9rem',color:'var(--muted-text-color)'}}>Found a broken stream? <a href={ISSUES} target="_blank" rel="noopener noreferrer" className="text-link">Report it on GitHub.</a></p>
                             </section>
-                            <h2 className="section-heading">Browse {isFast ? 'FAST' : 'IPTV'} channels</h2>
+                            <h2 className="section-heading">{isFast ? 'Browse VOD titles' : 'Browse IPTV channels'}</h2>
                             <div className="controls-bar directory-controls">
                                 <div className="directory-topline">
                                     <div className="search-container"><span className="search-icon"><Icons.Search /></span>
-                                        <input id="search-input" aria-label="Search channels" type="search" placeholder={isFast ? 'Search channels or groups...' : 'Search channels or regions...'} value={search} onChange={e=>setSearch(e.target.value)} />
+                                        <input id="search-input" aria-label={isFast ? "Search titles" : "Search channels"} type="search" placeholder={isFast ? 'Search titles or groups...' : 'Search channels or regions...'} value={search} onChange={e=>setSearch(e.target.value)} />
                                     </div>
                                     <button type="button" className="action-button favorite-filter" aria-pressed={favoritesOnly} onClick={()=>setFavoritesOnly(v=>!v)}>★ Favorites ({favoriteCount})</button>
                                     <div className="view-toggle">
@@ -1001,20 +1001,20 @@
                                     <label>Stream status<select aria-label="Filter by stream status" value={statusFilter} onChange={e=>setStatusFilter(e.target.value)}>
                                         <option value="all">All statuses</option>{isFast?<option value="unknown">Not checked</option>:<><option value="stable">Official / stable</option><option value="unstable">Community / unstable</option></>}<option value="not-working">Not working</option>
                                     </select></label>
-                                    <label>Sort<select aria-label="Sort channels" value={sortOrder} onChange={e=>setSortOrder(e.target.value)}><option value="az">A to Z</option><option value="za">Z to A</option></select></label>
+                                    <label>Sort<select aria-label={isFast ? "Sort titles" : "Sort channels"} value={sortOrder} onChange={e=>setSortOrder(e.target.value)}><option value="az">A to Z</option><option value="za">Z to A</option></select></label>
                                     {view==='list' && <div style={{display:'flex',alignSelf:'flex-end',gap:'.4rem'}}><button className="action-button" onClick={()=>setExpand(x=>({open:true,tick:x.tick+1}))}>Expand All</button><button className="action-button" onClick={()=>setExpand(x=>({open:false,tick:x.tick+1}))}>Collapse</button></div>}
                                 </div>
                             </div>
-                            <div className="directory-summary" aria-live="polite"><span>{loading?'Loading channels…':`${resultCount.toLocaleString()} of ${stats.total.toLocaleString()} channels · ${filtered.length} ${isFast?'groups':'regions'}`}{favoritesOnly?' · Favorites only':''}</span>{filtersActive&&<button className="action-button" onClick={resetFilters}>Clear filters</button>}</div>
+                            <div className="directory-summary" aria-live="polite"><span>{loading?(isFast?'Loading titles…':'Loading channels…'):`${resultCount.toLocaleString()} of ${stats.total.toLocaleString()} ${isFast?'titles':'channels'} · ${filtered.length} ${isFast?'groups':'regions'}`}{favoritesOnly?' · Favorites only':''}</span>{filtersActive&&<button className="action-button" onClick={resetFilters}>Clear filters</button>}</div>
                             {!storageAvailable&&<div className="load-warning" role="status">Browser storage is unavailable. Favorites will only be kept for this session.</div>}
-                            {failed.length>0 && <div className="load-warning" role="status">Could not load {failed.join(', ')}. <button className="action-button" onClick={()=>setRetry(n=>n+1)}>Retry</button></div>}
-                            {loading ? <div role="status" aria-label="Loading channels" className="spinner"></div> : filtered.length===0 ? (
-                                <div className="no-results"><h3>{failed.length && !allData.length ? 'Playlist unavailable' : 'No channels found'}</h3><p>{favoritesOnly?'Star a channel to add it to your favorites, or clear the filters.':filtersActive?'Try a different search or filter.':'No channels are listed right now.'}</p></div>
+                            {failed.length>0 && <div className="load-warning" role="status">Could not load {(isFast ? 'the VOD playlist' : failed.join(', '))}. <button className="action-button" onClick={()=>setRetry(n=>n+1)}>Retry</button></div>}
+                            {loading ? <div role="status" aria-label={isFast ? "Loading titles" : "Loading channels"} className="spinner"></div> : filtered.length===0 ? (
+                                <div className="no-results"><h3>{failed.length && !allData.length ? 'Playlist unavailable' : (isFast?'No titles found':'No channels found')}</h3><p>{favoritesOnly?(isFast?'Star a title to add it to your favorites, or clear the filters.':'Star a channel to add it to your favorites, or clear the filters.'):filtersActive?'Try a different search or filter.':(isFast?'No titles are listed right now.':'No channels are listed right now.')}</p></div>
                             ) : <div className={view==='grid'?'directory-grid':''}>
                                 {filtered.map(c => <Category key={service+'-'+c.country+'-'+expand.tick} country={c.country} channels={c.channels} forceOpen={debouncedSearch.trim().length>0 || favoritesOnly || Boolean(groupFilter) || statusFilter!=='all' || expand.open} viewMode={view} favorites={favorites} onToggle={toggleFavorite} />)}
                             </div>}
                     </main>
-                    <footer className="footer"><span>ARIA · IPTV / FAST</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
+                    <footer className="footer"><span>ARIA · IPTV / VOD</span><a href={ISSUES} target="_blank" rel="noopener noreferrer">Report an issue</a></footer>
                 </div>
             );
         };
