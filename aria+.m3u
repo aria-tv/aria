@@ -4159,6 +4159,8 @@ http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235505.m3u8
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235503.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Animal Planet
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Pop.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Pop
+https://sxcce.dpdns.org/live/2211.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/5ltnu.svg/250px-5ltnu.svg.png" group-title="Uruguay" tvg-status="unstable",Canal 5
 https://tinyurl.com/canal5uy
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/iepfanon/images/5/5e/Bolajon_-_logo_%28old%29.jpg/revision/latest?cb=20191220103151" group-title="Uzbekistan" tvg-status="stable",Bolajon

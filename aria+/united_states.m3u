@@ -393,3 +393,5 @@ http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235505.m3u8
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235503.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png" group-title="United States 🇺🇸" tvg-status="unstable",Animal Planet
 http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/USA/Pop.us.png" group-title="United States 🇺🇸" tvg-status="unstable",Pop
+https://sxcce.dpdns.org/live/2211.m3u8
