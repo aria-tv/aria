@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ARIA website
+    url: https://aria.5x0.org/
+    about: Visit the ARIA project website.
+  - name: Contribution guidelines
+    url: https://github.com/aria-tv/aria/blob/main/contributing.md
+    about: Read the guidelines before suggesting entries or reporting issues.
+  - name: Security policy
+    url: https://github.com/aria-tv/aria/security/policy
+    about: Find instructions for reporting security vulnerabilities privately.

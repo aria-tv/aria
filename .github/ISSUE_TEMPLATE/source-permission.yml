@@ -1,0 +1,32 @@
+name: Report a source permission concern
+description: Flag an entry whose license or permission needs review.
+title: "[Permission review]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Identify the listing without sharing stream endpoints, private data,
+        subscription credentials, or access tokens. Do not upload copyrighted media.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Affected service
+      options:
+        - ARIA IPTV
+        - ARIA VOD
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name and region or group
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Permission concern
+      description: Describe the concern and link to publicly available rights information or relevant provider terms, if available. Do not include private contact details.
+    validations:
+      required: true
