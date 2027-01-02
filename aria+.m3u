@@ -1239,10 +1239,10 @@ http://tvh.cyn.cz/stream/channelid/1693764695?profile=pass
 http://185.236.230.212:9981/play/a0bb
 #EXTINF:-1 tvg-id="Auto.Motor.Sport.cz" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="unstable",AUTOMOTORSPORT HD
 http://tvh.cyn.cz/stream/channelid/1879523926?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="not-working",CANAL+ ACTION HD
-http://185.236.230.212:9981/play/a0bw
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="not-working",CANAL+ SPORT
-http://185.236.230.212:9981/play/a0bu
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/0/05/Canal%2B_Action_%282024-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ ACTION FHD
+http://tvproxy.ronplay.eu:30262/manifest?id=4565
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/france/canal-plus-sport-fr.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ SPORT FHD
+http://176.65.153.99:3001/play/a015/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="not-working",CARTOON NETWORK
 http://185.236.230.212:9981/play/a0b7
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Czechia 🇨🇿" tvg-status="not-working",CINEMAX HD
@@ -1283,6 +1283,20 @@ http://185.236.230.212:9981/play/a0b9
 http://185.236.230.212:9981/play/a0bl
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png" group-title="Czechia 🇨🇿" tvg-status="not-working",NOVA Krimi
 http://90.178.86.156:9981/stream/channelid/931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/France/CANAL%2B.fr.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ FHD
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/5b/Canal%2B_Drama_%282026-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ DRAMA FHD
+http://176.65.153.99:3002/play/a00v/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/b/b0/Canal%2B_Classics_%282026-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ CLASSICS FHD
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-hits-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX HITS FHD
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-dance-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX DANCE FHD
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-sexy-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX SEXY FHD
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-classic-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX CLASSIC FHD
+http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/DisneyChannel.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",Disney Channel
 http://212.10.107.47:9981/stream/channelid/875419046?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Denmark/DR1.dk.png" group-title="Denmark 🇩🇰" tvg-status="unstable",DR 1

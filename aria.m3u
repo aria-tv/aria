@@ -149,6 +149,24 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 #EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/retro-cz.png" group-title="Czechia 🇨🇿" tvg-status="stable",Retro Music TV Ⓢ
 https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/0/05/Canal%2B_Action_%282024-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ ACTION FHD
+http://tvproxy.ronplay.eu:30262/manifest?id=4565
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/france/canal-plus-sport-fr.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ SPORT FHD
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/France/CANAL%2B.fr.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ FHD
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/5b/Canal%2B_Drama_%282026-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ DRAMA FHD
+http://176.65.153.99:3002/play/a00v/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/b/b0/Canal%2B_Classics_%282026-.n.v.%29.png" group-title="Czechia 🇨🇿" tvg-status="stable",CANAL+ CLASSICS FHD
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-hits-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX HITS FHD
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-dance-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX DANCE FHD
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-sexy-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX SEXY FHD
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-classic-pl.png?raw=true" group-title="Czechia 🇨🇿" tvg-status="stable",MUSIC BOX CLASSIC FHD
+http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-fr.png" group-title="France 🇫🇷" tvg-status="stable",Nickelodeon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/nickelodeon-junior-fr.png" group-title="France 🇫🇷" tvg-status="stable",Nickelodeon Junior
