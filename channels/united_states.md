@@ -199,3 +199,4 @@
 | 195 | MTV U | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235505.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-u-us.png"/> | &nbsp; | unstable |
 | 196 | MTV Classics | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235503.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png"/> | &nbsp; | unstable |
 | 197 | Animal Planet | [>](http://23.227.132.58:25461/live/cpurvisa122/C1365p2142/235423.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mtv-classics-us.png"/> | &nbsp; | unstable |
+| 198 | Pop | [>](https://sxcce.dpdns.org/live/2211.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/USA/Pop.us.png"/> | &nbsp; | unstable |
