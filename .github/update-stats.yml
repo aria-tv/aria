@@ -1,0 +1,43 @@
+name: Update Playlist Statistics
+
+on:
+  schedule:
+    # Offset from the six-hour VOD sync and midnight IPTV check.
+    - cron: '40 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'aria.m3u'
+      - 'aria+.m3u'
+      - 'playlists/fast.m3u'
+      - 'tools/update_stats.py'
+      - '.github/workflows/update-stats.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aria-readme-statistics
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Count local published playlist entries
+        run: python tools/update_stats.py
+      - name: Commit and push only the README
+        run: |
+          git add -- README.md
+          bash tools/push_playlist.sh main "ARIA: Refresh playlist statistics" \
+            README.md aria.m3u aria+.m3u playlists/fast.m3u \
+            .github/workflows/update-stats.yml tools/update_stats.py tools/push_playlist.sh
