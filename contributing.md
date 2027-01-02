@@ -1,23 +1,22 @@
 # Contributing to ARIA
 
-Thank you for helping improve ARIA IPTV and VOD. ARIA is a community-maintained website and playlist directory.
+Thank you for helping improve ARIA IPTV and Aria VOD. ARIA is a community-maintained website and playlist directory.
 
 ## Report or suggest an improvement
 
 Open the [issue chooser](https://github.com/aria-tv/aria/issues/new/choose) and select the appropriate form:
 
 - **Report a broken entry** — name, region or group, affected service and what went wrong.
-- **Suggest an authorized entry** — official source for the channel or title, redistribution permission, entry information and optional authorized public stream URL.
+- **Suggest an authorized entry** — official/unoffica; source for the channel or title, entry information and stream URL of said channel/title.
 - **Website or automation bug** — steps to reproduce, expected behavior, actual behavior and an optional public workflow run link.
 
 Please search existing issues before creating a new one.
 
 ## Channel and title submissions
 
-- Submit only channels or titles that explicitly permit redistribution by ARIA.
-- Provide evidence of permission, such as the official license or published terms.
-- Use accurate channel names, region/group information and authorized logos.
-- Do not submit duplicates, subscription-only streams, private playlists, credentials or access tokens.
+- Submit only channels or titles that ARIA can upload.
+- Use accurate channel names, region/group information and logos.
+- Do not submit duplicates.
 - Do not bypass regional restrictions, authentication or other access controls.
 
 A publicly accessible endpoint or successful health check is not evidence of redistribution rights or reliable playback.
