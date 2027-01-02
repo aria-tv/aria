@@ -4,6 +4,8 @@ This keeps the existing Markdown status vocabulary (stable, unstable,
 not-working). An inconclusive check preserves the previous status.
 A successful HTTP response is not proof of playable video.
 """
+import argparse
+import http.client
 import re
 import ssl
 import subprocess
@@ -14,6 +16,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlsplit
+from tools.validate_playlist import url_syntax_error
 
 INPUT_DIR = Path("./channels")
 TIMEOUT = 8
@@ -26,6 +29,8 @@ UNVERIFIED = "unverified"
 
 def check_url(url):
     """Check HTTP response headers only, keeping certificate checks enabled."""
+    if url_syntax_error(url):
+        return UNVERIFIED
     try:
         parsed = urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname:
@@ -51,7 +56,7 @@ def check_url(url):
         result = UNAVAILABLE if error.code in (404, 410) else UNVERIFIED
         error.close()
         return result
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, http.client.HTTPException):
         return UNVERIFIED
 
 def next_status(current, result):
@@ -63,6 +68,32 @@ def next_status(current, result):
     if result == REACHABLE and current == "not-working":
         return "unstable"  # Never promote an endpoint to stable automatically.
     return current
+
+def audit_sources(files):
+    """Find malformed source links before sending any HTTP requests.
+
+    Report only the file path and line number so logs do not disclose URLs.
+    """
+    problems = 0
+    for path in files:
+        with path.open("r", encoding="utf-8") as source:
+            for number, line in enumerate(source, 1):
+                stripped = line.strip()
+                if not stripped.startswith("|") or stripped.startswith(("| # |", "|:-")):
+                    continue
+                parts = line.split("|")
+                if len(parts) < 7:
+                    continue
+                match = re.search(r"\((.*?)\)", parts[3])
+                # Corresponds to the generator: no link means no published entry.
+                if not match or not match.group(1):
+                    continue
+                problem = url_syntax_error(match.group(1))
+                if problem:
+                    print(f"{path.as_posix()}:{number}: {problem}", file=sys.stderr)
+                    problems += 1
+    return problems
+
 
 def process_file(file_path):
     path = Path(file_path)
@@ -110,10 +141,22 @@ def process_file(file_path):
     return modified, summary
 
 def main():
-    print("Starting ARIA IPTV endpoint checks. Playback is not tested.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--audit-only", action="store_true",
+                        help="check source URL syntax without any HTTP requests")
+    args = parser.parse_args()
     files = sorted(INPUT_DIR.glob("*.md"))
     if not files:
         raise SystemExit("No channel Markdown files found; refusing to run generation.")
+
+    print("Auditing source URL syntax (no network requests).", flush=True)
+    problems = audit_sources(files)
+    if problems:
+        raise SystemExit(f"{problems} malformed source URL(s). Remove or suspend the listed source rows before rerunning; no playlists were changed.")
+    print("Source URL syntax audit passed.", flush=True)
+    if args.audit_only:
+        return
+    print("Starting ARIA IPTV endpoint checks. Playback is not tested.")
 
     modified = False
     totals = Counter()
