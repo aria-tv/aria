@@ -14,5 +14,5 @@
 | 10 | TG4 +1 | [>](https://theariatv.github.io/channel.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/TG4%2B1.ie.png"/> | &nbsp; | not-working |
 | 11 | RTÉ News | [>](https://biptv.s.gy/rtenewsie) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/RTENews.ie.png"/> | &nbsp; | not-working |
 | 12 | Tithe an Oireachtais | [>](http://84.203.21.1:9981/stream/channelid/191668237?profile=pass) | Tithe an Oireachtais | &nbsp; | not-working |
-| 13 | RTÈ Kids Jr | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=139649&extension=ts&play_token=f2HRGvFK1E) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/RTEjr.ie.png"/> | &nbsp; | not-working |
+| 13 | RTÈ Kids Jr | [>](http://line.iptvhunt.com:80/play/live.php?mac=00:1A:79:53:70:7D&stream=139649&extension=ts&play_token=f2HRGvFK1E) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/RTEjr.ie.png"/> | &nbsp; | unstable |
 | 14 | Cúla4 | [>](http://41.180.140.146:4200/bysid/2106) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Cula4.ie.png"/> | &nbsp; | stable |
