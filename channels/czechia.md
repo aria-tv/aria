@@ -50,8 +50,8 @@
 | 46 | JOJ Family | [>](http://tvh.cyn.cz/stream/channelid/1693764695?profile=pass) | JOJ Family | JOJ.Family.cz | unstable |
 | 47 | AMC | [>](http://185.236.230.212:9981/play/a0bb) | AMC | AMC.cz | not-working |
 | 48 | AUTOMOTORSPORT HD | [>](http://tvh.cyn.cz/stream/channelid/1879523926?profile=pass) | AUTOMOTORSPORT HD | Auto.Motor.Sport.cz | unstable |
-| 49 | CANAL+ ACTION HD | [>](http://185.236.230.212:9981/play/a0bw) | CANAL+ ACTION HD | &nbsp; | not-working |
-| 50 | CANAL+ SPORT | [>](http://185.236.230.212:9981/play/a0bu) | CANAL+ SPORT | &nbsp; | not-working |
+| 49 | CANAL+ ACTION FHD | [>](http://tvproxy.ronplay.eu:30262/manifest?id=4565) | <img height="20" src="https://static.wikia.nocookie.net/tvfanon6528/images/0/05/Canal%2B_Action_%282024-.n.v.%29.png"/> | &nbsp; | stable |
+| 50 | CANAL+ SPORT FHD | [>](http://176.65.153.99:3001/play/a015/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/france/canal-plus-sport-fr.png?raw=true"/> | &nbsp; | stable |
 | 51 | CARTOON NETWORK | [>](http://185.236.230.212:9981/play/a0b7) | CARTOON NETWORK | &nbsp; | not-working |
 | 52 | CINEMAX HD | [>](http://185.236.230.212:9981/play/a0c0) | CINEMAX HD | &nbsp; | not-working |
 | 53 | CNN PRIMA NEWS HD | [>](http://185.236.230.212:9981/play/a0bf) | CNN PRIMA NEWS HD | CNN.Prima.News.cz | not-working |
@@ -72,3 +72,10 @@
 | 68 | NICKTOONS | [>](http://185.236.230.212:9981/play/a0b9) | NICKTOONS | Nicktoons.cz | not-working |
 | 69 | NOVA LADY | [>](http://185.236.230.212:9981/play/a0bl) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_Nova_Lady_2021.png/1200px-Logo_Nova_Lady_2021.png"/> | &nbsp; | not-working |
 | 70 | NOVA Krimi | [>](http://90.178.86.156:9981/stream/channelid/931381864?ticket=744F49B3383C1A57FCA6E6FA376DEA714FC5D1AF&profile=pass) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Nova_Sport_2_2024.png"/> | &nbsp; | not-working |
+| 71 | CANAL+ FHD | [>](http://176.65.153.99:3001/play/a01p/index.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/France/CANAL%2B.fr.png"/> | &nbsp; | stable |
+| 72 | CANAL+ DRAMA FHD | [>](http://176.65.153.99:3002/play/a00v/index.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/tvfanon6528/images/5/5b/Canal%2B_Drama_%282026-.n.v.%29.png"/> | &nbsp; | stable |
+| 73 | CANAL+ CLASSICS FHD | [>](http://176.65.153.99:3002/play/a01u/index.m3u8) | <img height="20" src="https://static.wikia.nocookie.net/tvfanon6528/images/b/b0/Canal%2B_Classics_%282026-.n.v.%29.png"/> | &nbsp; | stable |
+| 74 | MUSIC BOX HITS FHD | [>](http://88.212.15.50/live/mb_hits/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-hits-pl.png?raw=true"/> | &nbsp; | stable |
+| 75 | MUSIC BOX DANCE FHD | [>](http://88.212.15.50/live/mb_dance/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-dance-pl.png?raw=true"/> | &nbsp; | stable |
+| 76 | MUSIC BOX SEXY FHD | [>](http://88.212.15.50/live/mb_sexy/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-sexy-pl.png?raw=true"/> | &nbsp; | stable |
+| 77 | MUSIC BOX CLASSIC FHD | [>](http://88.212.15.50/live/mb_classic/index.m3u8) | <img height="20" src="https://github.com/tv-logo/tv-logos/blob/main/countries/poland/music-box-classic-pl.png?raw=true"/> | &nbsp; | stable |
