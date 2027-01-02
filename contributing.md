@@ -7,20 +7,19 @@ Thank you for helping improve ARIA IPTV and VOD. ARIA is a community-maintained 
 Open the [issue chooser](https://github.com/aria-tv/aria/issues/new/choose) and select the appropriate form:
 
 - **Report a broken channel** — name, region or group, affected service and what went wrong.
-- **Suggest an authorized channel** — official/unoffical source for said channel, redistribution permission, channel information and optional authorized public stream URL.
+- **Suggest an authorized channel** — official/unoffical source for said channel, channel information and stream URL.
 - **Website or automation bug** — steps to reproduce, expected behavior, actual behavior and an optional public workflow run link.
 
 Please search existing issues before creating a new one.
 
 ## Channel submissions
 
-- Submit only channels that explicitly permit redistribution by ARIA.
-- Provide evidence of permission, such as the official license or published terms.
-- Use accurate channel names, region/group information and authorized logos.
-- Do not submit duplicates, subscription-only streams, private playlists, credentials or access tokens.
+- Submit only channels that ARIA can add (that means no NSFW channels at any point).
+- Use accurate channel names, region/group information, and logos.
+- Do not submit duplicates.
 - Do not bypass regional restrictions, authentication or other access controls.
 
-A publicly accessible endpoint or successful health check is not evidence of redistribution rights or reliable playback.
+A publicly accessible endpoint or successful health check does not prove redistribution rights or reliable playback.
 
 ## Reporting issues and protecting privacy
 
