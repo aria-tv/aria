@@ -1,32 +1,30 @@
 # Contributing to ARIA
 
-Thank you for helping improve ARIA IPTV and Aria VOD. ARIA is a community-maintained website and playlist directory.
+ARIA is a community-maintained IPTV and On Demand website and playlist directory.
 
 ## Report or suggest an improvement
 
-Open the [issue chooser](https://github.com/aria-tv/aria/issues/new/choose) and select the appropriate form:
+Use the [issue chooser](https://github.com/aria-tv/aria/issues/new/choose):
 
-- **Report a broken entry** — name, region or group, affected service and what went wrong.
-- **Suggest an authorized entry** — official/unoffica; source for the channel or title, entry information and stream URL of said channel/title.
-- **Website or automation bug** — steps to reproduce, expected behavior, actual behavior and an optional public workflow run link.
+- **Report a broken entry** — provide its name, group, service and a description of the issue.
+- **Suggest an authorized entry** — provide the official source and documentation of permission.
+- **Website or automation bug** — describe the problem, expected behavior and a redacted example.
+- **Report a source permission concern** — identify a listing that should be checked or removed.
 
-Please search existing issues before creating a new one.
+Search existing issues before opening a new report.
 
-## Channel and title submissions
+## Source and content requirements
 
-- Submit only channels or titles that ARIA can upload.
-- Use accurate channel names, region/group information and logos.
-- Do not submit duplicates.
-- Do not bypass regional restrictions, authentication or other access controls.
+Read the [source policy](docs/SOURCE_POLICY.md). Only entries with documented permission for the project's intended use should be included. Public accessibility and successful stream checks do not prove permission.
 
-A publicly accessible endpoint or successful health check is not evidence of redistribution rights or reliable playback.
+Do not submit private playlists, subscription-only streams, credentials, access tokens, or material requiring circumvention of access restrictions. Do not submit unauthorized artwork or copyrighted media files. Keep private stream endpoints out of public issue reports.
 
-## Reporting issues and protecting privacy
+## Privacy and security
 
-GitHub issues are public. Redact private URLs, login details, tokens, IP addresses and other sensitive information from logs and screenshots. An entry's name and group are usually sufficient to identify a broken listing.
+Issues are public. Redact private data from reports, screenshots and logs. For security vulnerabilities, follow [SECURITY.md](SECURITY.md) instead of posting technical details publicly.
 
 ## Pull requests
 
-Keep changes focused. Explain what changed and why. Verify playlist formatting and avoid directly editing generated files when the source channel metadata needs to change. Do not commit secrets or private media URLs.
+Keep changes focused, describe what changed, and validate formatting with synthetic or authorized test data. Do not modify generated output if the appropriate change belongs in the source metadata. Do not commit secrets.
 
-Thank you for contributing to ARIA!
+Thank you for contributing to ARIA.
