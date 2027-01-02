@@ -80,7 +80,7 @@
 | 76 | ITV2 +1 | [>](http://86.180.115.121:1990/stream/channelid/214743974?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/ITV2%2B1.uk.png"/> | ITV2.+1.uk | not-working |
 | 77 | Channel 4 +1 | [>](http://86.180.115.121:1990/stream/channelid/549388043?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Channel4%2B1.uk.png"/> | Channel.4.+1.uk | not-working |
 | 78 | Channel 5 +1 | [>](http://86.180.115.121:1990/stream/channelid/986844643?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/Channel5%2B1.uk.png"/> | Channel.5.+1.uk | not-working |
-| 79 | U&DaveJaVu | [>](http://82.68.56.43:9981\stream\channelid\1021226135?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png"/> | U&Davejavu.uk | not-working |
+| 79 | U&DaveJaVu | [>](http://82.68.56.43:9981/stream/channelid/1021226135?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UandDaveJaVu.uk.png"/> | U&Davejavu.uk | not-working |
 | 80 | U&Eden | [>](https://biptv.s.gy/uandedenuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/U%26Eden.uk.png"/> | U.and.Eden.uk | not-working |
 | 81 | E4 +1 | [>](http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png"/> | E4.+1.uk | not-working |
 | 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
