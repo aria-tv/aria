@@ -35,4 +35,4 @@
 | 31 | AB3 | [>](https://viamotionhsi.netplus.ch/live/eds/ab3/browser-dash/ab3.mpd) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/ab3-fr.png"/> | AB3.be | not-working |
 | 32 | RMC Life | [>](http://176.65.146.138:8047/play/a07b/index.m3u8) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/rmc-life-fr.png"/> | Chérie.25.fr | not-working |
 | 33 | BFM TV | [>](https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8) | <img height="20" src="https://image.pitchbook.com/dWDSQSDJ8ecWy934fnow6ctIBBg1691505723976_200x200"/> | BRM.TV.fr | stable |
-| 34 | BFM2 | [>](https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8) | <img height="20" src="https://static.s-sfr.fr/amac/BOL/Photos/image_bfm2.png"/> | BFM2.fr@HD | stable |
+| 34 | BFM2 | [>](https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8) | <img height="20" src="https://static.s-sfr.fr/amac/BOL/Photos/image_bfm2.png"/> | BFM2.fr@HD | not-working |

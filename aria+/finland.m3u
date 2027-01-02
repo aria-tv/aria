@@ -1,35 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Finland/YleTV1.fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle TV1
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Finland/YleTV1.fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Yle TV1
 https://live-fi.tvkaista.net/yle-tv1/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv2-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle TV2
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-tv2-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Yle TV2
 https://live-fi.tvkaista.net/yle-tv2/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv3-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",MTV3
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv3-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/nelonen-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Nelonen
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/nelonen-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-teema-fem-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Yle Teema & Fam
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/yle-teema-fem-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Yle Teema & Fam
 https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv-sub-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",MTV Sub
 https://live-fi.tvkaista.net/sub/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/tv5-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",TV5
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/tv5-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",TV5
 https://live-fi.tvkaista.net/tv5/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/liv-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Liv
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/liv-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Liv
 https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/jim-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Jim
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/jim-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Jim
 https://live-fi.tvkaista.net/jim/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/kutonen-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Kutonen
 https://live-fi.tvkaista.net/kutonen/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tlc-uk.png" group-title="Finland 🇫🇮" tvg-status="unstable",TLC
 https://live-fi.tvkaista.net/tlc/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/star-channel-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Star Channel
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/star-channel-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Star Channel
 https://live-fi.tvkaista.net/star-channel/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/mtv-ava-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",MTV Ava
 https://live-fi.tvkaista.net/ava/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/hero-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Hero
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/hero-fi.png" group-title="Finland 🇫🇮" tvg-status="not-working",Hero
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/finland/frii-fi.png" group-title="Finland 🇫🇮" tvg-status="unstable",Frii
 https://live-fi.tvkaista.net/frii/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/national-geographic-us.png" group-title="Finland 🇫🇮" tvg-status="not-working",National Geographic
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/netherlands/viaplay-tv-nl.png" group-title="Finland 🇫🇮" tvg-status="unstable",Viaplay TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/netherlands/viaplay-tv-nl.png" group-title="Finland 🇫🇮" tvg-status="not-working",Viaplay TV
 https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?hd=true

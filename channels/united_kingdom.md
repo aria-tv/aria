@@ -4,7 +4,7 @@
 |:-:|:-------:|:----:|:----:|:------:|:----:|
 | 1 | MTV | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/17304.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/MTV.uk.png"/> | MTV.HD.uk | unstable |
 | 2 | Discovery | [>](https://biptv.s.gy/discoveryuk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/DiscoveryChannel.uk.png"/> | Discovery.HD.uk | not-working |
-| 3 | Sky Atlantic | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/348266.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyAtlantic.uk.png"/> | Sky.Atlantic.HD.uk | not-working |
+| 3 | Sky Atlantic | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/348266.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyAtlantic.uk.png"/> | Sky.Atlantic.HD.uk | unstable |
 | 4 | Sky Sports Main Event | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94430001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEvent.uk.png"/> | SkySpMainEvHD.uk | unstable |
 | 5 | Sky Sports Main Event UHD | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/2530001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsMainEventUHD.png"/> | SkySpMainEvHD.uk | unstable |
 | 6 | Sky Sports Premier League | [>](https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/94460001.ts) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkySportsPremierLeague.uk.png"/> | SkySp.PL.HD.uk | unstable |
@@ -70,7 +70,7 @@
 | 66 | Sky Arts | [>](http://81.78.186.155:7000/stream/channelid/301482187?ticket=625A11AF533FBBE70619A9862B5648FA7146E2C4&profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyArts.uk.png"/> | &nbsp; | not-working |
 | 67 | Together TV | [>](http://185.99.136.50:9981/stream/channelid/944647027?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/TogetherTV.uk.png"/> | Together.TV.uk | not-working |
 | 68 | PBS America | [>](https://biptv.s.gy/pbsamericauk) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/PBSAmerica.uk.png"/> | &nbsp; | not-working |
-| 69 | Sky News | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png"/> | Sky.News.HD.uk | unstable |
+| 69 | Sky News | [>](https://aria.5x0.org/channeldead.mp4) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyNews.uk.png"/> | Sky.News.HD.uk | not-working |
 | 70 | BBC News | [>](http://86.180.115.121:1990/stream/channelid/396948315?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/BBCNews.uk.png"/> | BBC.NEWS.HD.uk | not-working |
 | 71 | GB News | [>](http://86.180.115.121:1990/stream/channelid/1566175602?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/GBNews.uk.png"/> | GB.News.HD.uk | not-working |
 | 72 | CNBC | [>](https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/CNBC.uk.png"/> | CNBC.uk | stable |
@@ -85,5 +85,5 @@
 | 81 | E4 +1 | [>](http://86.180.115.121:1990/stream/channelid/1993018842?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/E4%2B1.uk.png"/> | E4.+1.uk | not-working |
 | 82 | StarPlus UK | [>](https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/STARPlus.uk.png"/> | &nbsp; | stable |
 | 83 | Star Bharat UK | [>](https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/UtsavBharat.uk.png"/> | &nbsp; | stable |
-| 85 | Sky Mix | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1481823.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyMix.uk.png"/> | &nbsp; | unstable |
-| 86 | Sky Comedy | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1193389.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyComedy.uk.png"/> | &nbsp; | unstable |
+| 84 | Sky Mix | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1481823.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyMix.uk.png"/> | &nbsp; | unstable |
+| 85 | Sky Comedy | [>](http://vca.easy747.com/live/IptvConek007/Y82CTH1/1193389.m3u8) | <img height="20" src="https://cdn.iptvboss.pro/logos/UK/SkyComedy.uk.png"/> | &nbsp; | unstable |

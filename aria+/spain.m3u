@@ -47,9 +47,9 @@ http://213.97.163.175:4022/udp/239.10.20.102:1234
 http://digisat.ddns.net:4022/udp/239.0.5.143:8208
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tdp-es.png" group-title="Spain 🇪🇸" tvg-status="stable",Teledeporte (TDP)
 http://digisat.ddns.net:4022/udp/239.0.0.188:8208
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Spain 🇪🇸" tvg-status="not-working",VinTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_de_VinTV.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Spain 🇪🇸" tvg-status="unstable",VinTV
 http://vipxtv.net/live/tky8080tky/xiptv8899/403315.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png" group-title="Spain 🇪🇸" tvg-status="not-working",SciFi
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Spain/SYFY.es.png" group-title="Spain 🇪🇸" tvg-status="unstable",SciFi
 http://vipxtv.net/live/tky8080tky/xiptv8899/403336.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-1-es.png" group-title="Spain 🇪🇸" tvg-status="unstable",DAZN 1
 https://iptv.andrew999uk.com/live/USER1/kqgkhy0k2det/1339.ts

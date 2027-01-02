@@ -18,9 +18,9 @@
 | 14 | Nickelodeon | [>](http://159.196.84.125:9981/stream/channelid/1773436072?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/Nickelodeon.au.png"/> | &nbsp; | unstable |
 | 15 | You TV | [>](http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/you-tv-au.png"/> | &nbsp; | unstable |
 | 16 | Gecko | [>](http://159.196.84.125:9981/stream/channelid/1172460123?profile=pass) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/gecko-tv-au.png"/> | &nbsp; | unstable |
-| 17 | 7 Network | [>](http://159.196.84.125:9981/stream/channelid/990019146?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png"/> | &nbsp; | not-working |
-| 18 | 7two | [>](http://159.196.84.125:9981/stream/channelid/68277909?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png"/> | &nbsp; | not-working |
-| 19 | 7mate | [>](http://159.196.84.125:9981/stream/channelid/276457669?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png"/> | &nbsp; | not-working |
+| 17 | 7 Network | [>](http://159.196.84.125:9981/stream/channelid/990019146?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png"/> | &nbsp; | unstable |
+| 18 | 7two | [>](http://159.196.84.125:9981/stream/channelid/68277909?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png"/> | &nbsp; | unstable |
+| 19 | 7mate | [>](http://159.196.84.125:9981/stream/channelid/276457669?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png"/> | &nbsp; | unstable |
 | 20 | 7flix | [>](http://159.196.84.125:9981/stream/channelid/468392388?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7flixCanberra.au.png"/> | &nbsp; | unstable |
 | 21 | 7bravo | [>](http://159.196.84.125:9981/stream/channelid/933551435?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/7BravoBrisbane.au.png"/> | &nbsp; | unstable |
 | 22 | Racing.com | [>](http://159.196.84.125:9981/stream/channelid/908132787?profile=pass) | <img height="20" src="https://cdn.iptvboss.pro/logos/Australia/RACINGCOM.au.png"/> | &nbsp; | unstable |

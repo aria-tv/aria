@@ -31,11 +31,11 @@ http://159.196.84.125:9981/stream/channelid/1773436072?profile=pass
 http://159.196.84.125:9981/stream/channelid/1039756290?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/gecko-tv-au.png" group-title="Australia 🇦🇺" tvg-status="unstable",Gecko
 http://159.196.84.125:9981/stream/channelid/1172460123?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7 Network
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7Adelaide.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7 Network
 http://159.196.84.125:9981/stream/channelid/990019146?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7two
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7TWO.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7two
 http://159.196.84.125:9981/stream/channelid/68277909?profile=pass
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png" group-title="Australia 🇦🇺" tvg-status="not-working",7mate
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7mate.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7mate
 http://159.196.84.125:9981/stream/channelid/276457669?profile=pass
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iptvboss.pro/logos/Australia/7flixCanberra.au.png" group-title="Australia 🇦🇺" tvg-status="unstable",7flix
 http://159.196.84.125:9981/stream/channelid/468392388?profile=pass

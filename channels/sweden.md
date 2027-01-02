@@ -15,4 +15,3 @@
 | 11 | Kanal 11 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6497?play_token=RFVUFyObMZ) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/kanal-11-se.png"/> | &nbsp; | unstable |
 | 12 | TV 12 | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6498?play_token=3GxbJbI2DD) | <img height="20" src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/nordic/sweden/tv12-se.png"/> | &nbsp; | unstable |
 | 13 | SVT 24/SVT Barn | [>](http://dsaiiiilllliillsad.cdnip.online:8080/14022026/nPeFmLmflJ/6509?play_token=KVF1IwiOmn) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/4/4f/SVT24_logotyp.png"/> | &nbsp; | unstable |
-| 14 | TV Finland | [>]() | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/e/e5/TV_Finland_logo.png"/> | &nbsp; | not-working |
