@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate 1200x630 OG image for Aria (aria-tv/aria) using the site's exact dark-mode palette."""
 from PIL import Image, ImageDraw, ImageFont
-import math
+from pathlib import Path
 
 W, H = 1200, 630
 BG = (9, 9, 11)          # --bg-color dark #09090b
@@ -15,7 +15,7 @@ d = ImageDraw.Draw(img)
 
 # subtle radial glow behind the mark
 for i in range(120, 0, -1):
-    alpha = i / 120
+    alpha = (1 - i / 120) ** 2
     r = int(ACCENT[0] * alpha * 0.16 + BG[0])
     g = int(ACCENT[1] * alpha * 0.16 + BG[1])
     b = int(ACCENT[2] * alpha * 0.16 + BG[2])
@@ -42,13 +42,13 @@ d.ellipse([cx + 70 - 7, cy - 95 - 7, cx + 70 + 7, cy - 95 + 7], outline=MUTED, w
 
 # wordmark
 f_word = font(F_BOLD, 96)
-d.text((600, 300), "Aria", font=f_word, fill=TEXT, anchor="mm")
+d.text((600, 300), "ARIA", font=f_word, fill=TEXT, anchor="mm")
 
 # tagline
 f_tag = font(F_REG, 34)
-tag = "A curated, high-quality collection of IPTV channels"
-d.text((600, 392), tag, font=f_tag, fill=MUTED, anchor="mm")
-tag2 = "from around the world."
+tag = "LIVE TELEVISION  •  ON DEMAND"
+d.text((600, 392), tag, font=f_tag, fill=TEXT, anchor="mm")
+tag2 = "Community-maintained IPTV & VOD directory"
 d.text((600, 436), tag2, font=f_tag, fill=MUTED, anchor="mm")
 
 # domain pill
@@ -60,5 +60,5 @@ d.rounded_rectangle([pill_x0, pill_y0, pill_x0 + pill_w, pill_y0 + pill_h], radi
 f_dom = font(F_BOLD, 28)
 d.text((600, pill_y0 + pill_h // 2), "aria.5x0.org", font=f_dom, fill=TEXT, anchor="mm")
 
-img.save("og-image.png")
+img.save(Path(__file__).resolve().parent.parent / "og-image.png", optimize=True)
 print("saved og-image.png", img.size)
